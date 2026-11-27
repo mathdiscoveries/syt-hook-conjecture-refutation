@@ -31,7 +31,12 @@
       "resource_type": "publication-article"
     },
     {
-      "identifier": "https://zbmath.org/1228.05047",
+      "identifier": "10.1016/j.jcta.2007.12.012",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/0012-365X(91)90026-X",
       "relation": "references",
       "resource_type": "publication-article"
     },

@@ -20,17 +20,18 @@ Pure core Lean 4 (zero Mathlib imports, Lean `v4.35.0`) formalization packaged f
   7. `lemma8_hook_minor_multiset` and `lemma10_kdeck_hook_bridge`: exact hook minor multiset formula `k! * F_x(u)` / `F_x(u)` and the binary `s`-deck to hook-minor multiset bridge.
   8. Eight supporting lemmas (`lemma1_largest_entry`, `lemma2_monotone_in_k`, `lemma3_minor_shapes`, `lemma4_ambiguous_triples`, `lemma5_step_and_lifting`, `lemma6_top_part_invariance`, `lemma7_two_row_deletion`, `lemma9_padding`), adapting Lemma 3.4 of Erickson et al. (2025) and Corollary 3.4 / Lemmas 3.5–3.6 of Monks (2009).
 - **Certificate-assisted in the companion preprint (not formalized in this audited Lean package):** the 5 remaining main results — exact thresholds `N(3) = 11`, `N(4) = 13`, `N(5) = 15`, `N(6) = 18`, small-`k` multiset sharpness for `2 <= k <= 6`, and two-row thresholds `N_2(2..8)` — combine the Lean-proved lifting lemmas with archived independent finite computations. The Draft 3 companion bundle also includes an uncounted pure-kernel supplement (`lean-extra/`, proving `N_2(2) = 8`, `N_2(3) = 11`, and finite-base reductions) outside the audited `SytHookConjectureRefutation` library; it is intentionally excluded from this 16-theorem Palomar comparison and from the counted coverage above.
-- **Open:** exact thresholds `N(k)` for `k >= 7` (Conjecture 7.1 / Conjecture 12: `N(k) = 3k` for `k >= 5`) and Conjecture 7.2 at `k = 7` on `15 <= n < N(7)`.
-- **Packaging note:** Every module listed in the companion paper's `trust-boundary.json` `closure_hashes` (`SytHookConjectureRefutation.lean`, `Defs.lean`, `Basic.lean`, `Hooks.lean`, `TwoRow.lean`, `TopPart.lean`, plus `Sanity.lean` and `Verify.lean`) is present here. To match Palomar's `Challenge.lean` / `Solution.lean` comparator layout (`comparator.json`), the 16 frozen statements from `Spec.lean` appear verbatim in `Challenge.lean`, while the library modules export `*_impl` implementations delegated by `Solution.lean` without altering any mathematical content.
+- **Open:** exact thresholds `N(k)` for `k >= 7` (Erickson et al. Conjecture 7.1: `N(k) <= k^2 + 2k`, open for `k >= 7`; companion-paper Conjecture 12: `N(k) = 3k` for `k >= 5`) and Conjecture 7.2 at `k = 7` on `15 <= n < N(7)`.
+- **Packaging note:** Every module listed in the companion paper's `trust-boundary.json` `closure_hashes` (`SytHookConjectureRefutation.lean`, `Defs.lean`, `Basic.lean`, `Hooks.lean`, `TwoRow.lean`, and `TopPart.lean`) is present here under the same paths, alongside the verification and sanity modules `Verify.lean` and `Sanity.lean`. To match Palomar's `Challenge.lean` / `Solution.lean` comparator layout (`comparator.json`), the 16 frozen statements from `Spec.lean` appear verbatim in `Challenge.lean`, while the library modules export `*_impl` implementations delegated by `Solution.lean`; contents differ from the hashed files only by the `_impl` renames, Apache-2.0 license-line wording, and docstring wording, with zero change to any mathematical definition, statement, or proof.
 
 ## Build and Verification
 
 ```bash
 lake build
 lake env lean SytHookConjectureRefutation/Verify.lean
+lake env lean SytHookConjectureRefutation/Sanity.lean
 lake comparator --inadvisably-no-sandbox --config comparator.json
 ```
 
 ## Provenance and Review Status
 
-Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline.
+Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review will be performed on submission through the Palomar pipeline.

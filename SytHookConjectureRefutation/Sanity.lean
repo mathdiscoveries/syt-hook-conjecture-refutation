@@ -8,11 +8,11 @@ module
 public import SytHookConjectureRefutation.Defs
 
 /-!
-# Definition Sanity and Non-Vacuity Witnesses for `SytHookConjectureRefutation.Spec`
+# Definition Sanity and Non-Vacuity Witnesses for `SytHookConjectureRefutation`
 
-Every test is a named `theorem` referencing the frozen `SytHookConjectureRefutation.Spec`
-definitions, proved in pure core Lean 4 (zero `sorry`, zero `native_decide`, standard
-axioms only):
+Every test is a named `theorem` referencing the frozen `SytHookConjectureRefutation.Defs`
+and `Challenge.lean` definitions, proved in pure core Lean 4 (zero `sorry`, zero
+`native_decide`, standard axioms only):
 
 * Non-vacuity witnesses for all 7 quantified theorems in `Challenge.lean`
   (`lemma2_monotone_in_k`, `lemma3_minor_shapes`, `lemma4_ambiguous_triples`,

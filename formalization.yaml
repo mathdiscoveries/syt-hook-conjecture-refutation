@@ -41,11 +41,23 @@ sources:
   - title: "The solution to the partition reconstruction problem"
     authors:
       - "Maria Monks"
-    id: "https://zbmath.org/1228.05047"
+    id: "doi:10.1016/j.jcta.2007.12.012"
     type: paper
-    location: "https://zbmath.org/1228.05047"
+    location: "https://doi.org/10.1016/j.jcta.2007.12.012"
     relationship: adapts
     note: "J. Combin. Theory Ser. A 116 (2009), no. 1, 76-91 (Zbl 1228.05047). Poses the SYT set-reconstruction problem (Subsection 4.3) and proves the partition ambiguity criterion and k^2 + 2k - 1 bound (Corollary 3.4, Lemmas 3.5-3.6) adapted and proved in lemma4_ambiguous_triples; read in full from author copy dated 2008-07-18 (publisher page not compared)."
+  - title: "Reconstruction of sequences"
+    authors:
+      - "B. Manvel"
+      - "A. Meyerowitz"
+      - "A. Schwenk"
+      - "K. Smith"
+      - "P. Stockmeyer"
+    id: "doi:10.1016/0012-365X(91)90026-X"
+    type: paper
+    location: "https://doi.org/10.1016/0012-365X(91)90026-X"
+    relationship: independently-proves
+    note: "Discrete Math. 94 (1991), no. 3, 209-219 (zbMATH Zbl 0746.05045; publisher full text behind ScienceDirect Cloudflare challenge [to check], so no internal lemma or example numbers are claimed directly from the journal PDF). Part (a) of theorem6_no_additive_multiset_bound independently proves by induction over {R, C} that the Thue-Morse words A_j, B_j of length 2^j are distinct and share equal j-decks, establishing the binary non-reconstructibility bound S(k) <= 2^k (failure for k < log_2 n reported in Zbl 0746.05045 and quoted via Golm et al. 2022, Lemma 1)."
   - title: "The gapped k-deck problem"
     authors:
       - "Jonas Golm"
@@ -56,7 +68,7 @@ sources:
     type: paper
     location: "https://arxiv.org/abs/2201.12671"
     relationship: adapts
-    note: "arXiv:2201.12671v2 (also in Proc. IEEE ISIT 2022, 49-54; read in full from arXiv:2201.12671v2). Lemma 1 (crediting Manvel et al., Discrete Math. 94, 1991, which remains unread [to check] and is therefore not listed as a source) gives the binary doubling identity adapted and proved by induction for the Thue-Morse pairs (A_j, B_j) in theorem6_no_additive_multiset_bound."
+    note: "arXiv:2201.12671v2 (also in Proc. IEEE ISIT 2022, 49-54; read in full from arXiv:2201.12671v2). Lemma 1 (crediting Manvel et al., Discrete Math. 94, 1991, listed separately above as independently-proves) gives the binary doubling identity adapted and proved by induction for the Thue-Morse pairs (A_j, B_j) in theorem6_no_additive_multiset_bound."
   - title: "Reconstructing Young tableaux"
     authors:
       - "Alan J. Cain"
@@ -91,7 +103,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Main results: 8 of 13 in Lean (62%, plus 8 supporting lemmas = 16 compared Lean theorems covering 16 of 21 all proved claims, zero Mathlib imports, zero sorry, zero native_decide, standard axioms only) · 5 by Lean lifting/lower-bound lemmas plus independent computational certificates (exact thresholds N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18; small-k multiset sharpness for 2 <= k <= 6; two-row thresholds N_2(2..8)). An uncounted companion-bundle supplement (lean-extra/) sits outside this 16-theorem audited package. Exact values of N(k) for k >= 7 (Conjecture 7.1 / Conjecture 12: N(k) = 3k for k >= 5) and Conjecture 7.2 at k = 7 for 15 <= n < N(7) remain open."
+  scope: "Main results: 8 of 13 in Lean (62%, plus 8 supporting lemmas = 16 compared Lean theorems covering 16 of 21 all proved claims, zero Mathlib imports, zero sorry, zero native_decide, standard axioms only) · 5 by Lean lifting/lower-bound lemmas plus independent computational certificates (exact thresholds N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18; small-k multiset sharpness for 2 <= k <= 6; two-row thresholds N_2(2..8)). An uncounted companion-bundle supplement (lean-extra/) sits outside this 16-theorem audited package. Exact values of N(k) for k >= 7 (Erickson et al. Conjecture 7.1: N(k) <= k^2 + 2k, open for k >= 7; companion-paper Conjecture 12: N(k) = 3k for k >= 5) and Conjecture 7.2 at k = 7 for 15 <= n < N(7) remain open."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -122,7 +134,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI review agents directed by Tyler B. Hughes"
-  notes: "All 16 compared theorem implementations are checked via SytHookConjectureRefutation/Verify.lean (zero sorry, zero native_decide, standard axioms propext, Classical.choice, Quot.sound only), and all 16 compared theorems in Solution.lean match Challenge.lean via official lake comparator (comparator.json, Lean default kernel acceptance verified locally). Mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline. No human mathematician has yet refereed the proof."
+  notes: "All 16 compared theorem implementations are checked via SytHookConjectureRefutation/Verify.lean (zero sorry, zero native_decide, standard axioms propext, Classical.choice, Quot.sound only), and all 16 compared theorems in Solution.lean match Challenge.lean via official lake comparator (comparator.json, Lean default kernel acceptance verified locally). Mechanical Lean checking and automated editorial review will be performed on submission through the Palomar pipeline. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "SytHookConjectureRefutation"
