@@ -1,0 +1,25 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Authors: Tyler B. Hughes
+-/
+module
+
+import SytHookConjectureRefutation
+
+-- Axiom audit for all 16 frozen public theorem implementations of SytHookConjectureRefutation
+#print axioms SytHookConjectureRefutation.lemma1_largest_entry_impl
+#print axioms SytHookConjectureRefutation.lemma2_monotone_in_k_impl
+#print axioms SytHookConjectureRefutation.lemma3_minor_shapes_impl
+#print axioms SytHookConjectureRefutation.lemma4_ambiguous_triples_impl
+#print axioms SytHookConjectureRefutation.lemma5_step_and_lifting_impl
+#print axioms SytHookConjectureRefutation.lemma6_top_part_invariance_impl
+#print axioms SytHookConjectureRefutation.lemma7_two_row_deletion_impl
+#print axioms SytHookConjectureRefutation.theorem4_general_lower_bound_impl
+#print axioms SytHookConjectureRefutation.theorem8ab_two_row_propagation_impl
+#print axioms SytHookConjectureRefutation.lemma8_hook_minor_multiset_impl
+#print axioms SytHookConjectureRefutation.lemma9_padding_impl
+#print axioms SytHookConjectureRefutation.lemma10_kdeck_hook_bridge_impl
+#print axioms SytHookConjectureRefutation.theorem5_refute_conjecture_7_2_impl
+#print axioms SytHookConjectureRefutation.theorem6_no_additive_multiset_bound_impl
+#print axioms SytHookConjectureRefutation.theorem1_k3_sharpness_and_n14_triple_impl
+#print axioms SytHookConjectureRefutation.theorem2_k4_lower_bound_impl

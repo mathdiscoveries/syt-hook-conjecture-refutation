@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
+title: "Refutation of Erickson et al. (JCTA 2025) Standard Young Tableau Reconstruction Conjecture 7.2 for Every k >= 8, General Lower Bound N(k) >= 3k, and Pure-Kernel Lifting Framework (Lean 4 Formalization)"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+version: "v1.0.0"
+date-released: "2026-11-26"
+license: "Apache-2.0"
+repository-code: "https://github.com/mathdiscoveries/syt-hook-conjecture-refutation"
+url: "https://mathdiscoveries.org/results/syt-hook-conjecture-refutation"
+keywords:
+  - "Lean 4"
+  - "formalized mathematics"
+  - "standard Young tableaux"
+  - "jeu de taquin"
+  - "reconstruction problem"
+  - "combinatorics"

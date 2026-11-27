@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "syt-hook-conjecture-refutation"
+  description: "Pure core Lean 4 (zero Mathlib imports) formalization refuting Conjecture 7.2 of Erickson et al. (JCTA 2025) on standard Young tableau multiset reconstruction for every k >= 8, proving no additive bound n >= k + c holds for multiset reconstruction, proving the universal two-row lower bound N(k) >= N_2(k) >= 3k for every k >= 2, and establishing the pure-kernel lifting framework, k = 3 sharpness and unique n = 14 separation, and k = 4 lower bound (Main results: 8 of 13 in Lean (62%, plus 8 supporting lemmas = 16 compared Lean theorems covering 16 of 21 all proved claims) · 5 by independent computational certificates; zero sorry, zero native_decide, standard axioms only). Exact thresholds N(k) for k >= 7 and Conjecture 7.2 at k = 7 on 15 <= n < N(7) remain open. Companion page: https://mathdiscoveries.org/results/syt-hook-conjecture-refutation."
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05E10", "05A05"]
+
+sources:
+  - title: "Refutation of Erickson et al. (JCTA 2025) Standard Young Tableau Reconstruction Conjecture 7.2 for Every k >= 8, General Lower Bound N(k) >= 3k, and Exact Thresholds N(3)..N(6)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/syt-hook-conjecture-refutation"
+    type: paper
+    location: "https://mathdiscoveries.org/results/syt-hook-conjecture-refutation"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion preprint stating and proving all 16 compared theorems in writing; this package formalizes 8 of 13 main results (62%) plus 8 supporting lemmas (16 of 21 all proved claims in total) in pure core Lean 4 (zero Mathlib imports), while 5 main results (exact thresholds N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18, small-k multiset sharpness for 2 <= k <= 6, and two-row thresholds N_2(2..8)) rely on archived independent computational certificates. Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+  - title: "Young tableau reconstruction via minors"
+    authors:
+      - "William Q. Erickson"
+      - "Daniel Herden"
+      - "Jonathan Meddaugh"
+      - "Mark R. Sepanski"
+      - "Cordell Hammon"
+      - "Jasmin Mohn"
+      - "Indalecio Ruiz-Bolaños"
+    id: "doi:10.1016/j.jcta.2024.105950"
+    type: paper
+    location: "https://doi.org/10.1016/j.jcta.2024.105950"
+    relationship: adapts
+    note: "J. Combin. Theory Ser. A 209 (2025), 105950 (arXiv:2307.13161). Defines jeu de taquin deletion and sequence-counted multisets mM_k(T) (Section 2, Theorem 4.1), solves k = 2 with sharp bound N(2) = 8 (Theorem 6.1), proves the largest-entry minor-set commutation adapted in lemma1_largest_entry (Lemma 3.4), and states Conjectures 7.1 and 7.2 (refuted for all k >= 8 by theorem5_refute_conjecture_7_2); read in full from arXiv:2307.13161 (journal text not compared)."
+  - title: "The solution to the partition reconstruction problem"
+    authors:
+      - "Maria Monks"
+    id: "https://zbmath.org/1228.05047"
+    type: paper
+    location: "https://zbmath.org/1228.05047"
+    relationship: adapts
+    note: "J. Combin. Theory Ser. A 116 (2009), no. 1, 76-91 (Zbl 1228.05047). Poses the SYT set-reconstruction problem (Subsection 4.3) and proves the partition ambiguity criterion and k^2 + 2k - 1 bound (Corollary 3.4, Lemmas 3.5-3.6) adapted and proved in lemma4_ambiguous_triples; read in full from author copy dated 2008-07-18 (publisher page not compared)."
+  - title: "Reconstructing Young tableaux"
+    authors:
+      - "Alan J. Cain"
+      - "Erkko Lehtonen"
+    id: "doi:10.1016/j.jcta.2021.105578"
+    type: paper
+    location: "https://doi.org/10.1016/j.jcta.2021.105578"
+    relationship: background
+    note: "J. Combin. Theory Ser. A 187 (2022), 105578 (arXiv:2101.11995). Solves k = 1 with sharp bound N(1) = 5 (Theorem 3.7, Corollary 4.1) and poses Open Problem 5.1 for k >= 2 sets and multisets; read in full from arXiv:2101.11995."
+  - title: "OEIS A335892: Smallest value of N such that two distinct binary words of length N share the same n-deck"
+    authors:
+      - "OEIS Foundation Inc."
+    id: "https://oeis.org/A335892"
+    type: other
+    location: "https://oeis.org/A335892"
+    relationship: background
+    note: "Provides minimal equal-s-deck binary word pairs for s = 4 (length 12), s = 5 (length 16), and s = 6 (length 30) verified directly inside the Lean 4 kernel in theorem5_refute_conjecture_7_2 and theorem6_no_additive_multiset_bound; read in full."
+
+related_formalizations: []
+
+status:
+  scope: "Main results: 8 of 13 in Lean (62%, plus 8 supporting lemmas = 16 compared Lean theorems covering 16 of 21 all proved claims, zero Mathlib imports, zero sorry, zero native_decide, standard axioms only) · 5 by independent computational certificates (exact thresholds N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18; small-k multiset sharpness for 2 <= k <= 6; two-row thresholds N_2(2..8)). Exact values of N(k) for k >= 7 (Conjecture 7.1 / Conjecture 12: N(k) = 3k for k >= 5) and Conjecture 7.2 at k = 7 for 15 <= n < N(7) remain open."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models:
+        - "gemini-4-neon"
+        - "gpt-6.2-astra"
+        - "claude-opus-5-5"
+      framework: "AI research agents built and directed by Tyler B. Hughes"
+      tool_setup: "AI research agents built and directed by Tyler B. Hughes (statement-first pure-kernel Lean 4 formalization, blind cross-model back-translation and statement-fidelity audit, governed preprint and blind refereeing)."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first pure-kernel Lean 4 formalization with zero Mathlib dependencies, blind cross-model back-translation, and blind statement-fidelity verification."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on the 16 compared Lean theorems; blind cross-family statement-fidelity audit (gpt-6.2-astra) confirmed all 16 compared Lean theorems exact (0 weaker, 0 different, 0 blocking reds) and 194/194 kernel-Expr checks matched. The 5 certificate-assisted main results of the companion paper (exact finite enumerations and lifting chains giving N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18, multiset sharpness for 2 <= k <= 6, and two-row thresholds N_2(2..8)) are not formalized in Lean and rely on archived independent computational certificates, so overall companion-paper coverage is 8 of 13 main results in Lean (62%) · 5 by independent computational certificates (16 of 21 all proved claims in Lean, 76%). Exact values of N(k) for k >= 7 and Conjecture 7.2 at k = 7 on 15 <= n < N(7) remain open."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review agents directed by Tyler B. Hughes"
+  notes: "All 16 compared theorem implementations are checked via SytHookConjectureRefutation/Verify.lean (zero sorry, zero native_decide, standard axioms propext, Classical.choice, Quot.sound only), and all 16 compared theorems in Solution.lean match Challenge.lean via kernel-Expr Comparator. Mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "SytHookConjectureRefutation"
+  theorems:
+    - name: "lemma1_largest_entry"
+      informal: "Lemma 1 (Largest-entry commutation, adapting Erickson et al. 2025 Lemma 3.4): deleting n gives R_n T; for 1 <= m < n, R_{n-1}(T - m) = (R_n T) - m and the cell of n - 1 stays at or moves one step left/up from the cell of n; for 1 <= k <= n - 2, M_k(R_n T) = {R_{n-k} U : U in M_k(T)} and M_k(T) = M_k(T') implies M_k(R_n T) = M_k(R_n T')."
+    - name: "lemma2_monotone_in_k"
+      informal: "Lemma 2 (Monotonicity in k): for 1 <= j <= k < n and T, T' in YT(n), equal j-minor sets imply equal k-minor sets and equal j-minor multisets imply equal k-minor multisets."
+    - name: "lemma3_minor_shapes"
+      informal: "Lemma 3 (Minor shapes): for every T in YT(n) and k < n, the set of shapes of tableaux in M_k(T) equals D_k(shape T), the set of Young subdiagrams of shape T of size n - k."
+    - name: "lemma4_ambiguous_triples"
+      informal: "Lemma 4 (Ambiguous triples, adapting Monks 2009 Cor. 3.4 and Lemmas 3.5-3.6): for 1 <= k < n and distinct addable cells c_1, c_2 of mu (|mu| = n - 1), (mu, c_1, c_2) is k-ambiguous iff both minimal rectangles rect(c_i) have size >= n - k + 1, and every ambiguous triple satisfies n <= k^2 + 2k - 1."
+    - name: "lemma5_step_and_lifting"
+      informal: "Lemma 5 (Step and lifting reduction): distinct colliding pairs at size n' + 1 either have distinct colliding prefixes at size n' or share a prefix whose shape forms an ambiguous triple; hence injectivity propagates from n_0 >= k^2 + 2k - 1 to all n >= n_0, and from n' to n' + 1 whenever every ambiguous triple at n' + 1 separates."
+    - name: "lemma6_top_part_invariance"
+      informal: "Lemma 6 (Top-part invariance): for u + m + k = n with m, k >= 1, the abstract k-step truncated reachability set Q_J(top_J(T)) equals the set of top-m parts of all k-minors of T, so distinct Q_J sets force M_k(T) != M_k(T')."
+    - name: "lemma7_two_row_deletion"
+      informal: "Lemma 7 (Two-row ballot word deletion): every ballot word w in {T, B}^n defines a valid two-row SYT T(w) in YT_2(n), and deleting entry idx + 1 corresponds to erasing w_idx and, if w_idx = T causes height -1, flipping the first height -1 letter from B to T."
+    - name: "theorem4_general_lower_bound"
+      informal: "Theorem 3 / Theorem 4 (Universal lower bound N(k) >= N_2(k) >= 3k): for every k >= 2, the block-word two-row tableaux T^{k+1} B^{k-1} T^{k-1} and T^{k+1} B^k T^{k-2} of size 3k - 1 are distinct with identical k-minor set S_k of exact cardinality (k + 4)(k - 1) / 2, and M_k is non-injective on YT_2(n) and YT(n) for every 2 <= n <= 3k - 1."
+    - name: "theorem8ab_two_row_propagation"
+      informal: "Theorem 10 / Theorem 8(a)-(b) (Two-row propagation and lower bound): for every k >= 2 and n_0 >= 3k - 1, injectivity of M_k on YT_2(n_0) propagates to YT_2(n) for all n >= n_0; for every 2 <= n <= 3k - 1, M_k is non-injective on YT_2(n)."
+    - name: "lemma8_hook_minor_multiset"
+      informal: "Proposition 20 / Lemma 8 (Hook minor multiset formula): for every hook word x of length >= k >= 1, every k-minor of hookTableau x is a hook tableau of word length |x| - k, and for every nonempty u of length |x| - k, the sequence multiplicity is k! * F_x(u), the k-subset multiplicity is F_x(u), and F_x(u) = cnt_x(u) + cnt_x(Ru) + cnt_x(Cu)."
+    - name: "lemma9_padding"
+      informal: "Lemma 21 / Lemma 9 (Right-padding invariance): for equal-length hook words w, w' and any suffix s, agreement of F_w and F_{w'} on all nonempty prefixes of u implies F_{ws}(u) = F_{w's}(u), and agreement through length t is preserved by right-padding with s."
+    - name: "lemma10_kdeck_hook_bridge"
+      informal: "Proposition 22 / Lemma 10 (Binary s-deck bridge): F_w(u) = cnt_{zw}(Ru) + cnt_{zw}(Cu) for any prefix letter z; any distinct length-L words v, v' (L >= s >= 2) with equal s-decks split as v = z :: w, v' = z' :: w' with w != w', equal F through length s - 1, and distinct hook tableaux hookTableau (w ++ pad) and hookTableau (w' ++ pad) in YT(k + s) sharing identical k-minor multisets (sequence and subset) for every k >= L - s and every suffix pad of length k + s - L."
+    - name: "theorem5_refute_conjecture_7_2"
+      informal: "Theorem 1 / Theorem 5 (Refutation of Erickson et al. Conjecture 7.2 for every k >= 8): the 12-entry hook tableaux 1 2 3 6 10 11 / 4 / 5 / 7 / 8 / 9 / 12 and 1 5 6 8 12 / 2 / 3 / 4 / 7 / 9 / 10 / 11 are distinct elements of YT(12) sharing all 8 length-3 hook minors with exact subset multiplicities {17, 42, 43, 66, 75, 79, 84, 89}, sequence multiplicities 8! times those values, and total sequence count 19,958,400; right-padding by every suffix s in {R, C}^{k-8} yields distinct colliding hook tableaux in YT(k + 4) under both conventions for every k >= 8."
+    - name: "theorem6_no_additive_multiset_bound"
+      informal: "Theorem 2 / Theorem 6 (No additive multiset bound n >= k + c): Thue-Morse pairs (A_j, B_j) have length 2^j, are distinct, and share equal j-decks for every j >= 1; hence mM_k is non-injective on YT(n) for every s >= 2, k >= 2^s - s, and 2 <= n <= k + s, refuting any constant additive bound n >= k + c; explicit OEIS A335892 witnesses further show non-injectivity on YT(k + 5) for all k >= 11 and on YT(k + 6) for all k >= 24."
+    - name: "theorem1_k3_sharpness_and_n14_triple"
+      informal: "Theorem 4 / Theorem 1(a)-(c) (k = 3 sharpness and unique n = 14 separation): X = 1 2 5 7 8 10 / 3 4 6 9 and X' = 1 3 5 7 8 10 / 2 4 6 9 are distinct elements of YT(10) sharing 22 distinct 3-minors, their prefixes collide for 4 <= n <= 10, and M_3 is non-injective for 2 <= n <= 10; ((4, 4, 3, 2), (2, 3), (3, 2)) (0-based) is the unique ambiguous triple for k = 3 and n >= 11 (up to swapping corners); and for every S in YT(13) of shape (4, 4, 3, 2), M_3 separates S + 14@(2, 3) from S + 14@(3, 2)."
+    - name: "theorem2_k4_lower_bound"
+      informal: "Theorem 6 / Theorem 2(a) (k = 4 sharp lower bound): Y = 1 2 5 7 8 10 12 / 3 4 6 9 11 and Y' = 1 3 5 7 8 10 12 / 2 4 6 9 11 are distinct elements of YT(12) sharing 51 distinct 4-minors, their prefixes collide for 4 <= n <= 12, and M_4 is non-injective on YT(n) for every 2 <= n <= 12."

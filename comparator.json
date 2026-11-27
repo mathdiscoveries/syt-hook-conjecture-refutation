@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SytHookConjectureRefutation.lemma1_largest_entry",
+    "SytHookConjectureRefutation.lemma2_monotone_in_k",
+    "SytHookConjectureRefutation.lemma3_minor_shapes",
+    "SytHookConjectureRefutation.lemma4_ambiguous_triples",
+    "SytHookConjectureRefutation.lemma5_step_and_lifting",
+    "SytHookConjectureRefutation.lemma6_top_part_invariance",
+    "SytHookConjectureRefutation.lemma7_two_row_deletion",
+    "SytHookConjectureRefutation.theorem4_general_lower_bound",
+    "SytHookConjectureRefutation.theorem8ab_two_row_propagation",
+    "SytHookConjectureRefutation.lemma8_hook_minor_multiset",
+    "SytHookConjectureRefutation.lemma9_padding",
+    "SytHookConjectureRefutation.lemma10_kdeck_hook_bridge",
+    "SytHookConjectureRefutation.theorem5_refute_conjecture_7_2",
+    "SytHookConjectureRefutation.theorem6_no_additive_multiset_bound",
+    "SytHookConjectureRefutation.theorem1_k3_sharpness_and_n14_triple",
+    "SytHookConjectureRefutation.theorem2_k4_lower_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
