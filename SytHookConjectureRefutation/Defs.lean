@@ -1,5 +1,6 @@
 /-
 Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Tyler B. Hughes
 -/
 module
@@ -10,7 +11,7 @@ module
 Zero-Mathlib pure core Lean 4 specification (zero imports, zero `Nat.sub`, zero `Nat.div`,
 zero `Nat.pred`, zero junk-value APIs) formalizing the exact jeu de taquin `k`-minor
 definitions of Erickson et al. (*J. Combin. Theory Ser. A*, 2025, Section 2) and all
-16 unconditional Lean theorems covering:
+16 frozen Lean theorem statements (no extra axioms beyond each statement) covering:
 
 * Lemmas 1–6 (largest-entry commutation, monotonicity in `k`, minor shapes, Monks's
   ambiguous-triple criterion and `k^2 + 2k - 1` bound, step/lifting lemma, top-part invariance);

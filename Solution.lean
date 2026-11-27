@@ -1,5 +1,6 @@
 /-
 Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Tyler B. Hughes
 -/
 module
@@ -20,7 +21,7 @@ zero `sorry`, zero `native_decide`, standard axioms `propext`,
 
 namespace SytHookConjectureRefutation
 
-/-! ### 7. Frozen Main Theorem Statements (16 Unconditional Theorems) -/
+/-! ### 7. Frozen Main Theorem Statements (16 Statements; No Extra Axioms) -/
 
 /-- **Claim L1 (Lemma 1):** Largest-entry commutation:
 (a) `T - n = R_n T`;
