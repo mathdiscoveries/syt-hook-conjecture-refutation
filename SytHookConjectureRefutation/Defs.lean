@@ -22,8 +22,8 @@ definitions of Erickson et al. (*J. Combin. Theory Ser. A*, 2025, Section 2) and
   of Erickson et al. Conjecture 7.2 for every `k ≥ 8`, no additive bound `n ≥ k + c` via
   Thue–Morse words for every `s ≥ 2` and `k ≥ 2^s - s`, plus sharper `s = 5` (`k ≥ 11`)
   and OEIS A335892 `s = 6` (`k ≥ 24`) witnesses);
-* Theorem 1 (`k = 3`) sharp lower bound (`2 ≤ n ≤ 10`), unique ambiguous triple at `n = 14`,
-  and pure-kernel separation of all 22 depth-4 top parts; plus Theorem 2 (`k = 4`) sharp
+* Theorem 1 (`k = 3`) lower bound (`2 ≤ n ≤ 10`), unique ambiguous triple at `n = 14`,
+  and pure-kernel separation of all 22 depth-4 top parts; plus Theorem 2 (`k = 4`)
   lower bound (`2 ≤ n ≤ 12`).
 -/
 

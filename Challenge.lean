@@ -22,8 +22,8 @@ definitions of Erickson et al. (*J. Combin. Theory Ser. A*, 2025, Section 2) and
   of Erickson et al. Conjecture 7.2 for every `k ≥ 8`, no additive bound `n ≥ k + c` via
   Thue–Morse words for every `s ≥ 2` and `k ≥ 2^s - s`, plus sharper `s = 5` (`k ≥ 11`)
   and OEIS A335892 `s = 6` (`k ≥ 24`) witnesses);
-* Theorem 1 (`k = 3`) sharp lower bound (`2 ≤ n ≤ 10`), unique ambiguous triple at `n = 14`,
-  and pure-kernel separation of all 22 depth-4 top parts; plus Theorem 2 (`k = 4`) sharp
+* Theorem 1 (`k = 3`) lower bound (`2 ≤ n ≤ 10`), unique ambiguous triple at `n = 14`,
+  and pure-kernel separation of all 22 depth-4 top parts; plus Theorem 2 (`k = 4`)
   lower bound (`2 ≤ n ≤ 12`).
 -/
 
@@ -824,7 +824,7 @@ theorem theorem6_no_additive_multiset_bound :
     (∀ k : Nat, 24 ≤ k → ¬ InjectiveMinorMultiset k (k + 6)) := by
   sorry
 
-/-- **Claim T1a (Theorem 1 Sharp Lower Bound and Unique `n = 14` Ambiguous Triple):**
+/-- **Claim T1a (Theorem 1 Lower Bound and Unique `n = 14` Ambiguous Triple):**
 (a) `k3CounterTableauA` and `k3CounterTableauB` are distinct `SYT 10` with 22 common
     `3`-minors, their `n`-entry prefixes for `4 ≤ n ≤ 10` are distinct `SYT n` with equal
     `M_3`, and `M_3` is not injective on `YT(n)` for every `2 ≤ n ≤ 10`;
@@ -853,7 +853,7 @@ theorem theorem1_k3_sharpness_and_n14_triple :
       ¬ EqualMinorSets 3 (addCellToRow S 2 14) (addCellToRow S 3 14)) := by
   sorry
 
-/-- **Claim T2a (Theorem 2 `k = 4` Sharp Lower Bound):**
+/-- **Claim T2a (Theorem 2 `k = 4` Lower Bound):**
 `k4CounterTableauA` and `k4CounterTableauB` are distinct `SYT 12` with 51 common `4`-minors,
 their `n`-entry prefixes for `4 ≤ n ≤ 12` are distinct `SYT n` with equal `M_4`, and
 `M_4` is not injective on `YT(n)` for every `2 ≤ n ≤ 12`. -/

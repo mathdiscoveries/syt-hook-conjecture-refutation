@@ -36,9 +36,19 @@
       "resource_type": "publication-article"
     },
     {
+      "identifier": "https://arxiv.org/abs/2201.12671",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "10.1016/j.jcta.2021.105578",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1109/ISCIT.2019.8905191",
+      "relation": "references",
+      "resource_type": "publication-conferencepaper"
     },
     {
       "identifier": "https://oeis.org/A335892",

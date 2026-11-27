@@ -10,7 +10,7 @@ public import SytHookConjectureRefutation.Defs
 /-!
 # Hook Tableaux, Binary `s`-Decks, Refutation of Conjecture 7.2, and No Additive Bound
 
-Proves unconditionally in pure core Lean 4 (zero Mathlib, zero `sorry`, zero `native_decide`):
+Proves in pure core Lean 4 (zero Mathlib, zero `sorry`, zero `native_decide`, no extra axioms beyond each statement):
 * `lemma8_hook_minor_multiset_impl` (Lemma 8: `k! F_x(u)` sequence count, `F_x(u)` subset count,
   and `F_x(u) = cnt_x(u) + cnt_x(Ru) + cnt_x(Cu)`);
 * `lemma9_padding_impl` (Lemma 9: right-padding invariance of `F_w`);

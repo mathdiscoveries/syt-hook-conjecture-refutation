@@ -261,7 +261,7 @@ theorem theorem6_no_additive_multiset_bound :
     (∀ k : Nat, 11 ≤ k → ¬ InjectiveMinorMultiset k (k + 5)) ∧
     (∀ k : Nat, 24 ≤ k → ¬ InjectiveMinorMultiset k (k + 6)) := theorem6_no_additive_multiset_bound_impl
 
-/-- **Claim T1a (Theorem 1 Sharp Lower Bound and Unique `n = 14` Ambiguous Triple):**
+/-- **Claim T1a (Theorem 1 Lower Bound and Unique `n = 14` Ambiguous Triple):**
 (a) `k3CounterTableauA` and `k3CounterTableauB` are distinct `SYT 10` with 22 common
     `3`-minors, their `n`-entry prefixes for `4 ≤ n ≤ 10` are distinct `SYT n` with equal
     `M_3`, and `M_3` is not injective on `YT(n)` for every `2 ≤ n ≤ 10`;
@@ -289,7 +289,7 @@ theorem theorem1_k3_sharpness_and_n14_triple :
     (∀ S : Tableau, IsSYT 13 S → shape S = [4, 4, 3, 2] →
       ¬ EqualMinorSets 3 (addCellToRow S 2 14) (addCellToRow S 3 14)) := theorem1_k3_sharpness_and_n14_triple_impl
 
-/-- **Claim T2a (Theorem 2 `k = 4` Sharp Lower Bound):**
+/-- **Claim T2a (Theorem 2 `k = 4` Lower Bound):**
 `k4CounterTableauA` and `k4CounterTableauB` are distinct `SYT 12` with 51 common `4`-minors,
 their `n`-entry prefixes for `4 ≤ n ≤ 12` are distinct `SYT n` with equal `M_4`, and
 `M_4` is not injective on `YT(n)` for every `2 ≤ n ≤ 12`. -/

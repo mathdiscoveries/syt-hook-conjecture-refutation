@@ -18,7 +18,7 @@ Pure-kernel Lean 4 proofs (zero Mathlib, zero `sorry`, zero `native_decide`) of:
   and `YT(n)` for every `2 ≤ n ≤ 3k - 1`;
 * **Claim T8ab (`theorem8ab_two_row_propagation_impl`)**: two-row injectivity propagation from
   `n₀ ≥ 3k - 1` to all `n ≥ n₀` and sharpness bound;
-* **Claim T2a (`theorem2_k4_lower_bound_impl`)**: sharp lower bound `N(4) ≥ 13` via the explicit
+* **Claim T2a (`theorem2_k4_lower_bound_impl`)**: lower bound `N(4) ≥ 13` via the explicit
   12-entry pair `k4CounterTableauA, k4CounterTableauB`.
 -/
 

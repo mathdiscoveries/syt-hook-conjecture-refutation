@@ -1784,7 +1784,7 @@ theorem k3N14_all_sep (c3 : List (Nat × Nat)) (hc3 : c3 ∈ validChains3 [4, 4,
 theorem k3Tgt_ballot : k3Tgt.all (isBallotFromBool 0 0) = true := by decide
 theorem k3Tgt_nodup : listNodupWords k3Tgt = true := by decide
 
-/-- **Claim T1a (Theorem 1 Sharp Lower Bound and Unique `n = 14` Ambiguous Triple):**
+/-- **Claim T1a (Theorem 1 Lower Bound and Unique `n = 14` Ambiguous Triple):**
 (a) `k3CounterTableauA` and `k3CounterTableauB` are distinct `SYT 10` with 22 common
     `3`-minors, their `n`-entry prefixes for `4 ≤ n ≤ 10` are distinct `SYT n` with equal
     `M_3`, and `M_3` is not injective on `YT(n)` for every `2 ≤ n ≤ 10`;

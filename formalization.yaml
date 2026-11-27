@@ -23,7 +23,7 @@ sources:
     location: "https://mathdiscoveries.org/results/syt-hook-conjecture-refutation"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion preprint stating and proving all 16 compared theorems in writing; this package formalizes 8 of 13 main results (62%) plus 8 supporting lemmas (16 of 21 all proved claims in total) in pure core Lean 4 (zero Mathlib imports), while 5 main results (exact thresholds N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18, small-k multiset sharpness for 2 <= k <= 6, and two-row thresholds N_2(2..8)) rely on archived independent computational certificates. Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+    note: "Companion Draft 3 preprint (18 pp., condensed journal form with Appendices A-B) stating and proving all 16 compared theorems in writing; this package formalizes 8 of 13 main results (62%) plus 8 supporting lemmas (16 of 21 all proved claims in total) in pure core Lean 4 (zero Mathlib imports), while 5 main results (exact thresholds N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18, small-k multiset sharpness for 2 <= k <= 6, and two-row thresholds N_2(2..8)) combine the Lean lifting and lower-bound lemmas with archived independent computational certificates. An uncounted companion-bundle supplement (lean-extra/, proving N_2(2) and N_2(3) and finite-base reductions) sits outside the audited 16-theorem library and is not part of this Palomar comparison. Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
   - title: "Young tableau reconstruction via minors"
     authors:
       - "William Q. Erickson"
@@ -46,6 +46,17 @@ sources:
     location: "https://zbmath.org/1228.05047"
     relationship: adapts
     note: "J. Combin. Theory Ser. A 116 (2009), no. 1, 76-91 (Zbl 1228.05047). Poses the SYT set-reconstruction problem (Subsection 4.3) and proves the partition ambiguity criterion and k^2 + 2k - 1 bound (Corollary 3.4, Lemmas 3.5-3.6) adapted and proved in lemma4_ambiguous_triples; read in full from author copy dated 2008-07-18 (publisher page not compared)."
+  - title: "The gapped k-deck problem"
+    authors:
+      - "Jonas Golm"
+      - "Mina Nahvi"
+      - "Ryan Gabrys"
+      - "Olgica Milenkovic"
+    id: "https://arxiv.org/abs/2201.12671"
+    type: paper
+    location: "https://arxiv.org/abs/2201.12671"
+    relationship: adapts
+    note: "arXiv:2201.12671v2 (also in Proc. IEEE ISIT 2022, 49-54; read in full from arXiv:2201.12671v2). Lemma 1 (crediting Manvel et al., Discrete Math. 94, 1991, which remains unread [to check] and is therefore not listed as a source) gives the binary doubling identity adapted and proved by induction for the Thue-Morse pairs (A_j, B_j) in theorem6_no_additive_multiset_bound."
   - title: "Reconstructing Young tableaux"
     authors:
       - "Alan J. Cain"
@@ -55,6 +66,19 @@ sources:
     location: "https://doi.org/10.1016/j.jcta.2021.105578"
     relationship: background
     note: "J. Combin. Theory Ser. A 187 (2022), 105578 (arXiv:2101.11995). Solves k = 1 with sharp bound N(1) = 5 (Theorem 3.7, Corollary 4.1) and poses Open Problem 5.1 for k >= 2 sets and multisets; read in full from arXiv:2101.11995."
+  - title: "On the number of distinct k-decks: enumeration and bounds"
+    authors:
+      - "Johan Chrisnata"
+      - "Han Mao Kiah"
+      - "Sankeerth Rao"
+      - "Alexander Vardy"
+      - "Eitan Yaakobi"
+      - "Hanwen Yao"
+    id: "doi:10.1109/ISCIT.2019.8905191"
+    type: paper
+    location: "https://doi.org/10.1109/ISCIT.2019.8905191"
+    relationship: background
+    note: "Proc. 19th Int. Symp. Commun. Inf. Technol. (ISCIT), IEEE, 2019, 519-524 (read in full from NSF public-access copy). Proves S(6) = 30 computationally (Theorem 7) and cites Manvel et al. Example 4 for S(6) <= 30 (Theorem 3); background context for the length-30 equal-6-deck pair verified inside the Lean 4 kernel in theorem6_no_additive_multiset_bound."
   - title: "OEIS A335892: Smallest value of N such that two distinct binary words of length N share the same n-deck"
     authors:
       - "OEIS Foundation Inc."
@@ -67,7 +91,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Main results: 8 of 13 in Lean (62%, plus 8 supporting lemmas = 16 compared Lean theorems covering 16 of 21 all proved claims, zero Mathlib imports, zero sorry, zero native_decide, standard axioms only) · 5 by Lean lifting/lower-bound lemmas plus independent computational certificates (exact thresholds N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18; small-k multiset sharpness for 2 <= k <= 6; two-row thresholds N_2(2..8)). Exact values of N(k) for k >= 7 (Conjecture 7.1 / Conjecture 12: N(k) = 3k for k >= 5) and Conjecture 7.2 at k = 7 for 15 <= n < N(7) remain open."
+  scope: "Main results: 8 of 13 in Lean (62%, plus 8 supporting lemmas = 16 compared Lean theorems covering 16 of 21 all proved claims, zero Mathlib imports, zero sorry, zero native_decide, standard axioms only) · 5 by Lean lifting/lower-bound lemmas plus independent computational certificates (exact thresholds N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18; small-k multiset sharpness for 2 <= k <= 6; two-row thresholds N_2(2..8)). An uncounted companion-bundle supplement (lean-extra/) sits outside this 16-theorem audited package. Exact values of N(k) for k >= 7 (Conjecture 7.1 / Conjecture 12: N(k) = 3k for k >= 5) and Conjecture 7.2 at k = 7 for 15 <= n < N(7) remain open."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -79,8 +103,10 @@ automation:
         - "gemini-4-neon"
         - "gpt-6.2-astra"
         - "claude-opus-5-5"
+        - "claude-fable-5-2"
+        - "gemini-4-carbon"
       framework: "AI research agents built and directed by Tyler B. Hughes"
-      tool_setup: "AI research agents built and directed by Tyler B. Hughes (statement-first pure-kernel Lean 4 formalization, blind cross-model back-translation and statement-fidelity audit, governed preprint and blind refereeing)."
+      tool_setup: "AI research agents built and directed by Tyler B. Hughes (statement-first pure-kernel Lean 4 formalization, blind cross-model back-translation and statement-fidelity audit, multi-draft cross-model governed preprint and blind refereeing)."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -90,13 +116,13 @@ automation:
   notes: "Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "None on the 16 compared Lean theorems; blind cross-family statement-fidelity audit (gpt-6.2-astra) confirmed all 16 compared Lean theorems exact (0 weaker, 0 different, 0 blocking reds) and 194/194 kernel-Expr checks matched. The 5 certificate-assisted main results of the companion paper (exact finite enumerations and lifting chains giving N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18, multiset sharpness for 2 <= k <= 6, and two-row thresholds N_2(2..8)) combine the Lean-proved lifting and lower-bound lemmas with archived independent computational certificates, so overall companion-paper coverage is 8 of 13 main results in Lean (62%) · 5 by Lean lemmas plus independent computational certificates (16 of 21 all proved claims in Lean, 76%). Exact values of N(k) for k >= 7 and Conjecture 7.2 at k = 7 on 15 <= n < N(7) remain open."
+  divergences: "None on the 16 compared Lean theorems; blind cross-family statement-fidelity audit (gpt-6.2-astra) confirmed all 16 compared Lean theorems exact (0 weaker, 0 different, 0 blocking reds) and 194/194 kernel-Expr checks matched. The 5 certificate-assisted main results of the companion paper (exact finite enumerations and lifting chains giving N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18, multiset sharpness for 2 <= k <= 6, and two-row thresholds N_2(2..8)) combine the Lean-proved lifting and lower-bound lemmas with archived independent computational certificates, so overall companion-paper coverage is 8 of 13 main results in Lean (62%) · 5 by Lean lemmas plus independent computational certificates (16 of 21 all proved claims in Lean, 76%). An uncounted companion-bundle supplement (lean-extra/) sits outside this 16-theorem audited library and is excluded from the counted coverage. Exact values of N(k) for k >= 7 and Conjecture 7.2 at k = 7 on 15 <= n < N(7) remain open."
 
 review:
   status: agent-reviewed
   reviewers:
     - "AI review agents directed by Tyler B. Hughes"
-  notes: "All 16 compared theorem implementations are checked via SytHookConjectureRefutation/Verify.lean (zero sorry, zero native_decide, standard axioms propext, Classical.choice, Quot.sound only), and all 16 compared theorems in Solution.lean match Challenge.lean via kernel-Expr Comparator. Mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline. No human mathematician has yet refereed the proof."
+  notes: "All 16 compared theorem implementations are checked via SytHookConjectureRefutation/Verify.lean (zero sorry, zero native_decide, standard axioms propext, Classical.choice, Quot.sound only), and all 16 compared theorems in Solution.lean match Challenge.lean via official lake comparator (comparator.json, Lean default kernel acceptance verified locally). Mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "SytHookConjectureRefutation"
