@@ -17,7 +17,12 @@
     "SytHookConjectureRefutation.theorem5_refute_conjecture_7_2",
     "SytHookConjectureRefutation.theorem6_no_additive_multiset_bound",
     "SytHookConjectureRefutation.theorem1_k3_sharpness_and_n14_triple",
-    "SytHookConjectureRefutation.theorem2_k4_lower_bound"
+    "SytHookConjectureRefutation.theorem2_k4_lower_bound",
+    "SytHookConjectureRefutation.theorem_k2_threshold",
+    "SytHookConjectureRefutation.theorem_k3_threshold",
+    "SytHookConjectureRefutation.theorem_k4_threshold",
+    "SytHookConjectureRefutation.theorem_multiset_k2_to_k4_and_all_lower_bounds",
+    "SytHookConjectureRefutation.theorem_tworow_thresholds_k2_to_k6"
   ],
   "definition_names": [],
   "permitted_axioms": [

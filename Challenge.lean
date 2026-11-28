@@ -872,4 +872,46 @@ theorem theorem2_k4_lower_bound :
     ∀ n : Nat, 2 ≤ n → n ≤ 12 → ¬ InjectiveMinorSet 4 n := by
   sorry
 
+/-! ### 8. Unconditional Pure-Kernel Small-`k` Set, Multiset, and Two-Row Thresholds (5 Statements) -/
+
+/-- **Claim T2-base (`N(2) = 8`, Erickson et al. 2025 Theorem 6.1):**
+For every `n ≥ 2`, `M_2` is injective on `YT(n)` if and only if `n ≥ 8`. -/
+theorem theorem_k2_threshold (n : Nat) (hn : 2 ≤ n) :
+    InjectiveMinorSet 2 n ↔ 8 ≤ n := by
+  sorry
+
+/-- **Claim T5 (Theorem 5 — Exact `k = 3` Set-Minor Threshold `N(3) = 11`):**
+For every `n ≥ 2`, `M_3` is injective on `YT(n)` if and only if `n ≥ 11`. -/
+theorem theorem_k3_threshold (n : Nat) (hn : 2 ≤ n) :
+    InjectiveMinorSet 3 n ↔ 11 ≤ n := by
+  sorry
+
+/-- **Claim T7a (Theorem 7, `k = 4` Half — Exact `k = 4` Set-Minor Threshold `N(4) = 13`):**
+For every `n ≥ 2`, `M_4` is injective on `YT(n)` if and only if `n ≥ 13`. -/
+theorem theorem_k4_threshold (n : Nat) (hn : 2 ≤ n) :
+    InjectiveMinorSet 4 n ↔ 13 ≤ n := by
+  sorry
+
+/-- **Claim T9-core (Theorem 9 — Sharp Multiset Thresholds `mM_2, mM_3, mM_4` and All `2 ≤ k ≤ 6` Lower Bounds):**
+(a) For every `2 ≤ k ≤ 6` and `2 ≤ n ≤ k + 3`, `mM_k` is not injective on `YT(n)`;
+(b) `mM_2` is injective on `YT(n)` iff `n ≥ 6` (`n ≥ 2`);
+(c) `mM_3` is injective on `YT(n)` iff `n ≥ 7` (`n ≥ 2`);
+(d) `mM_4` is injective on `YT(n)` iff `n ≥ 8` (`n ≥ 2`). -/
+theorem theorem_multiset_k2_to_k4_and_all_lower_bounds :
+    (∀ k n, 2 ≤ k → k ≤ 6 → 2 ≤ n → n ≤ k + 3 → ¬ InjectiveMinorMultiset k n) ∧
+    (∀ n, 2 ≤ n → (InjectiveMinorMultiset 2 n ↔ 6 ≤ n)) ∧
+    (∀ n, 2 ≤ n → (InjectiveMinorMultiset 3 n ↔ 7 ≤ n)) ∧
+    (∀ n, 2 ≤ n → (InjectiveMinorMultiset 4 n ↔ 8 ≤ n)) := by
+  sorry
+
+/-- **Claim T11-core (Theorem 11 — Exact Two-Row Thresholds `N_2(2)..N_2(6)`):**
+`N_2(2) = 8`, `N_2(3) = 11`, `N_2(4) = 13`, `N_2(5) = 15`, and `N_2(6) = 18`. -/
+theorem theorem_tworow_thresholds_k2_to_k6 :
+    (∀ n, 2 ≤ n → (InjectiveTwoRowMinorSet 2 n ↔ 8 ≤ n)) ∧
+    (∀ n, 2 ≤ n → (InjectiveTwoRowMinorSet 3 n ↔ 11 ≤ n)) ∧
+    (∀ n, 2 ≤ n → (InjectiveTwoRowMinorSet 4 n ↔ 13 ≤ n)) ∧
+    (∀ n, 2 ≤ n → (InjectiveTwoRowMinorSet 5 n ↔ 15 ≤ n)) ∧
+    (∀ n, 2 ≤ n → (InjectiveTwoRowMinorSet 6 n ↔ 18 ≤ n)) := by
+  sorry
+
 end SytHookConjectureRefutation

@@ -6,8 +6,9 @@ Authors: Tyler B. Hughes
 module
 
 import SytHookConjectureRefutation
+import SytHookConjectureRefutation.MaxLeanThresholds
 
--- Axiom audit for all 16 frozen public theorem implementations of SytHookConjectureRefutation
+-- Axiom audit for all 21 frozen public theorem implementations of SytHookConjectureRefutation
 #print axioms SytHookConjectureRefutation.lemma1_largest_entry_impl
 #print axioms SytHookConjectureRefutation.lemma2_monotone_in_k_impl
 #print axioms SytHookConjectureRefutation.lemma3_minor_shapes_impl
@@ -24,3 +25,8 @@ import SytHookConjectureRefutation
 #print axioms SytHookConjectureRefutation.theorem6_no_additive_multiset_bound_impl
 #print axioms SytHookConjectureRefutation.theorem1_k3_sharpness_and_n14_triple_impl
 #print axioms SytHookConjectureRefutation.theorem2_k4_lower_bound_impl
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_k2_threshold
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_k3_threshold
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_k4_threshold
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_multiset_k2_to_k4_and_all_lower_bounds
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_tworow_thresholds_k2_to_k6

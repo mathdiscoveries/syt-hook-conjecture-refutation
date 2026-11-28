@@ -6,11 +6,12 @@ Authors: Tyler B. Hughes
 module
 
 public import SytHookConjectureRefutation
+public import SytHookConjectureRefutation.MaxLeanThresholds
 
 /-!
 # Palomar Solution Module for `SytHookConjectureRefutation`
 
-Declares and proves all 16 compared theorems of `Challenge.lean` in
+Declares and proves all 21 compared theorems of `Challenge.lean` in
 `namespace SytHookConjectureRefutation`, delegating directly to the proved
 pure-kernel `SytHookConjectureRefutation` library (zero Mathlib imports,
 zero `sorry`, zero `native_decide`, standard axioms `propext`,
@@ -306,5 +307,39 @@ theorem theorem2_k4_lower_bound :
       prefixTableau n k4CounterTableauA ≠ prefixTableau n k4CounterTableauB ∧
       EqualMinorSets 4 (prefixTableau n k4CounterTableauA) (prefixTableau n k4CounterTableauB)) ∧
     ∀ n : Nat, 2 ≤ n → n ≤ 12 → ¬ InjectiveMinorSet 4 n := theorem2_k4_lower_bound_impl
+
+/-! ### 8. Unconditional Pure-Kernel Small-`k` Set, Multiset, and Two-Row Thresholds (5 Statements) -/
+
+/-- **Claim T2-base (`N(2) = 8`, Erickson et al. 2025 Theorem 6.1):**
+For every `n ≥ 2`, `M_2` is injective on `YT(n)` if and only if `n ≥ 8`. -/
+theorem theorem_k2_threshold (n : Nat) (hn : 2 ≤ n) :
+    InjectiveMinorSet 2 n ↔ 8 ≤ n := MaxLean.theorem_k2_threshold n hn
+
+/-- **Claim T5 (Theorem 5 — Exact `k = 3` Set-Minor Threshold `N(3) = 11`):**
+For every `n ≥ 2`, `M_3` is injective on `YT(n)` if and only if `n ≥ 11`. -/
+theorem theorem_k3_threshold (n : Nat) (hn : 2 ≤ n) :
+    InjectiveMinorSet 3 n ↔ 11 ≤ n := MaxLean.theorem_k3_threshold n hn
+
+/-- **Claim T7a (Theorem 7, `k = 4` Half — Exact `k = 4` Set-Minor Threshold `N(4) = 13`):**
+For every `n ≥ 2`, `M_4` is injective on `YT(n)` if and only if `n ≥ 13`. -/
+theorem theorem_k4_threshold (n : Nat) (hn : 2 ≤ n) :
+    InjectiveMinorSet 4 n ↔ 13 ≤ n := MaxLean.theorem_k4_threshold n hn
+
+/-- **Claim T9-core (Theorem 9 — Sharp Multiset Thresholds `mM_2, mM_3, mM_4` and All `2 ≤ k ≤ 6` Lower Bounds):** -/
+theorem theorem_multiset_k2_to_k4_and_all_lower_bounds :
+    (∀ k n, 2 ≤ k → k ≤ 6 → 2 ≤ n → n ≤ k + 3 → ¬ InjectiveMinorMultiset k n) ∧
+    (∀ n, 2 ≤ n → (InjectiveMinorMultiset 2 n ↔ 6 ≤ n)) ∧
+    (∀ n, 2 ≤ n → (InjectiveMinorMultiset 3 n ↔ 7 ≤ n)) ∧
+    (∀ n, 2 ≤ n → (InjectiveMinorMultiset 4 n ↔ 8 ≤ n)) :=
+  MaxLean.theorem_multiset_k2_to_k4_and_all_lower_bounds
+
+/-- **Claim T11-core (Theorem 11 — Exact Two-Row Thresholds `N_2(2)..N_2(6)`):** -/
+theorem theorem_tworow_thresholds_k2_to_k6 :
+    (∀ n, 2 ≤ n → (InjectiveTwoRowMinorSet 2 n ↔ 8 ≤ n)) ∧
+    (∀ n, 2 ≤ n → (InjectiveTwoRowMinorSet 3 n ↔ 11 ≤ n)) ∧
+    (∀ n, 2 ≤ n → (InjectiveTwoRowMinorSet 4 n ↔ 13 ≤ n)) ∧
+    (∀ n, 2 ≤ n → (InjectiveTwoRowMinorSet 5 n ↔ 15 ≤ n)) ∧
+    (∀ n, 2 ≤ n → (InjectiveTwoRowMinorSet 6 n ↔ 18 ≤ n)) :=
+  MaxLean.theorem_tworow_thresholds_k2_to_k6
 
 end SytHookConjectureRefutation
