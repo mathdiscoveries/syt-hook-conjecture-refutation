@@ -57,7 +57,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1016/0012-365X(91)90026-X"
     relationship: independently-proves
-    note: "Discrete Math. 94 (1991), no. 3, 209-219 (read in full from the Elsevier open-archive copy, 11 pp.). Lemma 5 (p. 213) and Example 3 (p. 214) establish the binary Thue-Morse doubling construction giving S(k) <= 2^k, and Example 4(b)-(d) (p. 214) give explicit equal-deck pairs of lengths 12, 16, and 30 for k = 4, 5, 6. Part (a) of theorem6_no_additive_multiset_bound independently proves by induction over {R, C} that the Thue-Morse words A_j, B_j of length 2^j are distinct and share equal j-decks, and parts (d)-(e) together with theorem5_refute_conjecture_7_2 verify the length-12, length-16, and length-30 pairs directly inside the Lean 4 kernel."
+    note: "Discrete Math. 94 (1991), no. 3, 209-219 (read in full from the Elsevier open-archive copy, 11 pp.). Lemma 5 (p. 213) and Example 3 (p. 214) establish the binary Thue-Morse doubling construction giving S(k) <= 2^k, and Example 4(b)-(d) (p. 214) give explicit equal-deck pairs of lengths 12, 16, and 30 for k = 4, 5, 6. Part (a) of theorem6_no_additive_multiset_bound independently proves by induction over {R, C} that the Thue-Morse words A_j, B_j of length 2^j are distinct and share equal j-decks, and part (c) together with theorem5_refute_conjecture_7_2 verify the Example 4(b) reversed pair (equal by Lemma 4(c)) and the Example 4(c)-(d) length-16 and length-30 pairs directly inside the Lean 4 kernel."
   - title: "The gapped k-deck problem"
     authors:
       - "Jonas Golm"
@@ -82,7 +82,7 @@ sources:
     authors:
       - "Johan Chrisnata"
       - "Han Mao Kiah"
-      - "Sankeerth Rao"
+      - "Sankeerth Rao Karingula"
       - "Alexander Vardy"
       - "Eitan Yaakobi"
       - "Hanwen Yao"
