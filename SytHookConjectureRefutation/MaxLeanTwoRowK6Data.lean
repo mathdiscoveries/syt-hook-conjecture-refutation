@@ -6,6 +6,7 @@ Authors: Tyler B. Hughes
 module
 
 public import SytHookConjectureRefutation.MaxLeanTwoRowSparse
+import SytHookConjectureRefutation.MaxLeanTwoRowBalanced -- build-order serialization (prevents runner OOM)
 
 @[expose] public section
 

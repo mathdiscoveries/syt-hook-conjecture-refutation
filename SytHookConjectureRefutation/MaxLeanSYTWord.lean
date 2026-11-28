@@ -6,6 +6,7 @@ Authors: Tyler B. Hughes
 module
 
 public import SytHookConjectureRefutation.MaxLeanSYTMasked
+import SytHookConjectureRefutation.MaxLeanK4Data -- build-order serialization (prevents runner OOM)
 
 /-!
 # Fast `O(n)` Word-Level Jeu de Taquin & Single-Pass Fused `SYTTrie` Engine

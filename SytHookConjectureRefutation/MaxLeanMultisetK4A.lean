@@ -8,6 +8,7 @@ module
 public import SytHookConjectureRefutation.MaxLeanK4Data
 public import SytHookConjectureRefutation.MaxLeanSYTWord
 import SytHookConjectureRefutation.MaxLeanK4N13 -- build-order serialization to cap CI peak RSS
+import SytHookConjectureRefutation.MaxLeanK4 -- build-order serialization (prevents runner OOM)
 
 @[expose] public section
 
