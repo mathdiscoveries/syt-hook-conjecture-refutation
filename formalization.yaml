@@ -57,7 +57,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1016/0012-365X(91)90026-X"
     relationship: independently-proves
-    note: "Discrete Math. 94 (1991), no. 3, 209-219 (zbMATH Zbl 0746.05045; publisher full text behind ScienceDirect Cloudflare challenge [to check], so no internal lemma or example numbers are claimed directly from the journal PDF). Part (a) of theorem6_no_additive_multiset_bound independently proves by induction over {R, C} that the Thue-Morse words A_j, B_j of length 2^j are distinct and share equal j-decks, establishing the binary non-reconstructibility bound S(k) <= 2^k (failure for k < log_2 n reported in Zbl 0746.05045 and quoted via Golm et al. 2022, Lemma 1)."
+    note: "Discrete Math. 94 (1991), no. 3, 209-219 (read in full from the Elsevier open-archive copy, 11 pp.). Lemma 5 (p. 213) and Example 3 (p. 214) establish the binary Thue-Morse doubling construction giving S(k) <= 2^k, and Example 4(b)-(d) (p. 214) give explicit equal-deck pairs of lengths 12, 16, and 30 for k = 4, 5, 6. Part (a) of theorem6_no_additive_multiset_bound independently proves by induction over {R, C} that the Thue-Morse words A_j, B_j of length 2^j are distinct and share equal j-decks, and parts (d)-(e) together with theorem5_refute_conjecture_7_2 verify the length-12, length-16, and length-30 pairs directly inside the Lean 4 kernel."
   - title: "The gapped k-deck problem"
     authors:
       - "Jonas Golm"
@@ -90,7 +90,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1109/ISCIT.2019.8905191"
     relationship: background
-    note: "Proc. 19th Int. Symp. Commun. Inf. Technol. (ISCIT), IEEE, 2019, 519-524 (read in full from NSF public-access copy). Proves S(6) = 30 computationally (Theorem 7) and cites Manvel et al. Example 4 for S(6) <= 30 (Theorem 3); background context for the length-30 equal-6-deck pair verified inside the Lean 4 kernel in theorem6_no_additive_multiset_bound."
+    note: "Proc. 19th Int. Symp. Commun. Inf. Technol. (ISCIT), IEEE, 2019, 519-524 (read in full from NSF public-access copy). Proves S(6) = 30 computationally (Theorem 7) and cites Manvel et al. Example 4 for S(6) <= 30 (Theorem 3); Theorem 3 (S(6) <= 30) is reproved inside the Lean 4 kernel as an internal step of theorem6_no_additive_multiset_bound."
   - title: "OEIS A335892: Smallest value of N such that two distinct binary words of length N share the same n-deck"
     authors:
       - "OEIS Foundation Inc."
