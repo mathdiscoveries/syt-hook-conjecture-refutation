@@ -23,7 +23,7 @@ sources:
     location: "https://mathdiscoveries.org/results/syt-hook-conjecture-refutation"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion governed preprint (Draft 4) stating and proving all 21 compared theorems in writing; this package formalizes 9 of 13 main results unconditionally (69%, including full N(3) = 11) plus 8 supporting lemmas (17 of 21 all proved claims completely in pure core Lean 4, zero Mathlib imports) and proves substantial unconditional sub-theorems (N(2) = 8, N(4) = 13, mM_2..mM_4 + all 2 <= k <= 6 multiset lower bounds, and N_2(2)..N_2(6)) plus atomic external-compute-scale reductions for all 4 remaining certificate-assisted main results (N(5) = 15, N(6) = 18, mM_5/mM_6 upper checks, and N_2(7)/N_2(8) bases). Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+    note: "Companion governed preprint (Draft 4) stating and proving all 21 compared theorems in writing; this package formalizes 9 of 13 main results unconditionally (69%, including full N(3) = 11) plus 8 supporting lemmas (17 of 21 all proved claims completely in pure core Lean 4, zero Mathlib imports) and proves substantial unconditional sub-theorems (N(2) = 8, N(4) = 13, mM_2..mM_4 + all 2 <= k <= 6 multiset lower bounds, and N_2(2)..N_2(6)) plus atomic external-compute-scale reductions for all 4 remaining certificate-assisted main results (N(5) = 15, N(6) = 18, mM_5/mM_6 upper checks, and N_2(7)/N_2(8) bases). Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
   - title: "Young tableau reconstruction via minors"
     authors:
       - "William Q. Erickson"
@@ -117,15 +117,15 @@ automation:
         - "claude-opus-5-5"
         - "claude-fable-5-2"
         - "gemini-4-carbon"
-      framework: "AI research agents built and directed by Tyler B. Hughes"
-      tool_setup: "AI research agents built and directed by Tyler B. Hughes (statement-first pure-kernel Lean 4 formalization, blind cross-model back-translation and statement-fidelity audit, multi-draft cross-model governed preprint and blind refereeing)."
+      framework: "AI systems built and directed by Tyler B. Hughes"
+      tool_setup: "AI systems built and directed by Tyler B. Hughes (statement-first pure-kernel Lean 4 formalization, blind cross-model back-translation and statement-fidelity audit, multi-draft cross-model governed preprint and blind refereeing)."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel Lean 4 formalization with zero Mathlib dependencies, blind cross-model back-translation, and blind statement-fidelity verification."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None on the 21 compared Lean theorems; blind cross-family statement-fidelity audits confirmed all 16 original compared Lean theorems and all 5 newly added threshold/multiset/two-row theorems exact (0 weaker, 0 different, 0 blocking reds). The 4 remaining certificate-assisted main results of the companion paper combine these unconditional pure-kernel Lean sub-theorems (N(4) = 13, mM_2..mM_4 + all 2 <= k <= 6 multiset lower bounds, N_2(2)..N_2(6)) and atomic pure-kernel reductions with archived independent C and Python certificates for the large-state-space bases (N(5) = 15, N(6) = 18, mM_5/mM_6 intermediate checks, N_2(7) = 21, N_2(8) = 24), so overall companion-paper coverage is 9 of 13 main results completely in pure core Lean 4 (69%, 17 of 21 all proved claims) plus partial pure-kernel hardening of all 4 remaining certificate-assisted main results. Exact values of N(k) for k >= 7 and Conjecture 7.2 at k = 7 on 15 <= n < N(7) remain open."
@@ -181,3 +181,5 @@ alignment:
       informal: "Theorem 9 core (Small-k multiset sharpness, unconditional pure-kernel Lean 4): mM_k is non-injective on YT(n) for every 2 <= k <= 6 and 2 <= n <= k + 3; and for every n >= 2, mM_2 is injective iff n >= 6, mM_3 is injective iff n >= 7, and mM_4 is injective iff n >= 8."
     - name: "theorem_tworow_thresholds_k2_to_k6"
       informal: "Theorem 11 core (Exact two-row set-minor thresholds N_2(2)..N_2(6), unconditional pure-kernel Lean 4): for every n >= 2, M_k is injective on YT_2(n) iff n >= N_2(k) with N_2(2) = 8, N_2(3) = 11, N_2(4) = 13, N_2(5) = 15, and N_2(6) = 18."
+
+acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to William Q. Erickson, Maria Monks, B. Manvel, and Jonas Golm and cited authors in sources."
