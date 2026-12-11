@@ -107,7 +107,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24519849"
     relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Y. Fang, preprint, Zenodo (2026-11-25, v1.0; PDF text and supplement README read; supplement code not run, proofs not checked by us). Precedes our 2026-11-28 public release by about 3 days on N(k) >= 3k for k >= 3 (Theorem 1) and the four exact set thresholds N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18 (Theorem 2), also proves family F2 ((T^k B^{k-1} T^k, T^k B^k T^{k-1}) for k >= 3 in Section 3.2, eqs. (4)-(5), with k = 2 direct), and quotes the unread JCTA 209 (2025) Conjecture 7.1 as n >= 2k + 5 for k >= 3 (unverified against the journal text; refuted for k >= 6 if that quotation holds); does not treat mM_k or Conjecture 7.2."
+    note: "Y. Fang, preprint, Zenodo (2026-11-25, v1.0; PDF text and supplement README read; supplement code not run, proofs not checked by us). Precedes our 2026-11-28 public release by about 3 days on N(k) >= 3k for k >= 3 (Theorem 1) and the four exact set thresholds N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18 (Theorem 2), and quotes the unread JCTA 209 (2025) Conjecture 7.1 as n >= 2k + 5 for k >= 3 (unverified against the journal text; refuted for k >= 6 if that quotation holds); does not treat mM_k or Conjecture 7.2."
   - title: "Sharp reconstruction thresholds from sequential tableau minors"
     authors:
       - "Zixuan He"
@@ -117,49 +117,11 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Z. He, preprint, Zenodo (2026-12-04, v1.0; full 4-page PDF text read, no Lean or code shipped): claims sharp ordered-multiset mM_k thresholds 11, 13, 14, 15 for k = 7, 8, 9, 10, settling arXiv:2307.13161v1 Conjecture 7.2 at k = 7 for all n >= 11 (including 15 <= n < N(7)); finite base checks independently re-run, Theorem 1 checked by reading only; does not treat set thresholds N(k) or the k-subset convention."
-  - title: "Reconstructing partitions from their multisets of k-minors"
-    authors:
-      - "Pakawut Jiradilok"
-    id: "https://arxiv.org/abs/1610.05354"
-    type: paper
-    location: "https://arxiv.org/abs/1610.05354"
-    relationship: background
-    author_endorsement: n/a
-    note: "Preprint arXiv:1610.05354v1 (2016), read in full. Contextual background cited in the companion paper on skew-SYT-weighted partition reconstruction from k-minor multisets (without jeu de taquin)."
-  - title: "Permutation reconstruction from minors"
-    authors:
-      - "Mariana Raykova"
-    id: "doi:10.37236/1092"
-    type: paper
-    location: "https://doi.org/10.37236/1092"
-    relationship: background
-    author_endorsement: n/a
-    note: "Electron. J. Combin. 13(1) (2006), #R66, read in full. Contextual background cited in the companion paper on permutation reconstruction from minors."
-  - title: "Improvements on permutation reconstruction from minors"
-    authors:
-      - "Y. Ma"
-      - "W. Zhong"
-      - "X. Zhang"
-    id: "doi:10.3934/amc.2025044"
-    type: paper
-    location: "https://doi.org/10.3934/amc.2025044"
-    relationship: background
-    author_endorsement: n/a
-    note: "Adv. Math. Commun. 21 (2026), 95-106 (arXiv:2411.12718 read in full; journal page not compared). Contextual background cited in the companion paper on permutation minor reconstruction."
-  - title: "Reconstructing sequences"
-    authors:
-      - "Alex D. Scott"
-    id: "doi:10.1016/S0012-365X(96)00153-7"
-    type: paper
-    location: "https://doi.org/10.1016/S0012-365X(96)00153-7"
-    relationship: background
-    author_endorsement: n/a
-    note: "Discrete Math. 175(1-3) (1997), 231-238 (zbMATH Zbl 0890.05003 review only; full journal text unread). Contextual background cited in the companion paper on asymptotic binary k-deck reconstruction."
 
 related_formalizations: []
 
 status:
-  scope: "Main results: 9 of 13 in Lean (69%, 17 of 21 all proved claims, 21 compared Lean theorems in the VerifyDraft4/Verify.lean build covering unconditional N(2) = 8, N(3) = 11, N(4) = 13, multiset k = 2..4, and N_2(2..6); zero Mathlib imports, zero sorry, zero native_decide, standard axioms only) · 4 mixed results combining Lean lifting/lower-bound lemmas and partial pure-kernel threshold theorems with archived independent computational certificates (exact set thresholds N(5) = 15 and N(6) = 18; multiset sharpness at k = 5, 6; two-row thresholds N_2(7) = 21 and N_2(8) = 24; N(k) >= 3k for k >= 3 and N(3..6) were stated ~3 days earlier in Y. Fang, preprint, Zenodo 2026-11-25, doi:10.5281/zenodo.24519849). Exact set thresholds N(k) for k >= 7 (Erickson et al. arXiv:2307.13161v1 Conjecture 7.1: N(k) <= k^2 + 2k, open for k >= 7; unread JCTA 209, 2025 Conjecture 7.1 quoted by Fang as n >= 2k + 5 for k >= 3, unverified against the journal text, refuted for k >= 6 via 3k - 1 >= 2k + 5 if accurate; companion-paper Conjecture 12: M_k is injective on YT(n) iff n >= 3k for k >= 7, where lower bounds N(7) >= 21 and N(8) >= 24 are proved while exact equality N(7) = 21 and N(8) = 24 remains open), N_2(k) = 3k for k >= 9, families F3-F5 (family F2 is proved for all k >= 3 in Y. Fang, doi:10.5281/zenodo.24519849, Section 3.2 eqs. (4)-(5), with k = 2 direct), exact mM_k thresholds for k >= 11, and all k-subset thresholds remain open; arXiv:2307.13161v1 Conjecture 7.2 at k = 7 for 15 <= n < N(7) is claimed settled in Z. He, preprint, Zenodo (2026-12-04), doi:10.5281/zenodo.24807770 (finite checks independently re-run, Theorem 1 checked by reading only, no Lean or code shipped)."
+  scope: "Main results: 9 of 13 in Lean (69%, 17 of 21 all proved claims, 21 compared Lean theorems in the VerifyDraft4/Verify.lean build covering unconditional N(2) = 8, N(3) = 11, N(4) = 13, multiset k = 2..4, and N_2(2..6); zero Mathlib imports, zero sorry, zero native_decide, standard axioms only) · 4 mixed results combining Lean lifting/lower-bound lemmas and partial pure-kernel threshold theorems with archived independent computational certificates (exact set thresholds N(5) = 15 and N(6) = 18; multiset sharpness at k = 5, 6; two-row thresholds N_2(7) = 21 and N_2(8) = 24; N(k) >= 3k for k >= 3 and N(3..6) were stated ~3 days earlier in Y. Fang, preprint, Zenodo 2026-11-25, doi:10.5281/zenodo.24519849). Exact set thresholds N(k) for k >= 7 (Erickson et al. arXiv:2307.13161v1 Conjecture 7.1: N(k) <= k^2 + 2k, open for k >= 7; unread JCTA 209, 2025 Conjecture 7.1 quoted by Fang as n >= 2k + 5 for k >= 3, unverified against the journal text, refuted for k >= 6 if accurate; companion-paper Conjecture 12: M_k is injective on YT(n) iff n >= 3k for k >= 7, with N(7) >= 21 and N(8) >= 24), N_2(k) = 3k for k >= 9, families F2-F5, exact mM_k thresholds for k >= 11, and all k-subset thresholds remain open; arXiv:2307.13161v1 Conjecture 7.2 at k = 7 for 15 <= n < N(7) is claimed settled in Z. He, preprint, Zenodo (2026-12-04), doi:10.5281/zenodo.24807770 (finite checks independently re-run, Theorem 1 checked by reading only, no Lean or code shipped)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -179,7 +141,7 @@ automation:
   notes: "Generated and checked by AI systems. Recorded audit models appear in the internal repository metadata; prompt transcripts, session logs, and scrubbed model identities are omitted from the public export. No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "None on the 21 compared Lean theorems; automated statement-fidelity assessment confirmed all 21 compared Lean theorems exact (0 weaker, 0 different, 0 blocking reds) and 194/194 kernel-Expr checks matched. Unconditional pure-kernel theorems cover N(2) = 8 (theorem_k2_threshold), N(3) = 11 (theorem_k3_threshold), N(4) = 13 (theorem_k4_threshold), multiset thresholds for k = 2..4, and two-row thresholds N_2(2..6); the 4 mixed main results of the companion paper (exact set thresholds N(5) = 15 and N(6) = 18, multiset sharpness at k = 5, 6, and two-row thresholds N_2(7) = 21 and N_2(8) = 24) combine the Lean-proved lifting, lower-bound, and partial pure-kernel threshold theorems with archived independent computational certificates, so overall companion-paper coverage is 9 of 13 proved main results in Lean (69%, 17 of 21 all proved claims, 21 compared Lean theorems) · 4 mixed results (N(k) >= 3k for k >= 3 and N(3..6) were stated ~3 days earlier in Y. Fang, preprint, Zenodo 2026-11-25, doi:10.5281/zenodo.24519849). Exact set thresholds N(k) for k >= 7 (including arXiv:2307.13161v1 Conjecture 7.1, unread JCTA 209, 2025 Conjecture 7.1 quoted by Fang as n >= 2k + 5 — unverified against the journal text, and Conjecture 12 that M_k is injective on YT(n) iff n >= 3k for k >= 7, where lower bounds N(7) >= 21 and N(8) >= 24 are proved while exact equality N(7) = 21 and N(8) = 24 remains open), N_2(k) = 3k for k >= 9, families F3-F5 (family F2 is proved for all k >= 3 in Y. Fang, doi:10.5281/zenodo.24519849, Section 3.2 eqs. (4)-(5), with k = 2 direct), exact mM_k thresholds for k >= 11, and all k-subset thresholds remain open; arXiv:2307.13161v1 Conjecture 7.2 at k = 7 on 15 <= n < N(7) is claimed settled in Z. He, preprint, Zenodo (2026-12-04), doi:10.5281/zenodo.24807770 (finite checks independently re-run, Theorem 1 checked by reading only, no Lean or code shipped)."
+  divergences: "None on the 21 compared Lean theorems; automated statement-fidelity assessment confirmed all 21 compared Lean theorems exact (0 weaker, 0 different, 0 blocking reds) and 194/194 kernel-Expr checks matched. Unconditional pure-kernel theorems cover N(2) = 8 (theorem_k2_threshold), N(3) = 11 (theorem_k3_threshold), N(4) = 13 (theorem_k4_threshold), multiset thresholds for k = 2..4, and two-row thresholds N_2(2..6); the 4 mixed main results of the companion paper (exact set thresholds N(5) = 15 and N(6) = 18, multiset sharpness at k = 5, 6, and two-row thresholds N_2(7) = 21 and N_2(8) = 24) combine the Lean-proved lifting, lower-bound, and partial pure-kernel threshold theorems with archived independent computational certificates, so overall companion-paper coverage is 9 of 13 proved main results in Lean (69%, 17 of 21 all proved claims, 21 compared Lean theorems) · 4 mixed results (N(k) >= 3k for k >= 3 and N(3..6) were stated ~3 days earlier in Y. Fang, preprint, Zenodo 2026-11-25, doi:10.5281/zenodo.24519849). Exact set thresholds N(k) for k >= 7 (including arXiv:2307.13161v1 Conjecture 7.1, unread JCTA 209, 2025 Conjecture 7.1 quoted by Fang as n >= 2k + 5 — unverified against the journal text, N(7) >= 21, N(8) >= 24, and Conjecture 12 that M_k is injective on YT(n) iff n >= 3k for k >= 7), N_2(k) = 3k for k >= 9, families F2-F5, exact mM_k thresholds for k >= 11, and all k-subset thresholds remain open; arXiv:2307.13161v1 Conjecture 7.2 at k = 7 on 15 <= n < N(7) is claimed settled in Z. He, preprint, Zenodo (2026-12-04), doi:10.5281/zenodo.24807770 (finite checks independently re-run, Theorem 1 checked by reading only, no Lean or code shipped)."
 
 review:
   status: unchecked

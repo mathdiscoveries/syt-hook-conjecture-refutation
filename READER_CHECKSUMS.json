@@ -4,11 +4,38 @@
   "files": [
     {
       "path": "README.md",
-      "source_sha256": "7a787b87c0560f3f9bc84432436ed1d527a9faa0ff5f5cef34fcea89028bc340",
-      "source_lines": 54,
-      "reader_sha256": "db787c49495c02ef028a924e49d7f90cc09a372fe189cb3c7ab646c63ef2f64e",
-      "reader_lines": 56,
+      "source_sha256": "6805b5f47fab8d7c3f62af1da7269acb114328399d78587b053122bda73de1e4",
+      "source_lines": 50,
+      "reader_sha256": "d79181f20ec6ba88e29c845126a834a60415569d14ec103a37e6b312c41308e3",
+      "reader_lines": 52,
       "summary": "reader checksum note added"
+    },
+    {
+      "path": "SytHookConjectureRefutation/Defs.lean",
+      "source_sha256": "f3ccb340fe2eb21c68e04883ce061b8c4ace284acab9345fc763670ec0d77547",
+      "source_lines": 573,
+      "reader_sha256": "f3ccb340fe2eb21c68e04883ce061b8c4ace284acab9345fc763670ec0d77547",
+      "reader_lines": 573,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "128e5eea1b3a41a47d590df6f81c7802d8319c82a2651835c6a27681c1cd1689"
+    },
+    {
+      "path": "SytHookConjectureRefutation/Hooks.lean",
+      "source_sha256": "983846e4aa867233c0e33e7a1d3632415b2a8d7644a5014ae80824c51baaaaa7",
+      "source_lines": 2605,
+      "reader_sha256": "983846e4aa867233c0e33e7a1d3632415b2a8d7644a5014ae80824c51baaaaa7",
+      "reader_lines": 2605,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "48a0db22d54245bc41a9db3a58849058fd64aa7f8cc630fbb0bc570ba1678a0b"
+    },
+    {
+      "path": "SytHookConjectureRefutation/MaxLeanMultiset.lean",
+      "source_sha256": "96fd89b72f71ba808fa27e30cd9679b74c0981f345513154d73604d01b7b7306",
+      "source_lines": 94,
+      "reader_sha256": "96fd89b72f71ba808fa27e30cd9679b74c0981f345513154d73604d01b7b7306",
+      "reader_lines": 94,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "5fe2500b58e9eb7c34b9294b6eb87b1a989c791fed84efb0ec8a2640f2be2918"
     },
     {
       "path": "SytHookConjectureRefutation/fidelity.json",
@@ -28,10 +55,10 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "a094b266ee3ff1520a1088d818040a9d3629a7e8d82466b84ee8bb5ae3056ff9",
-      "source_lines": 233,
-      "reader_sha256": "13b9029975c716a5f9657b18b481a0e556f3bc3b41266918dc6d9c8faf492c2a",
-      "reader_lines": 233,
+      "source_sha256": "17fb36d859e63f937c97564713689c82c1e636be0acfe38de1f930bbbce81681",
+      "source_lines": 195,
+      "reader_sha256": "bf6595b10e50a6ebb270cdf1dafe5880769850990e746908ae5e3499c4f3c368",
+      "reader_lines": 195,
       "summary": "standalone reader metadata export"
     },
     {
