@@ -1,0 +1,659 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under the Apache-2.0 license.
+Authors: Tyler B. Hughes
+-/
+module
+
+import SytHookConjectureRefutation.MaxLeanThresholds
+
+-- Complete axiom audit across all 548 public theorems/lemmas in all 54 MaxLean modules
+-- Headline threshold, multiset, and atomic external-compute-scale reduction theorems
+#print axioms SytHookConjectureRefutation.MaxLean.k2_injective_8
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_k2_threshold
+#print axioms SytHookConjectureRefutation.MaxLean.k3_injective_11
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_k3_threshold
+#print axioms SytHookConjectureRefutation.MaxLean.k4_all_triples_separated_10_23
+#print axioms SytHookConjectureRefutation.MaxLean.k4_injective_13
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_k4_threshold
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_small_k_lower_bound
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_multiset_k2
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_multiset_k3
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_multiset_k4
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_multiset_k2_to_k4_and_all_lower_bounds
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k2_injective_8
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k2_threshold
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k3_injective_11
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k3_threshold
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k4_injective_13
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k4_threshold
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k5_injective_15
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k5_threshold
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k6_injective_18
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k6_threshold
+#print axioms SytHookConjectureRefutation.MaxLean.theorem_tworow_thresholds_k2_to_k6
+#print axioms SytHookConjectureRefutation.MaxLean.k5_threshold_of_base
+#print axioms SytHookConjectureRefutation.MaxLean.k6_threshold_of_base
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k5_threshold_of_atomic_bases
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k6_threshold_of_atomic_bases
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k7_threshold_of_base
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k8_threshold_of_base
+
+-- MaxLeanK2K3
+#print axioms SytHookConjectureRefutation.MaxLean.k2_sytTrie_n6_sorted
+#print axioms SytHookConjectureRefutation.MaxLean.k2_sytTrie_n7_sorted
+#print axioms SytHookConjectureRefutation.MaxLean.k2_sytTrie_n8_sorted
+#print axioms SytHookConjectureRefutation.MaxLean.k2_sytTrie_n8_empty
+#print axioms SytHookConjectureRefutation.MaxLean.k2_cover_6
+#print axioms SytHookConjectureRefutation.MaxLean.k2_cover_7
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_of_checkSubset
+#print axioms SytHookConjectureRefutation.MaxLean.k3_sytTrie_n7_sorted
+#print axioms SytHookConjectureRefutation.MaxLean.k3_sytTrie_n8_sorted
+#print axioms SytHookConjectureRefutation.MaxLean.k3_cover_7
+#print axioms SytHookConjectureRefutation.MaxLean.k3_n8_subset
+#print axioms SytHookConjectureRefutation.MaxLean.k3_cover_8
+#print axioms SytHookConjectureRefutation.MaxLean.k3_cover_9_cand
+#print axioms SytHookConjectureRefutation.MaxLean.c3N9DTs_0_ok
+#print axioms SytHookConjectureRefutation.MaxLean.c3N9DTs_1_ok
+#print axioms SytHookConjectureRefutation.MaxLean.c3N9DTs_2_ok
+#print axioms SytHookConjectureRefutation.MaxLean.c3N9DTs_3_ok
+#print axioms SytHookConjectureRefutation.MaxLean.checkDTList_append
+#print axioms SytHookConjectureRefutation.MaxLean.c3N9Cand_split
+#print axioms SytHookConjectureRefutation.MaxLean.c3N9DTs_ok
+#print axioms SytHookConjectureRefutation.MaxLean.c3N9_leaves_eq
+#print axioms SytHookConjectureRefutation.MaxLean.k3_cover_9
+#print axioms SytHookConjectureRefutation.MaxLean.k3_cover_10_cand
+#print axioms SytHookConjectureRefutation.MaxLean.c3N10DTs_ok
+#print axioms SytHookConjectureRefutation.MaxLean.c3N10_leaves_eq
+#print axioms SytHookConjectureRefutation.MaxLean.k3_cover_10
+#print axioms SytHookConjectureRefutation.MaxLean.k3_cover_11_cand
+#print axioms SytHookConjectureRefutation.MaxLean.c3N11DTs_ok
+#print axioms SytHookConjectureRefutation.MaxLean.c3N11_leaves_empty
+
+-- MaxLeanK3Triples
+#print axioms SytHookConjectureRefutation.MaxLean.triples_k3_n9_empty
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k3_n9
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k3_n10_0_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k3_n10_1_ok
+#print axioms SytHookConjectureRefutation.MaxLean.certs_k3_n10_cov
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k3_n10
+#print axioms SytHookConjectureRefutation.MaxLean.triples_k3_n11_empty
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k3_n11
+
+-- MaxLeanK4
+#print axioms SytHookConjectureRefutation.MaxLean.k4N9Cand_split
+#print axioms SytHookConjectureRefutation.MaxLean.k4N9Out_join
+#print axioms SytHookConjectureRefutation.MaxLean.k4_cover_9
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10Cand_split
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10Out_join
+#print axioms SytHookConjectureRefutation.MaxLean.k4_cover_10
+#print axioms SytHookConjectureRefutation.MaxLean.k4N11Cand_split
+#print axioms SytHookConjectureRefutation.MaxLean.k4N11Out_join
+#print axioms SytHookConjectureRefutation.MaxLean.k4_cover_11
+#print axioms SytHookConjectureRefutation.MaxLean.k4N12Cand_split
+#print axioms SytHookConjectureRefutation.MaxLean.k4N12Out_join
+#print axioms SytHookConjectureRefutation.MaxLean.k4_cover_12
+#print axioms SytHookConjectureRefutation.MaxLean.k4_cover_13
+
+-- MaxLeanK4N10_0
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10_0_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10_0_refines
+
+-- MaxLeanK4N10_1
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10_1_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10_1_refines
+
+-- MaxLeanK4N10_2
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10_2_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10_2_refines
+
+-- MaxLeanK4N10_3
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10_3_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10_3_refines
+
+-- MaxLeanK4N10_4
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10_4_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10_4_refines
+
+-- MaxLeanK4N10_5
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10_5_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N10_5_refines
+
+-- MaxLeanK4N11_0
+#print axioms SytHookConjectureRefutation.MaxLean.k4N11_0_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N11_0_refines
+
+-- MaxLeanK4N11_1
+#print axioms SytHookConjectureRefutation.MaxLean.k4N11_1_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N11_1_refines
+
+-- MaxLeanK4N11_2
+#print axioms SytHookConjectureRefutation.MaxLean.k4N11_2_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N11_2_refines
+
+-- MaxLeanK4N11_3
+#print axioms SytHookConjectureRefutation.MaxLean.k4N11_3_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N11_3_refines
+
+-- MaxLeanK4N12_0
+#print axioms SytHookConjectureRefutation.MaxLean.k4N12_0_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N12_0_refines
+
+-- MaxLeanK4N12_1
+#print axioms SytHookConjectureRefutation.MaxLean.k4N12_1_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N12_1_refines
+
+-- MaxLeanK4N13
+#print axioms SytHookConjectureRefutation.MaxLean.k4N13_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N13_refines
+
+-- MaxLeanK4N8
+#print axioms SytHookConjectureRefutation.MaxLean.k4N8_masked_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4_cover_8
+
+-- MaxLeanK4N9_0
+#print axioms SytHookConjectureRefutation.MaxLean.k4N9_0_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N9_0_refines
+
+-- MaxLeanK4N9_1
+#print axioms SytHookConjectureRefutation.MaxLean.k4N9_1_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N9_1_refines
+
+-- MaxLeanK4N9_2
+#print axioms SytHookConjectureRefutation.MaxLean.k4N9_2_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N9_2_refines
+
+-- MaxLeanK4N9_3
+#print axioms SytHookConjectureRefutation.MaxLean.k4N9_3_check
+#print axioms SytHookConjectureRefutation.MaxLean.k4N9_3_refines
+
+-- MaxLeanK4TriplesA
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n10_0_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n10_1_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n10_2_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n10_3_ok
+#print axioms SytHookConjectureRefutation.MaxLean.certs_k4_n10_cov
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n10
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n11_0_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n11_1_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n11_2_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n11_3_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n11_4_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n11_5_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n11_6_ok
+#print axioms SytHookConjectureRefutation.MaxLean.certs_k4_n11_cov
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n11
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n12_0_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n12_1_ok
+#print axioms SytHookConjectureRefutation.MaxLean.certs_k4_n12_cov
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n12
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n13_0_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n13_1_ok
+#print axioms SytHookConjectureRefutation.MaxLean.certs_k4_n13_cov
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n13
+
+-- MaxLeanK4TriplesB
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n14_0_ok
+#print axioms SytHookConjectureRefutation.MaxLean.certs_k4_n14_cov
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n14
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n15_0_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n15_1_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n15_2_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n15_3_ok
+#print axioms SytHookConjectureRefutation.MaxLean.certs_k4_n15_cov
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n15
+
+-- MaxLeanK4TriplesC
+#print axioms SytHookConjectureRefutation.MaxLean.triples_k4_n16_empty
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n16
+#print axioms SytHookConjectureRefutation.MaxLean.triples_k4_n17_empty
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n17
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n18_0_ok
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n18_1_ok
+#print axioms SytHookConjectureRefutation.MaxLean.certs_k4_n18_cov
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n18
+#print axioms SytHookConjectureRefutation.MaxLean.triples_k4_n19_empty
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n19
+#print axioms SytHookConjectureRefutation.MaxLean.triples_k4_n20_empty
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n20
+#print axioms SytHookConjectureRefutation.MaxLean.triples_k4_n21_empty
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n21
+#print axioms SytHookConjectureRefutation.MaxLean.triples_k4_n22_empty
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n22
+#print axioms SytHookConjectureRefutation.MaxLean.cert_k4_n23_0_ok
+#print axioms SytHookConjectureRefutation.MaxLean.certs_k4_n23_cov
+#print axioms SytHookConjectureRefutation.MaxLean.allTriplesSeparated_k4_n23
+
+-- MaxLeanMultiset
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k4_n8
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k4_n9
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k4_n10
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k4_n11
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k4_n12
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k5_of_bases
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k6_of_bases
+
+-- MaxLeanMultisetEngine
+#print axioms SytHookConjectureRefutation.MaxLean.sumRange_congr
+#print axioms SytHookConjectureRefutation.MaxLean.sumRange_add
+#print axioms SytHookConjectureRefutation.MaxLean.sumRange_zero
+#print axioms SytHookConjectureRefutation.MaxLean.sumRange_mul_right
+#print axioms SytHookConjectureRefutation.MaxLean.sumRange_listSum_comm
+#print axioms SytHookConjectureRefutation.MaxLean.sumRange_split_last
+#print axioms SytHookConjectureRefutation.MaxLean.listSum_eq_zero_of_all_zero
+#print axioms SytHookConjectureRefutation.MaxLean.listSum_indicator
+#print axioms SytHookConjectureRefutation.MaxLean.isKMinor_isSYT_gen
+#print axioms SytHookConjectureRefutation.MaxLean.mem_nodupTabs
+#print axioms SytHookConjectureRefutation.MaxLean.nodupTabs_nodup
+#print axioms SytHookConjectureRefutation.MaxLean.weightedMinorSum_eq_listSum
+#print axioms SytHookConjectureRefutation.MaxLean.weightedMinorSum_eq_of_equalMinorMultisets
+#print axioms SytHookConjectureRefutation.MaxLean.buildMultisetTrie_get
+#print axioms SytHookConjectureRefutation.MaxLean.noDistinctSameKey_sound
+#print axioms SytHookConjectureRefutation.MaxLean.injectiveMinorMultiset_of_cover
+#print axioms SytHookConjectureRefutation.MaxLean.not_injectiveMinorMultiset_of_pair
+
+-- MaxLeanMultisetK2K3
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_not_inj_k2_n5
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_not_inj_k3_n6
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_not_inj_k4_n7
+#print axioms SytHookConjectureRefutation.MaxLean.ms_k2_n6_ok
+#print axioms SytHookConjectureRefutation.MaxLean.ms_k2_n7_ok
+#print axioms SytHookConjectureRefutation.MaxLean.ms_k3_n7_ok
+#print axioms SytHookConjectureRefutation.MaxLean.ms_k3_n8_ok
+#print axioms SytHookConjectureRefutation.MaxLean.ms_k3_n9_ok
+#print axioms SytHookConjectureRefutation.MaxLean.ms_k3_n10_ok
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k2_n6
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k2_n7
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k3_n7
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k3_n8
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k3_n9
+#print axioms SytHookConjectureRefutation.MaxLean.multiset_k3_n10
+
+-- MaxLeanMultisetK4A
+#print axioms SytHookConjectureRefutation.MaxLean.ms_k4_n8_ok
+#print axioms SytHookConjectureRefutation.MaxLean.ms_k4_n9_ok
+
+-- MaxLeanMultisetK4B
+#print axioms SytHookConjectureRefutation.MaxLean.ms_k4_n10_ok
+#print axioms SytHookConjectureRefutation.MaxLean.ms_k4_n11_ok
+#print axioms SytHookConjectureRefutation.MaxLean.ms_k4_n12_ok
+
+-- MaxLeanSYTEngine
+#print axioms SytHookConjectureRefutation.MaxLean.eq_nil_of_isSYT_zero'
+#print axioms SytHookConjectureRefutation.MaxLean.mem_extendSYT_of_isSYT
+#print axioms SytHookConjectureRefutation.MaxLean.mem_allSYT_of_isSYT
+#print axioms SytHookConjectureRefutation.MaxLean.injectiveMinorSet_of_empty_cover
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_allSYT
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_dropSingletons
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_refine
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_of_subset
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_lift
+#print axioms SytHookConjectureRefutation.MaxLean.mem_subdiagsAux_iff
+#print axioms SytHookConjectureRefutation.MaxLean.subdiagsAux_eq_of_mem_iff
+#print axioms SytHookConjectureRefutation.MaxLean.subdiagramsOfSize_eq_of_equalMinorSets
+#print axioms SytHookConjectureRefutation.MaxLean.insertBucket_props
+#print axioms SytHookConjectureRefutation.MaxLean.groupByKey_props
+#print axioms SytHookConjectureRefutation.MaxLean.eq_of_noDupKeys
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_partitionByKey
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_partitionByDk
+#print axioms SytHookConjectureRefutation.MaxLean.slideLoop_entry_and_corner
+#print axioms SytHookConjectureRefutation.MaxLean.decIfGt_bounds
+#print axioms SytHookConjectureRefutation.MaxLean.deleteEntry_cell_bounds
+#print axioms SytHookConjectureRefutation.MaxLean.isKMinor_cell_bounds
+#print axioms SytHookConjectureRefutation.MaxLean.maxInBallStep_ge_acc
+#print axioms SytHookConjectureRefutation.MaxLean.maxInBallStep_ge_entry
+#print axioms SytHookConjectureRefutation.MaxLean.maxInBall_ge_entry
+#print axioms SytHookConjectureRefutation.MaxLean.canReachCellBound_of_isKMinor
+#print axioms SytHookConjectureRefutation.MaxLean.findDiffRowAux_spec
+#print axioms SytHookConjectureRefutation.MaxLean.mem_rectEntries_of_entryAt
+#print axioms SytHookConjectureRefutation.MaxLean.not_isKMinor_of_noKMinorPruned
+#print axioms SytHookConjectureRefutation.MaxLean.isKMinor_of_checkDelPath
+#print axioms SytHookConjectureRefutation.MaxLean.memTab_eq_true_iff
+#print axioms SytHookConjectureRefutation.MaxLean.minorDT_sound
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_of_dtList
+#print axioms SytHookConjectureRefutation.MaxLean.sumRange_pos_iff
+#print axioms SytHookConjectureRefutation.MaxLean.minorCount_pos_iff_isKMinor
+#print axioms SytHookConjectureRefutation.MaxLean.equalMinorSets_of_equalMinorMultisets
+#print axioms SytHookConjectureRefutation.MaxLean.injectiveMinorMultiset_of_injectiveMinorSet
+#print axioms SytHookConjectureRefutation.MaxLean.k3_threshold_of_base
+#print axioms SytHookConjectureRefutation.MaxLean.injectiveMinorSet_propagate
+#print axioms SytHookConjectureRefutation.MaxLean.k4_threshold_of_base
+
+-- MaxLeanSYTMasked
+#print axioms SytHookConjectureRefutation.MaxLean.smask_has_empty
+#print axioms SytHookConjectureRefutation.MaxLean.listGetOpt_mapSMaskIdx
+#print axioms SytHookConjectureRefutation.MaxLean.allSMaskIdx_spec
+#print axioms SytHookConjectureRefutation.MaxLean.allSYTDelsInMask_spec
+#print axioms SytHookConjectureRefutation.MaxLean.checkSYTMaskStep_spec
+#print axioms SytHookConjectureRefutation.MaxLean.isSYT_nil_zero
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTBaseMasked_props
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTNextMasked_get
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTBaseMasked_testBit_iff
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTMaskedChain_testBit_iff
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTMaskedChain_get_eq_of_equalMinorSets
+#print axioms SytHookConjectureRefutation.MaxLean.mem_collectSMaskChildren_acc
+#print axioms SytHookConjectureRefutation.MaxLean.mem_collectSMaskChildren_get
+#print axioms SytHookConjectureRefutation.MaxLean.mem_collectSYTTriePairs_acc
+#print axioms SytHookConjectureRefutation.MaxLean.mem_collectSYTTriePairs_next
+#print axioms SytHookConjectureRefutation.MaxLean.classRefines_of_checkMaskedSYT
+#print axioms SytHookConjectureRefutation.MaxLean.sumSYTDelAcc_eq
+#print axioms SytHookConjectureRefutation.MaxLean.buildMultisetBaseMasked_get
+#print axioms SytHookConjectureRefutation.MaxLean.buildMultisetNextMasked_get
+#print axioms SytHookConjectureRefutation.MaxLean.buildMultisetMaskedChain_get
+#print axioms SytHookConjectureRefutation.MaxLean.injectiveMinorMultiset_of_checkMasked
+
+-- MaxLeanSYTSparse
+#print axioms SytHookConjectureRefutation.MaxLean.sytWord_injective
+#print axioms SytHookConjectureRefutation.MaxLean.wordToSYT_append
+#print axioms SytHookConjectureRefutation.MaxLean.wordToSYT_sytWord
+#print axioms SytHookConjectureRefutation.MaxLean.isAddableCell_of_isAddableRowBool
+#print axioms SytHookConjectureRefutation.MaxLean.isSYT_of_isSYTBool
+#print axioms SytHookConjectureRefutation.MaxLean.syttrie_get_empty
+#print axioms SytHookConjectureRefutation.MaxLean.syttrie_get_node_eq
+#print axioms SytHookConjectureRefutation.MaxLean.getChild_listPadAt_self
+#print axioms SytHookConjectureRefutation.MaxLean.getChild_listPadAt_ne
+#print axioms SytHookConjectureRefutation.MaxLean.mem_listPadAt
+#print axioms SytHookConjectureRefutation.MaxLean.hasSYTDepth_empty
+#print axioms SytHookConjectureRefutation.MaxLean.hasSYTDepth_single
+#print axioms SytHookConjectureRefutation.MaxLean.syttrie_get_single_self
+#print axioms SytHookConjectureRefutation.MaxLean.syttrie_get_single_ne
+#print axioms SytHookConjectureRefutation.MaxLean.getChild_mem_or_empty
+#print axioms SytHookConjectureRefutation.MaxLean.getChild_mergeChildren
+#print axioms SytHookConjectureRefutation.MaxLean.mem_mergeChildren
+#print axioms SytHookConjectureRefutation.MaxLean.hasSYTDepth_union
+#print axioms SytHookConjectureRefutation.MaxLean.syttrie_union_empty_left
+#print axioms SytHookConjectureRefutation.MaxLean.syttrie_union_empty_right
+#print axioms SytHookConjectureRefutation.MaxLean.syttrie_get_union
+#print axioms SytHookConjectureRefutation.MaxLean.foldl_or_syt_acc
+#print axioms SytHookConjectureRefutation.MaxLean.unionSYTTriePairs_props
+#print axioms SytHookConjectureRefutation.MaxLean.unionSYTTries_props
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTFromList_get
+#print axioms SytHookConjectureRefutation.MaxLean.trieToSYTsChildren_eq_append
+#print axioms SytHookConjectureRefutation.MaxLean.trieToSYTs_eq_append
+#print axioms SytHookConjectureRefutation.MaxLean.listGetOpt_listPadAt_self
+#print axioms SytHookConjectureRefutation.MaxLean.hasSYTDepth_single_sytWord
+#print axioms SytHookConjectureRefutation.MaxLean.hasLeafAt_single_iff
+#print axioms SytHookConjectureRefutation.MaxLean.hasLeafAt_empty
+#print axioms SytHookConjectureRefutation.MaxLean.hasLeafAt_union_iff
+#print axioms SytHookConjectureRefutation.MaxLean.mem_trieToSYTs_iff
+#print axioms SytHookConjectureRefutation.MaxLean.hasLeafAt_unionSYTTriePairs
+#print axioms SytHookConjectureRefutation.MaxLean.hasLeafAt_unionSYTTries
+#print axioms SytHookConjectureRefutation.MaxLean.collectSYTDels_spec
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTSparseOverDense_testBit_iff
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_of_classRefines
+#print axioms SytHookConjectureRefutation.MaxLean.classRefines_append
+#print axioms SytHookConjectureRefutation.MaxLean.classRefines_of_checkSparseRefineSYT
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_partitionCoverByDk
+
+-- MaxLeanSYTTrie
+#print axioms SytHookConjectureRefutation.MaxLean.rowOfEntryAux_eq_of_findEntryAux
+#print axioms SytHookConjectureRefutation.MaxLean.rowOfEntry_of_isSYT
+#print axioms SytHookConjectureRefutation.MaxLean.sytWordAux_congr
+#print axioms SytHookConjectureRefutation.MaxLean.sytWordAux_snoc
+#print axioms SytHookConjectureRefutation.MaxLean.sytWord_addCellToRow
+#print axioms SytHookConjectureRefutation.MaxLean.sytWord_length
+#print axioms SytHookConjectureRefutation.MaxLean.isAddableRowBool_of_isAddableCell
+#print axioms SytHookConjectureRefutation.MaxLean.listGetOpt_buildBaseChildren
+#print axioms SytHookConjectureRefutation.MaxLean.buildBaseChildren_ranges
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTBase_mono
+#print axioms SytHookConjectureRefutation.MaxLean.isValidYamanouchi_sytWord
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTBase_spec
+#print axioms SytHookConjectureRefutation.MaxLean.listGetOpt_buildNextChildren
+#print axioms SytHookConjectureRefutation.MaxLean.testBit_unionSYTDel
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTNext_get
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTLayer_testBit_iff
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTLayer_get_eq_of_equalMinorSets
+#print axioms SytHookConjectureRefutation.MaxLean.mem_mergeKeyed_iff
+#print axioms SytHookConjectureRefutation.MaxLean.mem_flatten_sortKeyedPairs
+#print axioms SytHookConjectureRefutation.MaxLean.mem_mergeSortKeyedAux
+#print axioms SytHookConjectureRefutation.MaxLean.mem_sortKeyed
+#print axioms SytHookConjectureRefutation.MaxLean.isSortedKeyed_head_le_all
+#print axioms SytHookConjectureRefutation.MaxLean.groupRunsAux_cover
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_of_sytTrie
+#print axioms SytHookConjectureRefutation.MaxLean.injectiveMinorSet_of_sytTrie
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_of_checkSYTTrie
+#print axioms SytHookConjectureRefutation.MaxLean.sytMaskFromPrev_testBit_iff
+#print axioms SytHookConjectureRefutation.MaxLean.sytMaskFromPrev_eq_of_equalMinorSets
+#print axioms SytHookConjectureRefutation.MaxLean.collidingCover_of_checkRefineCoverWithPrev
+
+-- MaxLeanSYTWord
+#print axioms SytHookConjectureRefutation.MaxLean.wordShape_append
+#print axioms SytHookConjectureRefutation.MaxLean.isAddableCell_row_le
+#print axioms SytHookConjectureRefutation.MaxLean.wordShape_sytWord
+#print axioms SytHookConjectureRefutation.MaxLean.delWordSlide_snoc
+#print axioms SytHookConjectureRefutation.MaxLean.delWordAux_snoc
+#print axioms SytHookConjectureRefutation.MaxLean.delWordAux_snoc_last
+#print axioms SytHookConjectureRefutation.MaxLean.delWord_sytWord_and_hole
+#print axioms SytHookConjectureRefutation.MaxLean.delWord_sytWord
+#print axioms SytHookConjectureRefutation.MaxLean.getDelWordSlide_eq
+#print axioms SytHookConjectureRefutation.MaxLean.unionAllDelWord_spec
+#print axioms SytHookConjectureRefutation.MaxLean.sumRange_shift
+#print axioms SytHookConjectureRefutation.MaxLean.sumAllDelWord_spec
+#print axioms SytHookConjectureRefutation.MaxLean.listGetOpt_mapSMaskIdx_none
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTNextWord_get_has
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTNextWord_get_ne_zero
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTWordChain_spec
+#print axioms SytHookConjectureRefutation.MaxLean.buildSYTWordChain_get_eq_of_equalMinorSets
+#print axioms SytHookConjectureRefutation.MaxLean.mem_collectSYTTriePairs_word
+#print axioms SytHookConjectureRefutation.MaxLean.classRefines_of_checkWordSYT
+#print axioms SytHookConjectureRefutation.MaxLean.buildMultisetBaseMasked_get_ne_zero
+#print axioms SytHookConjectureRefutation.MaxLean.buildMultisetNextWord_get_ne_zero
+#print axioms SytHookConjectureRefutation.MaxLean.buildMultisetWordChain_spec
+#print axioms SytHookConjectureRefutation.MaxLean.injectiveMinorMultiset_of_checkWord
+
+-- MaxLeanTopEngine
+#print axioms SytHookConjectureRefutation.MaxLean.beqTopState_iff
+#print axioms SytHookConjectureRefutation.MaxLean.memTopState_iff
+#print axioms SytHookConjectureRefutation.MaxLean.mem_dedupTopStates_iff
+#print axioms SytHookConjectureRefutation.MaxLean.mem_topStepsList_mono
+#print axioms SytHookConjectureRefutation.MaxLean.mem_topStepsList_step
+#print axioms SytHookConjectureRefutation.MaxLean.topStepsList_succ_right
+#print axioms SytHookConjectureRefutation.MaxLean.shapeSubseqLe_refl
+#print axioms SytHookConjectureRefutation.MaxLean.shapeSubseqLe_mono_both
+#print axioms SytHookConjectureRefutation.MaxLean.shapeSubseqLe_mono_head
+#print axioms SytHookConjectureRefutation.MaxLean.shapeSubseqLe_decDiagramRow
+#print axioms SytHookConjectureRefutation.MaxLean.markedCanReach_refl
+#print axioms SytHookConjectureRefutation.MaxLean.markedCanReach_mono_both
+#print axioms SytHookConjectureRefutation.MaxLean.markedCanReach_append_left
+#print axioms SytHookConjectureRefutation.MaxLean.markedCanReach_cutTopState
+#print axioms SytHookConjectureRefutation.MaxLean.markedCanReach_of_eraseAt
+#print axioms SytHookConjectureRefutation.MaxLean.cellCanReach_step
+#print axioms SytHookConjectureRefutation.MaxLean.markedCanReach_of_step1
+#print axioms SytHookConjectureRefutation.MaxLean.replaceCell_length
+#print axioms SytHookConjectureRefutation.MaxLean.listGetOpt_replaceCell
+#print axioms SytHookConjectureRefutation.MaxLean.topSlideLoop_props
+#print axioms SytHookConjectureRefutation.MaxLean.canTopReach_of_topSteps1
+#print axioms SytHookConjectureRefutation.MaxLean.canTopReach_of_topStepsList
+#print axioms SytHookConjectureRefutation.MaxLean.noTopReachList_sound
+#print axioms SytHookConjectureRefutation.MaxLean.mem_topStepsList_of_followTopPath
+#print axioms SytHookConjectureRefutation.MaxLean.inTopQ_of_checkTopPath
+#print axioms SytHookConjectureRefutation.MaxLean.not_inTopQ_of_noTopReach
+#print axioms SytHookConjectureRefutation.MaxLean.mem_outerCornersAux'
+#print axioms SytHookConjectureRefutation.MaxLean.max_outerCorner_and_shape
+#print axioms SytHookConjectureRefutation.MaxLean.addCellToRow_isSYT_gen
+#print axioms SytHookConjectureRefutation.MaxLean.collectMarkedCells_congr
+#print axioms SytHookConjectureRefutation.MaxLean.collectMarkedCells_snoc_add
+#print axioms SytHookConjectureRefutation.MaxLean.topTree_separates_aux
+#print axioms SytHookConjectureRefutation.MaxLean.triple_separated_of_topTree
+#print axioms SytHookConjectureRefutation.MaxLean.mem_rangeDown_iff
+#print axioms SytHookConjectureRefutation.MaxLean.mem_allPartitionsAux_of_isYoungDiagram
+#print axioms SytHookConjectureRefutation.MaxLean.mem_allPartitions_of_isYoungDiagram
+#print axioms SytHookConjectureRefutation.MaxLean.mem_addableCellsAux
+#print axioms SytHookConjectureRefutation.MaxLean.mem_addableCells_of_isAddableCell
+#print axioms SytHookConjectureRefutation.MaxLean.mem_orderedPairs_of_indices
+#print axioms SytHookConjectureRefutation.MaxLean.addableCellsAux_strict_row
+#print axioms SytHookConjectureRefutation.MaxLean.addableCells_strict_row
+#print axioms SytHookConjectureRefutation.MaxLean.mem_allAmbigTriples_of_isAmbiguousTriple
+#print axioms SytHookConjectureRefutation.MaxLean.all_triples_separated_of_certs
+
+-- MaxLeanTwoRowBalanced
+#print axioms SytHookConjectureRefutation.MaxLean.ltrie_get_empty
+#print axioms SytHookConjectureRefutation.MaxLean.hasLTrieDepth_empty
+#print axioms SytHookConjectureRefutation.MaxLean.hasLTrieDepth_single
+#print axioms SytHookConjectureRefutation.MaxLean.ltrie_get_single_self
+#print axioms SytHookConjectureRefutation.MaxLean.ltrie_get_single_ne
+#print axioms SytHookConjectureRefutation.MaxLean.hasLTrieDepth_union
+#print axioms SytHookConjectureRefutation.MaxLean.ltrie_get_union
+#print axioms SytHookConjectureRefutation.MaxLean.foldl_or_ltrie_acc
+#print axioms SytHookConjectureRefutation.MaxLean.unionLTriePairs_props
+#print axioms SytHookConjectureRefutation.MaxLean.unionLTries_props
+#print axioms SytHookConjectureRefutation.MaxLean.buildLTrieFromList_get
+#print axioms SytHookConjectureRefutation.MaxLean.delsOfWordAux_spec
+#print axioms SytHookConjectureRefutation.MaxLean.allLeavesSatisfy_single
+#print axioms SytHookConjectureRefutation.MaxLean.allLeavesSatisfy_union
+#print axioms SytHookConjectureRefutation.MaxLean.allLeavesSatisfy_unionLTriePairs
+#print axioms SytHookConjectureRefutation.MaxLean.allLeavesSatisfy_unionLTries
+#print axioms SytHookConjectureRefutation.MaxLean.collectDelsWordsBal_spec
+#print axioms SytHookConjectureRefutation.MaxLean.buildBalancedSparseOverDense_testBit_iff
+#print axioms SytHookConjectureRefutation.MaxLean.twoRowCover_of_checkBalancedSparse
+#print axioms SytHookConjectureRefutation.MaxLean.mem_allBallotShapeAux
+#print axioms SytHookConjectureRefutation.MaxLean.mem_allBallotOfShape
+#print axioms SytHookConjectureRefutation.MaxLean.twoRowCover_lift_twoRow
+#print axioms SytHookConjectureRefutation.MaxLean.twoRowShape_separated_of_check
+#print axioms SytHookConjectureRefutation.MaxLean.twoRowAmbigTriple_shape_bounds
+
+-- MaxLeanTwoRowEngine
+#print axioms SytHookConjectureRefutation.MaxLean.ballotTop_append
+#print axioms SytHookConjectureRefutation.MaxLean.ballotBot_append
+#print axioms SytHookConjectureRefutation.MaxLean.ballotTableau_append_T
+#print axioms SytHookConjectureRefutation.MaxLean.ballotTableau_append_B
+#print axioms SytHookConjectureRefutation.MaxLean.eq_nil_of_isSYT_zero
+#print axioms SytHookConjectureRefutation.MaxLean.shapeRowLen_ballot_zero
+#print axioms SytHookConjectureRefutation.MaxLean.shapeRowLen_ballot_one
+#print axioms SytHookConjectureRefutation.MaxLean.exists_ballot_of_twoRow
+#print axioms SytHookConjectureRefutation.MaxLean.isBallot_of_isWordKMinor
+#print axioms SytHookConjectureRefutation.MaxLean.length_ballotDelete
+#print axioms SytHookConjectureRefutation.MaxLean.length_of_isWordKMinor
+#print axioms SytHookConjectureRefutation.MaxLean.wordMinor_iff_of_equalMinorSets
+#print axioms SytHookConjectureRefutation.MaxLean.ltrie_sub_empty
+#print axioms SytHookConjectureRefutation.MaxLean.ltrie_sub_append
+#print axioms SytHookConjectureRefutation.MaxLean.ltrie_sub_get
+#print axioms SytHookConjectureRefutation.MaxLean.ltrie_getFlip_eq
+#print axioms SytHookConjectureRefutation.MaxLean.flipFirstNeg_append_of_isBallot
+#print axioms SytHookConjectureRefutation.MaxLean.eraseAt_adj_eq
+#print axioms SytHookConjectureRefutation.MaxLean.ballotDelete_adj_eq
+#print axioms SytHookConjectureRefutation.MaxLean.buildBase_shape
+#print axioms SytHookConjectureRefutation.MaxLean.buildNext_shape
+#print axioms SytHookConjectureRefutation.MaxLean.buildLayer_shape
+#print axioms SytHookConjectureRefutation.MaxLean.hasBallotShape_sub
+#print axioms SytHookConjectureRefutation.MaxLean.buildNext_get
+#print axioms SytHookConjectureRefutation.MaxLean.testBit_unionOnTrie
+#print axioms SytHookConjectureRefutation.MaxLean.buildBase_spec
+#print axioms SytHookConjectureRefutation.MaxLean.buildLayer_testBit_iff
+#print axioms SytHookConjectureRefutation.MaxLean.buildLayer_get_eq_of_equalMinorSets
+#print axioms SytHookConjectureRefutation.MaxLean.collectTrie_eq_append
+#print axioms SytHookConjectureRefutation.MaxLean.count_ge_one_of_mem_trie
+#print axioms SytHookConjectureRefutation.MaxLean.count_ge_two_of_distinct_equal
+#print axioms SytHookConjectureRefutation.MaxLean.count_mergeNat
+#print axioms SytHookConjectureRefutation.MaxLean.count_flatten_sortPairs
+#print axioms SytHookConjectureRefutation.MaxLean.count_mergeSortAux
+#print axioms SytHookConjectureRefutation.MaxLean.count_sortNats
+#print axioms SytHookConjectureRefutation.MaxLean.strictlyInc_head_lt_all
+#print axioms SytHookConjectureRefutation.MaxLean.count_le_one_of_strictlyInc
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_injective_of_ltrie
+#print axioms SytHookConjectureRefutation.MaxLean.prefixTableau_length_le
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_threshold_of_base
+#print axioms SytHookConjectureRefutation.MaxLean.k2N7_same
+#print axioms SytHookConjectureRefutation.MaxLean.not_inj_twoRow_of_wordPair
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k2_not_inj_6
+#print axioms SytHookConjectureRefutation.MaxLean.twoRow_k2_not_inj_7
+#print axioms SytHookConjectureRefutation.MaxLean.checkTwoRow_k2_n8
+#print axioms SytHookConjectureRefutation.MaxLean.checkTwoRow_k3_n11
+#print axioms SytHookConjectureRefutation.MaxLean.checkTwoRow_k4_n13
+
+-- MaxLeanTwoRowK5
+#print axioms SytHookConjectureRefutation.MaxLean.checkTwoRow_k5_n15
+
+-- MaxLeanTwoRowK6
+#print axioms SytHookConjectureRefutation.MaxLean.tr6N15_cover
+#print axioms SytHookConjectureRefutation.MaxLean.tr6N16_cover
+#print axioms SytHookConjectureRefutation.MaxLean.tr6N17_cover
+#print axioms SytHookConjectureRefutation.MaxLean.tr6N18_cover
+
+-- MaxLeanTwoRowK6N14
+#print axioms SytHookConjectureRefutation.MaxLean.tr6N14_check
+#print axioms SytHookConjectureRefutation.MaxLean.tr6N14_cover
+
+-- MaxLeanTwoRowK6N15
+#print axioms SytHookConjectureRefutation.MaxLean.tr6N15_masked_check
+
+-- MaxLeanTwoRowK6N16
+#print axioms SytHookConjectureRefutation.MaxLean.tr6N16_masked_check
+
+-- MaxLeanTwoRowK6N17
+#print axioms SytHookConjectureRefutation.MaxLean.tr6N17_masked_check
+
+-- MaxLeanTwoRowK6N18
+#print axioms SytHookConjectureRefutation.MaxLean.tr6N18_masked_check
+
+-- MaxLeanTwoRowK6Triples
+#print axioms SytHookConjectureRefutation.MaxLean.allTwoRowShapeTriples_k6_n15
+#print axioms SytHookConjectureRefutation.MaxLean.allTwoRowShapeTriples_k6_n16
+#print axioms SytHookConjectureRefutation.MaxLean.allTwoRowShapeTriples_k6_n17
+#print axioms SytHookConjectureRefutation.MaxLean.allTwoRowShapeTriples_k6_n18
+
+-- MaxLeanTwoRowK6TriplesA
+#print axioms SytHookConjectureRefutation.MaxLean.tr6_sep_10_4_ok
+#print axioms SytHookConjectureRefutation.MaxLean.tr6_sep_9_5_ok
+
+-- MaxLeanTwoRowK6TriplesB
+#print axioms SytHookConjectureRefutation.MaxLean.tr6_sep_10_5_ok
+
+-- MaxLeanTwoRowK6TriplesC
+#print axioms SytHookConjectureRefutation.MaxLean.tr6_sep_11_5_ok
+
+-- MaxLeanTwoRowMasked
+#print axioms SytHookConjectureRefutation.MaxLean.bmask_has_empty
+#print axioms SytHookConjectureRefutation.MaxLean.bmask_sub_empty
+#print axioms SytHookConjectureRefutation.MaxLean.bmask_sub_append
+#print axioms SytHookConjectureRefutation.MaxLean.bmask_sub_has
+#print axioms SytHookConjectureRefutation.MaxLean.bmask_hasFlip_eq
+#print axioms SytHookConjectureRefutation.MaxLean.allDelsInMask_spec
+#print axioms SytHookConjectureRefutation.MaxLean.checkMaskStep_spec
+#print axioms SytHookConjectureRefutation.MaxLean.eq_of_one_shiftLeft_testBit
+#print axioms SytHookConjectureRefutation.MaxLean.buildBaseMasked_props
+#print axioms SytHookConjectureRefutation.MaxLean.hasMaskShape_sub
+#print axioms SytHookConjectureRefutation.MaxLean.hasMaskShape_buildNextMasked
+#print axioms SytHookConjectureRefutation.MaxLean.buildNextMasked_get
+#print axioms SytHookConjectureRefutation.MaxLean.testBit_unionOnTrie_masked
+#print axioms SytHookConjectureRefutation.MaxLean.hasMaskShape_buildMaskedChain
+#print axioms SytHookConjectureRefutation.MaxLean.buildMaskedChain_testBit_iff
+#print axioms SytHookConjectureRefutation.MaxLean.buildMaskedChain_get_eq_of_equalMinorSets
+#print axioms SytHookConjectureRefutation.MaxLean.mem_collectTrieWithWord_of_has
+#print axioms SytHookConjectureRefutation.MaxLean.twoRowCover_of_checkMasked
+#print axioms SytHookConjectureRefutation.MaxLean.checkShapeHasBoth_spec
+#print axioms SytHookConjectureRefutation.MaxLean.checkNoSiblingCollision_spec
+#print axioms SytHookConjectureRefutation.MaxLean.twoRowShape_separated_of_checkMasked
+
+-- MaxLeanTwoRowSparse
+#print axioms SytHookConjectureRefutation.MaxLean.injectiveTwoRow_of_empty_cover
+#print axioms SytHookConjectureRefutation.MaxLean.ballot_dropLast_extend
+#print axioms SytHookConjectureRefutation.MaxLean.twoRowCover_lift
+#print axioms SytHookConjectureRefutation.MaxLean.allTwoRowTriples_separated_of_certs
+#print axioms SytHookConjectureRefutation.MaxLean.mem_mergeWordKeyed
+#print axioms SytHookConjectureRefutation.MaxLean.mem_flatten_sortWordKeyedPairs
+#print axioms SytHookConjectureRefutation.MaxLean.mem_mergeSortWordKeyedAux
+#print axioms SytHookConjectureRefutation.MaxLean.mem_sortWordKeyed
+#print axioms SytHookConjectureRefutation.MaxLean.isSortedWordKeyed_head_le_all
+#print axioms SytHookConjectureRefutation.MaxLean.groupWordRunsAux_cover
+#print axioms SytHookConjectureRefutation.MaxLean.collectTrieWords_eq_append
+#print axioms SytHookConjectureRefutation.MaxLean.mem_collectTrieWords_of_ballot
+#print axioms SytHookConjectureRefutation.MaxLean.twoRowCover_of_denseLTrie
+#print axioms SytHookConjectureRefutation.MaxLean.ltrie_get_insert_self
+#print axioms SytHookConjectureRefutation.MaxLean.ltrie_get_insert_ne
+#print axioms SytHookConjectureRefutation.MaxLean.testBit_unionWordAux
+#print axioms SytHookConjectureRefutation.MaxLean.testBit_unionWord
+#print axioms SytHookConjectureRefutation.MaxLean.trieWordsAux_eq_append
+#print axioms SytHookConjectureRefutation.MaxLean.mem_trieWordsAux_of_get_eq_one
+#print axioms SytHookConjectureRefutation.MaxLean.ltrie_get_insert_mono
+#print axioms SytHookConjectureRefutation.MaxLean.insertDelsOfWordAux_spec
+#print axioms SytHookConjectureRefutation.MaxLean.mem_collectDelsWords
+#print axioms SytHookConjectureRefutation.MaxLean.buildSparseNext_get
+#print axioms SytHookConjectureRefutation.MaxLean.allLeavesSatisfy_insert
+#print axioms SytHookConjectureRefutation.MaxLean.allLeavesSatisfy_trieWords
+#print axioms SytHookConjectureRefutation.MaxLean.collectDelsWords_valid
+#print axioms SytHookConjectureRefutation.MaxLean.buildSparseOverDense_testBit_iff
+#print axioms SytHookConjectureRefutation.MaxLean.twoRowCover_sparseRefine
+#print axioms SytHookConjectureRefutation.MaxLean.twoRowCover_eq
+#print axioms SytHookConjectureRefutation.MaxLean.twoRowCover_of_checkDense
+#print axioms SytHookConjectureRefutation.MaxLean.twoRowCover_of_checkSparseRefine

@@ -1,0 +1,46 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "files": [
+    {
+      "path": "README.md",
+      "source_sha256": "7a787b87c0560f3f9bc84432436ed1d527a9faa0ff5f5cef34fcea89028bc340",
+      "source_lines": 54,
+      "reader_sha256": "db787c49495c02ef028a924e49d7f90cc09a372fe189cb3c7ab646c63ef2f64e",
+      "reader_lines": 56,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "SytHookConjectureRefutation/fidelity.json",
+      "source_sha256": "44e65b797520e6313e11d36fec5e0901f9c15ecf0aa7604ff867c95ba38fe566",
+      "source_lines": 233,
+      "reader_sha256": "758c8ad27536750b471c4e4de6ed64e8985870dae1a5cfefcd63aeacb5b4e35c",
+      "reader_lines": 198,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "SytHookConjectureRefutation/receipt.json",
+      "source_sha256": "60adf2462cbbec859bd6394a9ebe8efff61ef04b917e0feb2de5b7523678f6c1",
+      "source_lines": 7722,
+      "reader_sha256": "918bd72fdb77c5da31eb35a6cab5f20fcacc0a07ccc95ac72da2e4fd08124222",
+      "reader_lines": 7357,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "a094b266ee3ff1520a1088d818040a9d3629a7e8d82466b84ee8bb5ae3056ff9",
+      "source_lines": 233,
+      "reader_sha256": "13b9029975c716a5f9657b18b481a0e556f3bc3b41266918dc6d9c8faf492c2a",
+      "reader_lines": 233,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "receipt.json",
+      "source_sha256": "d05c826b0a83798624d9f210ab267e44f8e2b63ff7debd92c67447901de83278",
+      "source_lines": 3300,
+      "reader_sha256": "2d560066319a8dd9bb583ec35058826f5b3307dd59c63415fece440f3234069b",
+      "reader_lines": 3283,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

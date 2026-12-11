@@ -1,0 +1,1247 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.EqualMinorMultisets",
+      "type": "Nat → SytHookConjectureRefutation.Tableau → SytHookConjectureRefutation.Tableau → Prop",
+      "value": "fun (k : Nat) (T T' : SytHookConjectureRefutation.Tableau) =>\n  ∀ (U : SytHookConjectureRefutation.Tableau),\n    SytHookConjectureRefutation.minorCount k T U = SytHookConjectureRefutation.minorCount k T' U"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.EqualMinorSets",
+      "type": "Nat → SytHookConjectureRefutation.Tableau → SytHookConjectureRefutation.Tableau → Prop",
+      "value": "fun (k : Nat) (T T' : SytHookConjectureRefutation.Tableau) =>\n  ∀ (U : SytHookConjectureRefutation.Tableau),\n    SytHookConjectureRefutation.IsKMinor k T U ↔ SytHookConjectureRefutation.IsKMinor k T' U"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.EqualSubsetMultisets",
+      "type": "Nat → SytHookConjectureRefutation.Tableau → SytHookConjectureRefutation.Tableau → Prop",
+      "value": "fun (k : Nat) (T T' : SytHookConjectureRefutation.Tableau) =>\n  ∀ (U : SytHookConjectureRefutation.Tableau),\n    SytHookConjectureRefutation.subsetMinorCount k T U = SytHookConjectureRefutation.subsetMinorCount k T' U"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [],
+          "name": "SytHookConjectureRefutation.HookDir.R",
+          "type": "SytHookConjectureRefutation.HookDir"
+        },
+        {
+          "arguments": [],
+          "name": "SytHookConjectureRefutation.HookDir.C",
+          "type": "SytHookConjectureRefutation.HookDir"
+        }
+      ],
+      "kind": "inductive",
+      "name": "SytHookConjectureRefutation.HookDir",
+      "type": "Type"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.InDiagramsAfterK",
+      "type": "Nat → List Nat → List Nat → Prop",
+      "value": "fun (k : Nat) (lam nu : List Nat) =>\n  SytHookConjectureRefutation.Subdiagram nu lam ∧\n    SytHookConjectureRefutation.diagramSize nu + k = SytHookConjectureRefutation.diagramSize lam"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.InThm4Set",
+      "type": "Nat → SytHookConjectureRefutation.Tableau → Prop",
+      "value": "fun (k' : Nat) (U : SytHookConjectureRefutation.Tableau) =>\n  U = SytHookConjectureRefutation.ballotTableau (SytHookConjectureRefutation.blockWord (2 * k' + 3) 0 0) ∨\n    ∃ (a : Nat),\n      ∃ (b : Nat),\n        ∃ (c : Nat),\n          U = SytHookConjectureRefutation.ballotTableau (SytHookConjectureRefutation.blockWord a b c) ∧\n            a + b + c = 2 * k' + 3 ∧ 1 ≤ b ∧ b ≤ a ∧ (a ≤ k' + 1 ∨ a = k' + 2 ∧ b ≤ k' + 1 ∨ a = k' + 3 ∧ b ≤ k')"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.InTopQ",
+      "type": "Nat → Nat → SytHookConjectureRefutation.TopState → SytHookConjectureRefutation.TopState → Prop",
+      "value": "fun (k m : Nat) (st st' : SytHookConjectureRefutation.TopState) =>\n  st' ∈ SytHookConjectureRefutation.topReachCutList k m st"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.InjectiveMinorMultiset",
+      "type": "Nat → Nat → Prop",
+      "value": "fun (k n : Nat) =>\n  ∀ (T T' : SytHookConjectureRefutation.Tableau),\n    SytHookConjectureRefutation.IsSYT n T →\n      SytHookConjectureRefutation.IsSYT n T' → SytHookConjectureRefutation.EqualMinorMultisets k T T' → T = T'"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.InjectiveMinorSet",
+      "type": "Nat → Nat → Prop",
+      "value": "fun (k n : Nat) =>\n  ∀ (T T' : SytHookConjectureRefutation.Tableau),\n    SytHookConjectureRefutation.IsSYT n T →\n      SytHookConjectureRefutation.IsSYT n T' → SytHookConjectureRefutation.EqualMinorSets k T T' → T = T'"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.InjectiveTwoRowMinorSet",
+      "type": "Nat → Nat → Prop",
+      "value": "fun (k n : Nat) =>\n  ∀ (T T' : SytHookConjectureRefutation.Tableau),\n    SytHookConjectureRefutation.IsTwoRowSYT n T →\n      SytHookConjectureRefutation.IsTwoRowSYT n T' → SytHookConjectureRefutation.EqualMinorSets k T T' → T = T'"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.IsAddableCell",
+      "type": "List Nat → Nat → Nat → Prop",
+      "value": "fun (mu : List Nat) (r c : Nat) =>\n  SytHookConjectureRefutation.IsYoungDiagram mu ∧\n    c = SytHookConjectureRefutation.shapeRowLen mu r ∧\n      ∀ (r' : Nat), r' + 1 = r → c < SytHookConjectureRefutation.shapeRowLen mu r'"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.IsAmbiguousTriple",
+      "type": "Nat → Nat → List Nat → Nat → Nat → Nat → Nat → Prop",
+      "value": "fun (k n : Nat) (mu : List Nat) (r₁ c₁ r₂ c₂ : Nat) =>\n  SytHookConjectureRefutation.diagramSize mu + 1 = n ∧\n    SytHookConjectureRefutation.IsAddableCell mu r₁ c₁ ∧\n      SytHookConjectureRefutation.IsAddableCell mu r₂ c₂ ∧\n        (r₁ ≠ r₂ ∨ c₁ ≠ c₂) ∧\n          ∀ (nu : List Nat),\n            SytHookConjectureRefutation.InDiagramsAfterK k (SytHookConjectureRefutation.addCellToDiagram mu r₁) nu ↔\n              SytHookConjectureRefutation.InDiagramsAfterK k (SytHookConjectureRefutation.addCellToDiagram mu r₂) nu"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.IsBallot",
+      "type": "List SytHookConjectureRefutation.RowDir → Prop",
+      "value": "fun (w : List SytHookConjectureRefutation.RowDir) => SytHookConjectureRefutation.IsBallotFrom 0 0 w"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.IsBallotFrom.eq_1",
+          "statement": "∀ (tCount bCount : Nat), SytHookConjectureRefutation.IsBallotFrom tCount bCount [] = True"
+        },
+        {
+          "name": "SytHookConjectureRefutation.IsBallotFrom.eq_2",
+          "statement": "∀ (tCount bCount : Nat) (ws : List SytHookConjectureRefutation.RowDir), SytHookConjectureRefutation.IsBallotFrom tCount bCount (SytHookConjectureRefutation.RowDir.T :: ws) = SytHookConjectureRefutation.IsBallotFrom (tCount + 1) bCount ws"
+        },
+        {
+          "name": "SytHookConjectureRefutation.IsBallotFrom.eq_3",
+          "statement": "∀ (tCount bCount : Nat) (ws : List SytHookConjectureRefutation.RowDir), SytHookConjectureRefutation.IsBallotFrom tCount bCount (SytHookConjectureRefutation.RowDir.B :: ws) = (bCount < tCount ∧ SytHookConjectureRefutation.IsBallotFrom tCount (bCount + 1) ws)"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.IsBallotFrom",
+      "type": "Nat → Nat → List SytHookConjectureRefutation.RowDir → Prop",
+      "value": "fun (tCount bCount : Nat) (x : List SytHookConjectureRefutation.RowDir) =>\n  List.brecOn (motive := fun (x : List SytHookConjectureRefutation.RowDir) => Nat → Nat → Prop) x\n    SytHookConjectureRefutation.IsBallotFrom._f tCount bCount"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "T",
+              "type": "SytHookConjectureRefutation.Tableau"
+            }
+          ],
+          "name": "SytHookConjectureRefutation.IsKMinor.zero",
+          "type": "∀ (T : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsKMinor 0 T T"
+        },
+        {
+          "arguments": [
+            {
+              "binder": "implicit",
+              "name": "k",
+              "type": "Nat"
+            },
+            {
+              "binder": "implicit",
+              "name": "T",
+              "type": "SytHookConjectureRefutation.Tableau"
+            },
+            {
+              "binder": "implicit",
+              "name": "U",
+              "type": "SytHookConjectureRefutation.Tableau"
+            },
+            {
+              "binder": "explicit",
+              "name": "m",
+              "type": "Nat"
+            },
+            {
+              "binder": "explicit",
+              "name": "hm1",
+              "type": "1 ≤ m"
+            },
+            {
+              "binder": "explicit",
+              "name": "hmn",
+              "type": "m ≤ SytHookConjectureRefutation.totalCells T"
+            },
+            {
+              "binder": "explicit",
+              "name": "h",
+              "type": "SytHookConjectureRefutation.IsKMinor k (SytHookConjectureRefutation.deleteEntry T m) U"
+            }
+          ],
+          "name": "SytHookConjectureRefutation.IsKMinor.succ",
+          "type": "∀ {k : Nat} {T U : SytHookConjectureRefutation.Tableau} (m : Nat),\n  1 ≤ m →\n    m ≤ SytHookConjectureRefutation.totalCells T →\n      SytHookConjectureRefutation.IsKMinor k (SytHookConjectureRefutation.deleteEntry T m) U →\n        SytHookConjectureRefutation.IsKMinor (k + 1) T U"
+        }
+      ],
+      "kind": "inductive",
+      "name": "SytHookConjectureRefutation.IsKMinor",
+      "type": "Nat → SytHookConjectureRefutation.Tableau → SytHookConjectureRefutation.Tableau → Prop"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.IsSYT",
+      "type": "Nat → SytHookConjectureRefutation.Tableau → Prop",
+      "value": "fun (n : Nat) (T : SytHookConjectureRefutation.Tableau) =>\n  SytHookConjectureRefutation.IsYoungDiagram (SytHookConjectureRefutation.shape T) ∧\n    (∀ (r c e : Nat), SytHookConjectureRefutation.entryAt T r c = some e → 1 ≤ e ∧ e ≤ n) ∧\n      (∀ (m : Nat),\n          1 ≤ m →\n            m ≤ n →\n              ∃ (r : Nat),\n                ∃ (c : Nat),\n                  SytHookConjectureRefutation.entryAt T r c = some m ∧\n                    ∀ (r' c' : Nat), SytHookConjectureRefutation.entryAt T r' c' = some m → r' = r ∧ c' = c) ∧\n        (∀ (r c e₁ e₂ : Nat),\n            SytHookConjectureRefutation.entryAt T r c = some e₁ →\n              SytHookConjectureRefutation.entryAt T r (c + 1) = some e₂ → e₁ < e₂) ∧\n          ∀ (r c e₁ e₂ : Nat),\n            SytHookConjectureRefutation.entryAt T r c = some e₁ →\n              SytHookConjectureRefutation.entryAt T (r + 1) c = some e₂ → e₁ < e₂"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.IsTwoRowSYT",
+      "type": "Nat → SytHookConjectureRefutation.Tableau → Prop",
+      "value": "fun (n : Nat) (T : SytHookConjectureRefutation.Tableau) => SytHookConjectureRefutation.IsSYT n T ∧ List.length T ≤ 2"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.IsYoungDiagram.eq_1",
+          "statement": "SytHookConjectureRefutation.IsYoungDiagram [] = True"
+        },
+        {
+          "name": "SytHookConjectureRefutation.IsYoungDiagram.eq_2",
+          "statement": "∀ (a : Nat), SytHookConjectureRefutation.IsYoungDiagram [a] = (1 ≤ a)"
+        },
+        {
+          "name": "SytHookConjectureRefutation.IsYoungDiagram.eq_3",
+          "statement": "∀ (a b : Nat) (rest : List Nat), SytHookConjectureRefutation.IsYoungDiagram (a :: b :: rest) = (1 ≤ a ∧ b ≤ a ∧ SytHookConjectureRefutation.IsYoungDiagram (b :: rest))"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.IsYoungDiagram",
+      "type": "List Nat → Prop",
+      "value": "fun (x : List Nat) => List.brecOn x SytHookConjectureRefutation.IsYoungDiagram._f"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [],
+          "name": "SytHookConjectureRefutation.RowDir.T",
+          "type": "SytHookConjectureRefutation.RowDir"
+        },
+        {
+          "arguments": [],
+          "name": "SytHookConjectureRefutation.RowDir.B",
+          "type": "SytHookConjectureRefutation.RowDir"
+        }
+      ],
+      "kind": "inductive",
+      "name": "SytHookConjectureRefutation.RowDir",
+      "type": "Type"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.SameSDeck",
+      "type": "Nat → List SytHookConjectureRefutation.HookDir → List SytHookConjectureRefutation.HookDir → Prop",
+      "value": "fun (s : Nat) (v v' : List SytHookConjectureRefutation.HookDir) =>\n  v.length = v'.length ∧\n    ∀ (u : List SytHookConjectureRefutation.HookDir),\n      u.length = s → SytHookConjectureRefutation.subseqCount v u = SytHookConjectureRefutation.subseqCount v' u"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.Subdiagram",
+      "type": "List Nat → List Nat → Prop",
+      "value": "fun (nu lam : List Nat) =>\n  SytHookConjectureRefutation.IsYoungDiagram nu ∧\n    SytHookConjectureRefutation.IsYoungDiagram lam ∧\n      ∀ (r : Nat), SytHookConjectureRefutation.shapeRowLen nu r ≤ SytHookConjectureRefutation.shapeRowLen lam r"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.Tableau",
+      "type": "Type",
+      "value": "List (List Nat)"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "lam",
+              "type": "List Nat"
+            },
+            {
+              "binder": "explicit",
+              "name": "marked",
+              "type": "List (Nat × Nat)"
+            }
+          ],
+          "name": "SytHookConjectureRefutation.TopState.mk",
+          "type": "List Nat → List (Nat × Nat) → SytHookConjectureRefutation.TopState"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "lam",
+          "projection": "SytHookConjectureRefutation.TopState.lam",
+          "type": "List Nat"
+        },
+        {
+          "binder": "explicit",
+          "name": "marked",
+          "projection": "SytHookConjectureRefutation.TopState.marked",
+          "type": "List (Nat × Nat)"
+        }
+      ],
+      "kind": "structure",
+      "name": "SytHookConjectureRefutation.TopState",
+      "type": "Type"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.addCellToDiagram.eq_1",
+          "statement": "SytHookConjectureRefutation.addCellToDiagram [] 0 = [1]"
+        },
+        {
+          "name": "SytHookConjectureRefutation.addCellToDiagram.eq_2",
+          "statement": "∀ (n : Nat), SytHookConjectureRefutation.addCellToDiagram [] n.succ = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.addCellToDiagram.eq_3",
+          "statement": "∀ (a : Nat) (rest : List Nat), SytHookConjectureRefutation.addCellToDiagram (a :: rest) 0 = (a + 1) :: rest"
+        },
+        {
+          "name": "SytHookConjectureRefutation.addCellToDiagram.eq_4",
+          "statement": "∀ (a : Nat) (rest : List Nat) (r : Nat), SytHookConjectureRefutation.addCellToDiagram (a :: rest) r.succ = a :: SytHookConjectureRefutation.addCellToDiagram rest r"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.addCellToDiagram",
+      "type": "List Nat → Nat → List Nat",
+      "value": "fun (x : List Nat) (x_1 : Nat) =>\n  List.brecOn (motive := fun (x : List Nat) => Nat → List Nat) x SytHookConjectureRefutation.addCellToDiagram._f x_1"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.addCellToRow.eq_1",
+          "statement": "∀ (x : Nat), SytHookConjectureRefutation.addCellToRow [] 0 x = [[x]]"
+        },
+        {
+          "name": "SytHookConjectureRefutation.addCellToRow.eq_2",
+          "statement": "∀ (x n : Nat), SytHookConjectureRefutation.addCellToRow [] n.succ x = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.addCellToRow.eq_3",
+          "statement": "∀ (x : Nat) (row : List Nat) (rows : List (List Nat)), SytHookConjectureRefutation.addCellToRow (row :: rows) 0 x = (row ++ [x]) :: rows"
+        },
+        {
+          "name": "SytHookConjectureRefutation.addCellToRow.eq_4",
+          "statement": "∀ (x : Nat) (row : List Nat) (rows : List (List Nat)) (r : Nat), SytHookConjectureRefutation.addCellToRow (row :: rows) r.succ x = row :: SytHookConjectureRefutation.addCellToRow rows r x"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.addCellToRow",
+      "type": "SytHookConjectureRefutation.Tableau → Nat → Nat → SytHookConjectureRefutation.Tableau",
+      "value": "fun (x : SytHookConjectureRefutation.Tableau) (x_1 x_2 : Nat) =>\n  List.brecOn (motive := fun (x : SytHookConjectureRefutation.Tableau) =>\n    Nat → Nat → SytHookConjectureRefutation.Tableau) x SytHookConjectureRefutation.addCellToRow._f x_1 x_2"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.ballotDelete",
+      "type": "List SytHookConjectureRefutation.RowDir → Nat → List SytHookConjectureRefutation.RowDir",
+      "value": "fun (w : List SytHookConjectureRefutation.RowDir) (idx : Nat) =>\n  match SytHookConjectureRefutation.listGetOpt w idx with\n  | some SytHookConjectureRefutation.RowDir.B => SytHookConjectureRefutation.eraseAt w idx\n  | some SytHookConjectureRefutation.RowDir.T =>\n    SytHookConjectureRefutation.flipFirstNeg 0 0 (SytHookConjectureRefutation.eraseAt w idx)\n  | none => w"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.ballotTableau",
+      "type": "List SytHookConjectureRefutation.RowDir → SytHookConjectureRefutation.Tableau",
+      "value": "fun (w : List SytHookConjectureRefutation.RowDir) => SytHookConjectureRefutation.ballotTableauAux 1 [] [] w"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.ballotTableauAux.eq_1",
+          "statement": "∀ (next : Nat) (top bot : List Nat), SytHookConjectureRefutation.ballotTableauAux next top bot [] = if bot.isEmpty = true then if top.isEmpty = true then [] else [top] else [top, bot]"
+        },
+        {
+          "name": "SytHookConjectureRefutation.ballotTableauAux.eq_2",
+          "statement": "∀ (next : Nat) (top bot : List Nat) (ws : List SytHookConjectureRefutation.RowDir), SytHookConjectureRefutation.ballotTableauAux next top bot (SytHookConjectureRefutation.RowDir.T :: ws) = SytHookConjectureRefutation.ballotTableauAux (next + 1) (top ++ [next]) bot ws"
+        },
+        {
+          "name": "SytHookConjectureRefutation.ballotTableauAux.eq_3",
+          "statement": "∀ (next : Nat) (top bot : List Nat) (ws : List SytHookConjectureRefutation.RowDir), SytHookConjectureRefutation.ballotTableauAux next top bot (SytHookConjectureRefutation.RowDir.B :: ws) = SytHookConjectureRefutation.ballotTableauAux (next + 1) top (bot ++ [next]) ws"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.ballotTableauAux",
+      "type": "Nat → List Nat → List Nat → List SytHookConjectureRefutation.RowDir → SytHookConjectureRefutation.Tableau",
+      "value": "fun (next : Nat) (top bot : List Nat) (x : List SytHookConjectureRefutation.RowDir) =>\n  List.brecOn (motive := fun (x : List SytHookConjectureRefutation.RowDir) =>\n    Nat → List Nat → List Nat → SytHookConjectureRefutation.Tableau) x SytHookConjectureRefutation.ballotTableauAux._f\n    next top bot"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.beqTopState",
+      "type": "SytHookConjectureRefutation.TopState → SytHookConjectureRefutation.TopState → Bool",
+      "value": "fun (a b : SytHookConjectureRefutation.TopState) => a.lam == b.lam && a.marked == b.marked"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.blockWord",
+      "type": "Nat → Nat → Nat → List SytHookConjectureRefutation.RowDir",
+      "value": "fun (a b c : Nat) =>\n  List.replicate a SytHookConjectureRefutation.RowDir.T ++ List.replicate b SytHookConjectureRefutation.RowDir.B ++\n    List.replicate c SytHookConjectureRefutation.RowDir.T"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.collectMarkedCells.eq_1",
+          "statement": "∀ (T : SytHookConjectureRefutation.Tableau) (start : Nat), SytHookConjectureRefutation.collectMarkedCells T start 0 = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.collectMarkedCells.eq_2",
+          "statement": "∀ (T : SytHookConjectureRefutation.Tableau) (start v : Nat),\n  SytHookConjectureRefutation.collectMarkedCells T start v.succ =\n    match SytHookConjectureRefutation.findEntry T start with\n    | some rc => rc :: SytHookConjectureRefutation.collectMarkedCells T (start + 1) v\n    | none => SytHookConjectureRefutation.collectMarkedCells T (start + 1) v"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.collectMarkedCells",
+      "type": "SytHookConjectureRefutation.Tableau → Nat → Nat → List (Nat × Nat)",
+      "value": "fun (T : SytHookConjectureRefutation.Tableau) (start x : Nat) =>\n  Nat.brecOn (motive := fun (x : Nat) => Nat → List (Nat × Nat)) x (SytHookConjectureRefutation.collectMarkedCells._f T)\n    start"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.cutTopState",
+      "type": "Nat → SytHookConjectureRefutation.TopState → SytHookConjectureRefutation.TopState",
+      "value": "fun (m : Nat) (st : SytHookConjectureRefutation.TopState) =>\n  { lam := st.lam, marked := (List.take m st.marked.reverse).reverse }"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.decDiagramRow.eq_1",
+          "statement": "∀ (x : Nat), SytHookConjectureRefutation.decDiagramRow [] x = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.decDiagramRow.eq_2",
+          "statement": "∀ (rest : List Nat), SytHookConjectureRefutation.decDiagramRow (0 :: rest) 0 = rest"
+        },
+        {
+          "name": "SytHookConjectureRefutation.decDiagramRow.eq_3",
+          "statement": "∀ (rest : List Nat), SytHookConjectureRefutation.decDiagramRow (1 :: rest) 0 = rest"
+        },
+        {
+          "name": "SytHookConjectureRefutation.decDiagramRow.eq_4",
+          "statement": "∀ (a : Nat) (rest : List Nat), SytHookConjectureRefutation.decDiagramRow (a.succ.succ :: rest) 0 = (a + 1) :: rest"
+        },
+        {
+          "name": "SytHookConjectureRefutation.decDiagramRow.eq_5",
+          "statement": "∀ (a : Nat) (rest : List Nat) (r : Nat), SytHookConjectureRefutation.decDiagramRow (a :: rest) r.succ = a :: SytHookConjectureRefutation.decDiagramRow rest r"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.decDiagramRow",
+      "type": "List Nat → Nat → List Nat",
+      "value": "fun (x : List Nat) (x_1 : Nat) =>\n  List.brecOn (motive := fun (x : List Nat) => Nat → List Nat) x SytHookConjectureRefutation.decDiagramRow._f x_1"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.decIfGt",
+      "type": "Nat → Nat → Nat",
+      "value": "fun (m x : Nat) =>\n  match x with\n  | 0 => 0\n  | v.succ => if m < v + 1 then v else v + 1"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.dedupTopStates.eq_1",
+          "statement": "SytHookConjectureRefutation.dedupTopStates [] = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.dedupTopStates.eq_2",
+          "statement": "∀ (y : SytHookConjectureRefutation.TopState) (ys : List SytHookConjectureRefutation.TopState), SytHookConjectureRefutation.dedupTopStates (y :: ys) = if SytHookConjectureRefutation.memTopState y (SytHookConjectureRefutation.dedupTopStates ys) = true then SytHookConjectureRefutation.dedupTopStates ys else y :: SytHookConjectureRefutation.dedupTopStates ys"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.dedupTopStates",
+      "type": "List SytHookConjectureRefutation.TopState → List SytHookConjectureRefutation.TopState",
+      "value": "fun (x : List SytHookConjectureRefutation.TopState) => List.brecOn x SytHookConjectureRefutation.dedupTopStates._f"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.deleteEntry",
+      "type": "SytHookConjectureRefutation.Tableau → Nat → SytHookConjectureRefutation.Tableau",
+      "value": "fun (T : SytHookConjectureRefutation.Tableau) (m : Nat) =>\n  match SytHookConjectureRefutation.findEntry T m with\n  | none => T\n  | some (r, c) =>\n    have slid := SytHookConjectureRefutation.slideLoop (SytHookConjectureRefutation.totalCells T) T r c;\n    List.map (fun (row : List Nat) => List.map (SytHookConjectureRefutation.decIfGt m) row) slid"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.diagramCellsAux.eq_1",
+          "statement": "∀ (r : Nat), SytHookConjectureRefutation.diagramCellsAux r [] = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.diagramCellsAux.eq_2",
+          "statement": "∀ (r a : Nat) (rest : List Nat), SytHookConjectureRefutation.diagramCellsAux r (a :: rest) = SytHookConjectureRefutation.rowCells r 0 a ++ SytHookConjectureRefutation.diagramCellsAux (r + 1) rest"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.diagramCellsAux",
+      "type": "Nat → List Nat → List (Nat × Nat)",
+      "value": "fun (r : Nat) (x : List Nat) =>\n  List.brecOn (motive := fun (x : List Nat) => Nat → List (Nat × Nat)) x SytHookConjectureRefutation.diagramCellsAux._f\n    r"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.diagramSize.eq_1",
+          "statement": "SytHookConjectureRefutation.diagramSize [] = 0"
+        },
+        {
+          "name": "SytHookConjectureRefutation.diagramSize.eq_2",
+          "statement": "∀ (a : Nat) (rest : List Nat), SytHookConjectureRefutation.diagramSize (a :: rest) = a + SytHookConjectureRefutation.diagramSize rest"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.diagramSize",
+      "type": "List Nat → Nat",
+      "value": "fun (x : List Nat) => List.brecOn x SytHookConjectureRefutation.diagramSize._f"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.entryAt",
+      "type": "SytHookConjectureRefutation.Tableau → Nat → Nat → Option Nat",
+      "value": "fun (T : SytHookConjectureRefutation.Tableau) (r c : Nat) =>\n  match SytHookConjectureRefutation.listGetOpt T r with\n  | none => none\n  | some row => SytHookConjectureRefutation.listGetOpt row c"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.eraseAt.eq_1",
+          "statement": "∀ {α : Type} (x : Nat), SytHookConjectureRefutation.eraseAt [] x = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.eraseAt.eq_2",
+          "statement": "∀ {α : Type} (x_2 : α) (tail : List α), SytHookConjectureRefutation.eraseAt (x_2 :: tail) 0 = tail"
+        },
+        {
+          "name": "SytHookConjectureRefutation.eraseAt.eq_3",
+          "statement": "∀ {α : Type} (head : α) (xs : List α) (i : Nat), SytHookConjectureRefutation.eraseAt (head :: xs) i.succ = head :: SytHookConjectureRefutation.eraseAt xs i"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.eraseAt",
+      "type": "{α : Type} → List α → Nat → List α",
+      "value": "fun {α : Type} (x : List α) (x_1 : Nat) =>\n  List.brecOn (motive := fun (x : List α) => Nat → List α) x SytHookConjectureRefutation.eraseAt._f x_1"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.findEntry",
+      "type": "SytHookConjectureRefutation.Tableau → Nat → Option (Nat × Nat)",
+      "value": "fun (T : SytHookConjectureRefutation.Tableau) (m : Nat) => SytHookConjectureRefutation.findEntryAux m 0 T"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.findEntryAux.eq_1",
+          "statement": "∀ (m r : Nat), SytHookConjectureRefutation.findEntryAux m r [] = none"
+        },
+        {
+          "name": "SytHookConjectureRefutation.findEntryAux.eq_2",
+          "statement": "∀ (m r : Nat) (row : List Nat) (rows : List (List Nat)),\n  SytHookConjectureRefutation.findEntryAux m r (row :: rows) =\n    match SytHookConjectureRefutation.findInRow m 0 row with\n    | some c => some (r, c)\n    | none => SytHookConjectureRefutation.findEntryAux m (r + 1) rows"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.findEntryAux",
+      "type": "Nat → Nat → SytHookConjectureRefutation.Tableau → Option (Nat × Nat)",
+      "value": "fun (m r : Nat) (x : SytHookConjectureRefutation.Tableau) =>\n  List.brecOn (motive := fun (x : SytHookConjectureRefutation.Tableau) => Nat → Option (Nat × Nat)) x\n    (SytHookConjectureRefutation.findEntryAux._f m) r"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.findInRow.eq_1",
+          "statement": "∀ (m c : Nat), SytHookConjectureRefutation.findInRow m c [] = none"
+        },
+        {
+          "name": "SytHookConjectureRefutation.findInRow.eq_2",
+          "statement": "∀ (m c a : Nat) (rest : List Nat), SytHookConjectureRefutation.findInRow m c (a :: rest) = if a = m then some c else SytHookConjectureRefutation.findInRow m (c + 1) rest"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.findInRow",
+      "type": "Nat → Nat → List Nat → Option Nat",
+      "value": "fun (m c : Nat) (x : List Nat) =>\n  List.brecOn (motive := fun (x : List Nat) => Nat → Option Nat) x (SytHookConjectureRefutation.findInRow._f m) c"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.flipFirstNeg.eq_1",
+          "statement": "∀ (tCount bCount : Nat), SytHookConjectureRefutation.flipFirstNeg tCount bCount [] = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.flipFirstNeg.eq_2",
+          "statement": "∀ (tCount bCount : Nat) (ws : List SytHookConjectureRefutation.RowDir), SytHookConjectureRefutation.flipFirstNeg tCount bCount (SytHookConjectureRefutation.RowDir.T :: ws) = SytHookConjectureRefutation.RowDir.T :: SytHookConjectureRefutation.flipFirstNeg (tCount + 1) bCount ws"
+        },
+        {
+          "name": "SytHookConjectureRefutation.flipFirstNeg.eq_3",
+          "statement": "∀ (tCount bCount : Nat) (ws : List SytHookConjectureRefutation.RowDir), SytHookConjectureRefutation.flipFirstNeg tCount bCount (SytHookConjectureRefutation.RowDir.B :: ws) = if bCount = tCount then SytHookConjectureRefutation.RowDir.T :: ws else SytHookConjectureRefutation.RowDir.B :: SytHookConjectureRefutation.flipFirstNeg tCount (bCount + 1) ws"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.flipFirstNeg",
+      "type": "Nat → Nat → List SytHookConjectureRefutation.RowDir → List SytHookConjectureRefutation.RowDir",
+      "value": "fun (tCount bCount : Nat) (x : List SytHookConjectureRefutation.RowDir) =>\n  List.brecOn (motive := fun (x : List SytHookConjectureRefutation.RowDir) =>\n    Nat → Nat → List SytHookConjectureRefutation.RowDir) x SytHookConjectureRefutation.flipFirstNeg._f tCount bCount"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.hookK8TableauA",
+      "type": "SytHookConjectureRefutation.Tableau",
+      "value": "[[1, 2, 3, 6, 10, 11], [4], [5], [7], [8], [9], [12]]"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.hookK8TableauB",
+      "type": "SytHookConjectureRefutation.Tableau",
+      "value": "[[1, 5, 6, 8, 12], [2], [3], [4], [7], [9], [10], [11]]"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.hookTableau",
+      "type": "List SytHookConjectureRefutation.HookDir → SytHookConjectureRefutation.Tableau",
+      "value": "fun (w : List SytHookConjectureRefutation.HookDir) => SytHookConjectureRefutation.hookTableauAux 2 [1] [] w"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.hookTableauAux.eq_1",
+          "statement": "∀ (next : Nat) (row0 : List Nat) (cols : List (List Nat)), SytHookConjectureRefutation.hookTableauAux next row0 cols [] = row0 :: cols"
+        },
+        {
+          "name": "SytHookConjectureRefutation.hookTableauAux.eq_2",
+          "statement": "∀ (next : Nat) (row0 : List Nat) (cols : List (List Nat)) (ws : List SytHookConjectureRefutation.HookDir), SytHookConjectureRefutation.hookTableauAux next row0 cols (SytHookConjectureRefutation.HookDir.R :: ws) = SytHookConjectureRefutation.hookTableauAux (next + 1) (row0 ++ [next]) cols ws"
+        },
+        {
+          "name": "SytHookConjectureRefutation.hookTableauAux.eq_3",
+          "statement": "∀ (next : Nat) (row0 : List Nat) (cols : List (List Nat)) (ws : List SytHookConjectureRefutation.HookDir), SytHookConjectureRefutation.hookTableauAux next row0 cols (SytHookConjectureRefutation.HookDir.C :: ws) = SytHookConjectureRefutation.hookTableauAux (next + 1) row0 (cols ++ [[next]]) ws"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.hookTableauAux",
+      "type": "Nat → List Nat → List (List Nat) → List SytHookConjectureRefutation.HookDir → SytHookConjectureRefutation.Tableau",
+      "value": "fun (next : Nat) (row0 : List Nat) (cols : List (List Nat)) (x : List SytHookConjectureRefutation.HookDir) =>\n  List.brecOn (motive := fun (x : List SytHookConjectureRefutation.HookDir) =>\n    Nat → List Nat → List (List Nat) → SytHookConjectureRefutation.Tableau) x\n    SytHookConjectureRefutation.hookTableauAux._f next row0 cols"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.hookWordK8A",
+      "type": "List SytHookConjectureRefutation.HookDir",
+      "value": "[SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.C,\n  SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.C,\n  SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.R,\n  SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.C]"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.hookWordK8B",
+      "type": "List SytHookConjectureRefutation.HookDir",
+      "value": "[SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.C,\n  SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.C,\n  SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.C,\n  SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.R]"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.indexOfCell.eq_1",
+          "statement": "∀ (rc : Nat × Nat) (idx : Nat), SytHookConjectureRefutation.indexOfCell rc idx [] = none"
+        },
+        {
+          "name": "SytHookConjectureRefutation.indexOfCell.eq_2",
+          "statement": "∀ (rc : Nat × Nat) (idx : Nat) (p : Nat × Nat) (ps : List (Nat × Nat)), SytHookConjectureRefutation.indexOfCell rc idx (p :: ps) = if p = rc then some idx else SytHookConjectureRefutation.indexOfCell rc (idx + 1) ps"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.indexOfCell",
+      "type": "Nat × Nat → Nat → List (Nat × Nat) → Option Nat",
+      "value": "fun (rc : Nat × Nat) (idx : Nat) (x : List (Nat × Nat)) =>\n  List.brecOn (motive := fun (x : List (Nat × Nat)) => Nat → Option Nat) x\n    (SytHookConjectureRefutation.indexOfCell._f rc) idx"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.instDecidableEqHookDir.eq_1",
+          "statement": "∀ (x y : SytHookConjectureRefutation.HookDir), SytHookConjectureRefutation.instDecidableEqHookDir x y = if h : x.ctorIdx = y.ctorIdx then isTrue ⋯ else isFalse ⋯"
+        }
+      ],
+      "kind": "instance",
+      "name": "SytHookConjectureRefutation.instDecidableEqHookDir",
+      "type": "DecidableEq SytHookConjectureRefutation.HookDir",
+      "value": "fun (x y : SytHookConjectureRefutation.HookDir) => if h : x.ctorIdx = y.ctorIdx then isTrue ⋯ else isFalse ⋯"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.isUnmarkedCell",
+      "type": "SytHookConjectureRefutation.TopState → Nat → Nat → Bool",
+      "value": "fun (st : SytHookConjectureRefutation.TopState) (r c : Nat) =>\n  decide (c < SytHookConjectureRefutation.shapeRowLen st.lam r) && !SytHookConjectureRefutation.memCell (r, c) st.marked"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.isUnmarkedOC",
+      "type": "SytHookConjectureRefutation.TopState → Nat → Nat → Bool",
+      "value": "fun (st : SytHookConjectureRefutation.TopState) (r c : Nat) =>\n  SytHookConjectureRefutation.isUnmarkedCell st r c && !SytHookConjectureRefutation.isUnmarkedCell st r (c + 1) &&\n    !SytHookConjectureRefutation.isUnmarkedCell st (r + 1) c"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.k3CounterTableauA",
+      "type": "SytHookConjectureRefutation.Tableau",
+      "value": "[[1, 2, 5, 7, 8, 10], [3, 4, 6, 9]]"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.k3CounterTableauB",
+      "type": "SytHookConjectureRefutation.Tableau",
+      "value": "[[1, 3, 5, 7, 8, 10], [2, 4, 6, 9]]"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.k4CounterTableauA",
+      "type": "SytHookConjectureRefutation.Tableau",
+      "value": "[[1, 2, 5, 7, 8, 10, 12], [3, 4, 6, 9, 11]]"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.k4CounterTableauB",
+      "type": "SytHookConjectureRefutation.Tableau",
+      "value": "[[1, 3, 5, 7, 8, 10, 12], [2, 4, 6, 9, 11]]"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.listDropLast.eq_1",
+          "statement": "∀ {α : Type}, SytHookConjectureRefutation.listDropLast [] = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.listDropLast.eq_2",
+          "statement": "∀ {α : Type} (head : α), SytHookConjectureRefutation.listDropLast [head] = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.listDropLast.eq_3",
+          "statement": "∀ {α : Type} (x_1 : α) (xs : List α), (xs = [] → False) → SytHookConjectureRefutation.listDropLast (x_1 :: xs) = x_1 :: SytHookConjectureRefutation.listDropLast xs"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.listDropLast",
+      "type": "{α : Type} → List α → List α",
+      "value": "fun {α : Type} (x : List α) => List.brecOn x SytHookConjectureRefutation.listDropLast._f"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.listGetOpt.eq_1",
+          "statement": "∀ {α : Type} (x : Nat), SytHookConjectureRefutation.listGetOpt [] x = none"
+        },
+        {
+          "name": "SytHookConjectureRefutation.listGetOpt.eq_2",
+          "statement": "∀ {α : Type} (x_2 : α) (tail : List α), SytHookConjectureRefutation.listGetOpt (x_2 :: tail) 0 = some x_2"
+        },
+        {
+          "name": "SytHookConjectureRefutation.listGetOpt.eq_3",
+          "statement": "∀ {α : Type} (head : α) (xs : List α) (i : Nat), SytHookConjectureRefutation.listGetOpt (head :: xs) i.succ = SytHookConjectureRefutation.listGetOpt xs i"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.listGetOpt",
+      "type": "{α : Type} → List α → Nat → Option α",
+      "value": "fun {α : Type} (x : List α) (x_1 : Nat) =>\n  List.brecOn (motive := fun (x : List α) => Nat → Option α) x SytHookConjectureRefutation.listGetOpt._f x_1"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.listSet.eq_1",
+          "statement": "∀ {α : Type} (x : Nat) (x_1 : α), SytHookConjectureRefutation.listSet [] x x_1 = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.listSet.eq_2",
+          "statement": "∀ {α : Type} (x head : α) (xs : List α), SytHookConjectureRefutation.listSet (head :: xs) 0 x = x :: xs"
+        },
+        {
+          "name": "SytHookConjectureRefutation.listSet.eq_3",
+          "statement": "∀ {α : Type} (x x_3 : α) (xs : List α) (i : Nat), SytHookConjectureRefutation.listSet (x_3 :: xs) i.succ x = x_3 :: SytHookConjectureRefutation.listSet xs i x"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.listSet",
+      "type": "{α : Type} → List α → Nat → α → List α",
+      "value": "fun {α : Type} (x : List α) (x_1 : Nat) (x_2 : α) =>\n  List.brecOn (motive := fun (x : List α) => Nat → α → List α) x SytHookConjectureRefutation.listSet._f x_1 x_2"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.markedDeletionSteps.eq_1",
+          "statement": "∀ (st : SytHookConjectureRefutation.TopState) (idx : Nat), SytHookConjectureRefutation.markedDeletionSteps st idx [] = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.markedDeletionSteps.eq_2",
+          "statement": "∀ (st : SytHookConjectureRefutation.TopState) (idx r c : Nat) (rest : List (Nat × Nat)), SytHookConjectureRefutation.markedDeletionSteps st idx ((r, c) :: rest) = SytHookConjectureRefutation.topSlideLoop (SytHookConjectureRefutation.diagramSize st.lam) st.lam (SytHookConjectureRefutation.eraseAt st.marked idx) r c :: SytHookConjectureRefutation.markedDeletionSteps st (idx + 1) rest"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.markedDeletionSteps",
+      "type": "SytHookConjectureRefutation.TopState → Nat → List (Nat × Nat) → List SytHookConjectureRefutation.TopState",
+      "value": "fun (st : SytHookConjectureRefutation.TopState) (idx : Nat) (x : List (Nat × Nat)) =>\n  List.brecOn (motive := fun (x : List (Nat × Nat)) => Nat → List SytHookConjectureRefutation.TopState) x\n    (SytHookConjectureRefutation.markedDeletionSteps._f st) idx"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.memCell.eq_1",
+          "statement": "∀ (rc : Nat × Nat), SytHookConjectureRefutation.memCell rc [] = false"
+        },
+        {
+          "name": "SytHookConjectureRefutation.memCell.eq_2",
+          "statement": "∀ (rc p : Nat × Nat) (ps : List (Nat × Nat)), SytHookConjectureRefutation.memCell rc (p :: ps) = if p = rc then true else SytHookConjectureRefutation.memCell rc ps"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.memCell",
+      "type": "Nat × Nat → List (Nat × Nat) → Bool",
+      "value": "fun (rc : Nat × Nat) (x : List (Nat × Nat)) => List.brecOn x (SytHookConjectureRefutation.memCell._f rc)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.memTopState.eq_1",
+          "statement": "∀ (x : SytHookConjectureRefutation.TopState), SytHookConjectureRefutation.memTopState x [] = false"
+        },
+        {
+          "name": "SytHookConjectureRefutation.memTopState.eq_2",
+          "statement": "∀ (x y : SytHookConjectureRefutation.TopState) (ys : List SytHookConjectureRefutation.TopState), SytHookConjectureRefutation.memTopState x (y :: ys) = if SytHookConjectureRefutation.beqTopState x y = true then true else SytHookConjectureRefutation.memTopState x ys"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.memTopState",
+      "type": "SytHookConjectureRefutation.TopState → List SytHookConjectureRefutation.TopState → Bool",
+      "value": "fun (x : SytHookConjectureRefutation.TopState) (x_1 : List SytHookConjectureRefutation.TopState) =>\n  List.brecOn x_1 (SytHookConjectureRefutation.memTopState._f x)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.minorCount.eq_1",
+          "statement": "∀ (x x_1 : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.minorCount 0 x x_1 = if x = x_1 then 1 else 0"
+        },
+        {
+          "name": "SytHookConjectureRefutation.minorCount.eq_2",
+          "statement": "∀ (x x_1 : SytHookConjectureRefutation.Tableau) (k : Nat), SytHookConjectureRefutation.minorCount k.succ x x_1 = SytHookConjectureRefutation.sumRange 1 (SytHookConjectureRefutation.totalCells x) fun (m : Nat) => SytHookConjectureRefutation.minorCount k (SytHookConjectureRefutation.deleteEntry x m) x_1"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.minorCount",
+      "type": "Nat → SytHookConjectureRefutation.Tableau → SytHookConjectureRefutation.Tableau → Nat",
+      "value": "fun (x : Nat) (x_1 x_2 : SytHookConjectureRefutation.Tableau) =>\n  Nat.brecOn (motive := fun (x : Nat) =>\n    SytHookConjectureRefutation.Tableau → SytHookConjectureRefutation.Tableau → Nat) x\n    SytHookConjectureRefutation.minorCount._f x_1 x_2"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.natFact.eq_1",
+          "statement": "SytHookConjectureRefutation.natFact 0 = 1"
+        },
+        {
+          "name": "SytHookConjectureRefutation.natFact.eq_2",
+          "statement": "∀ (v : Nat), SytHookConjectureRefutation.natFact v.succ = (v + 1) * SytHookConjectureRefutation.natFact v"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.natFact",
+      "type": "Nat → Nat",
+      "value": "fun (x : Nat) => Nat.brecOn x SytHookConjectureRefutation.natFact._f"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.prefixTableau",
+      "type": "Nat → SytHookConjectureRefutation.Tableau → SytHookConjectureRefutation.Tableau",
+      "value": "fun (n : Nat) (T : SytHookConjectureRefutation.Tableau) =>\n  List.filter (fun (row : List Nat) => !row.isEmpty)\n    (List.map (fun (row : List Nat) => List.filter (fun (v : Nat) => decide (v ≤ n)) row) T)"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.rectSize",
+      "type": "Nat → Nat → Nat",
+      "value": "fun (r c : Nat) => (r + 1) * (c + 1)"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.removeMax",
+      "type": "Nat → SytHookConjectureRefutation.Tableau → SytHookConjectureRefutation.Tableau",
+      "value": "fun (n : Nat) (T : SytHookConjectureRefutation.Tableau) =>\n  List.filter (fun (row : List Nat) => !row.isEmpty)\n    (List.map (fun (row : List Nat) => List.filter (fun (v : Nat) => v != n) row) T)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.removeRowLast.eq_1",
+          "statement": "∀ (x : Nat), SytHookConjectureRefutation.removeRowLast [] x = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.removeRowLast.eq_2",
+          "statement": "∀ (row : List Nat) (rows : List (List Nat)), SytHookConjectureRefutation.removeRowLast (row :: rows) 0 = if (SytHookConjectureRefutation.listDropLast row).isEmpty = true then rows else SytHookConjectureRefutation.listDropLast row :: rows"
+        },
+        {
+          "name": "SytHookConjectureRefutation.removeRowLast.eq_3",
+          "statement": "∀ (row : List Nat) (rows : List (List Nat)) (r : Nat), SytHookConjectureRefutation.removeRowLast (row :: rows) r.succ = row :: SytHookConjectureRefutation.removeRowLast rows r"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.removeRowLast",
+      "type": "SytHookConjectureRefutation.Tableau → Nat → SytHookConjectureRefutation.Tableau",
+      "value": "fun (x : SytHookConjectureRefutation.Tableau) (x_1 : Nat) =>\n  List.brecOn (motive := fun (x : SytHookConjectureRefutation.Tableau) => Nat → SytHookConjectureRefutation.Tableau) x\n    SytHookConjectureRefutation.removeRowLast._f x_1"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.replaceCell.eq_1",
+          "statement": "∀ (old new : Nat × Nat), SytHookConjectureRefutation.replaceCell old new [] = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.replaceCell.eq_2",
+          "statement": "∀ (old new p : Nat × Nat) (ps : List (Nat × Nat)), SytHookConjectureRefutation.replaceCell old new (p :: ps) = (if p = old then new else p) :: SytHookConjectureRefutation.replaceCell old new ps"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.replaceCell",
+      "type": "Nat × Nat → Nat × Nat → List (Nat × Nat) → List (Nat × Nat)",
+      "value": "fun (old new : Nat × Nat) (x : List (Nat × Nat)) => List.brecOn x (SytHookConjectureRefutation.replaceCell._f old new)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.rowCells.eq_1",
+          "statement": "∀ (r c : Nat), SytHookConjectureRefutation.rowCells r c 0 = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.rowCells.eq_2",
+          "statement": "∀ (r c v : Nat), SytHookConjectureRefutation.rowCells r c v.succ = (r, c) :: SytHookConjectureRefutation.rowCells r (c + 1) v"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.rowCells",
+      "type": "Nat → Nat → Nat → List (Nat × Nat)",
+      "value": "fun (r c x : Nat) =>\n  Nat.brecOn (motive := fun (x : Nat) => Nat → List (Nat × Nat)) x (SytHookConjectureRefutation.rowCells._f r) c"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.setCell.eq_1",
+          "statement": "∀ (x x_1 x_2 : Nat), SytHookConjectureRefutation.setCell [] x x_1 x_2 = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.setCell.eq_2",
+          "statement": "∀ (x x_1 : Nat) (row : List Nat) (rows : List (List Nat)), SytHookConjectureRefutation.setCell (row :: rows) 0 x x_1 = SytHookConjectureRefutation.listSet row x x_1 :: rows"
+        },
+        {
+          "name": "SytHookConjectureRefutation.setCell.eq_3",
+          "statement": "∀ (x x_1 : Nat) (row : List Nat) (rows : List (List Nat)) (r : Nat), SytHookConjectureRefutation.setCell (row :: rows) r.succ x x_1 = row :: SytHookConjectureRefutation.setCell rows r x x_1"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.setCell",
+      "type": "SytHookConjectureRefutation.Tableau → Nat → Nat → Nat → SytHookConjectureRefutation.Tableau",
+      "value": "fun (x : SytHookConjectureRefutation.Tableau) (x_1 x_2 x_3 : Nat) =>\n  List.brecOn (motive := fun (x : SytHookConjectureRefutation.Tableau) =>\n    Nat → Nat → Nat → SytHookConjectureRefutation.Tableau) x SytHookConjectureRefutation.setCell._f x_1 x_2 x_3"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.shape",
+      "type": "SytHookConjectureRefutation.Tableau → List Nat",
+      "value": "fun (T : SytHookConjectureRefutation.Tableau) => List.map List.length T"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.shapeRowLen.eq_1",
+          "statement": "∀ (x : Nat), SytHookConjectureRefutation.shapeRowLen [] x = 0"
+        },
+        {
+          "name": "SytHookConjectureRefutation.shapeRowLen.eq_2",
+          "statement": "∀ (a : Nat) (tail : List Nat), SytHookConjectureRefutation.shapeRowLen (a :: tail) 0 = a"
+        },
+        {
+          "name": "SytHookConjectureRefutation.shapeRowLen.eq_3",
+          "statement": "∀ (head : Nat) (rest : List Nat) (r : Nat), SytHookConjectureRefutation.shapeRowLen (head :: rest) r.succ = SytHookConjectureRefutation.shapeRowLen rest r"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.shapeRowLen",
+      "type": "List Nat → Nat → Nat",
+      "value": "fun (x : List Nat) (x_1 : Nat) =>\n  List.brecOn (motive := fun (x : List Nat) => Nat → Nat) x SytHookConjectureRefutation.shapeRowLen._f x_1"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.slideLoop.eq_1",
+          "statement": "∀ (x : SytHookConjectureRefutation.Tableau) (x_1 x_2 : Nat), SytHookConjectureRefutation.slideLoop 0 x x_1 x_2 = SytHookConjectureRefutation.removeRowLast x x_1"
+        },
+        {
+          "name": "SytHookConjectureRefutation.slideLoop.eq_2",
+          "statement": "∀ (x : SytHookConjectureRefutation.Tableau) (x_1 x_2 fuel : Nat),\n  SytHookConjectureRefutation.slideLoop fuel.succ x x_1 x_2 =\n    match SytHookConjectureRefutation.entryAt x x_1 (x_2 + 1), SytHookConjectureRefutation.entryAt x (x_1 + 1) x_2 with\n    | none, none => SytHookConjectureRefutation.removeRowLast x x_1\n    | some vR, none => SytHookConjectureRefutation.slideLoop fuel (SytHookConjectureRefutation.setCell x x_1 x_2 vR) x_1 (x_2 + 1)\n    | none, some vD => SytHookConjectureRefutation.slideLoop fuel (SytHookConjectureRefutation.setCell x x_1 x_2 vD) (x_1 + 1) x_2\n    | some vR, some vD => if vR < vD then SytHookConjectureRefutation.slideLoop fuel (SytHookConjectureRefutation.setCell x x_1 x_2 vR) x_1 (x_2 + 1) else SytHookConjectureRefutation.slideLoop fuel (SytHookConjectureRefutation.setCell x x_1 x_2 vD) (x_1 + 1) x_2"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.slideLoop",
+      "type": "Nat → SytHookConjectureRefutation.Tableau → Nat → Nat → SytHookConjectureRefutation.Tableau",
+      "value": "fun (x : Nat) (x_1 : SytHookConjectureRefutation.Tableau) (x_2 x_3 : Nat) =>\n  Nat.brecOn (motive := fun (x : Nat) =>\n    SytHookConjectureRefutation.Tableau → Nat → Nat → SytHookConjectureRefutation.Tableau) x\n    SytHookConjectureRefutation.slideLoop._f x_1 x_2 x_3"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.subseqCount.eq_1",
+          "statement": "∀ (x : List SytHookConjectureRefutation.HookDir), SytHookConjectureRefutation.subseqCount x [] = 1"
+        },
+        {
+          "name": "SytHookConjectureRefutation.subseqCount.eq_2",
+          "statement": "∀ (head : SytHookConjectureRefutation.HookDir) (tail : List SytHookConjectureRefutation.HookDir), SytHookConjectureRefutation.subseqCount [] (head :: tail) = 0"
+        },
+        {
+          "name": "SytHookConjectureRefutation.subseqCount.eq_3",
+          "statement": "∀ (a : SytHookConjectureRefutation.HookDir) (xs : List SytHookConjectureRefutation.HookDir) (b : SytHookConjectureRefutation.HookDir) (vs : List SytHookConjectureRefutation.HookDir), SytHookConjectureRefutation.subseqCount (a :: xs) (b :: vs) = SytHookConjectureRefutation.subseqCount xs (b :: vs) + if a = b then SytHookConjectureRefutation.subseqCount xs vs else 0"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.subseqCount",
+      "type": "List SytHookConjectureRefutation.HookDir → List SytHookConjectureRefutation.HookDir → Nat",
+      "value": "fun (x x_1 : List SytHookConjectureRefutation.HookDir) =>\n  List.brecOn (motive := fun (x : List SytHookConjectureRefutation.HookDir) =>\n    List SytHookConjectureRefutation.HookDir → Nat) x SytHookConjectureRefutation.subseqCount._f x_1"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.subsetMinorCount",
+      "type": "Nat → SytHookConjectureRefutation.Tableau → SytHookConjectureRefutation.Tableau → Nat",
+      "value": "fun (k : Nat) (T U : SytHookConjectureRefutation.Tableau) =>\n  SytHookConjectureRefutation.subsetMinorCountAux k (SytHookConjectureRefutation.totalCells T) T U"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.subsetMinorCountAux.eq_1",
+          "statement": "∀ (x : Nat) (x_1 x_2 : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.subsetMinorCountAux 0 x x_1 x_2 = if x_1 = x_2 then 1 else 0"
+        },
+        {
+          "name": "SytHookConjectureRefutation.subsetMinorCountAux.eq_2",
+          "statement": "∀ (x x_1 : SytHookConjectureRefutation.Tableau) (n : Nat), SytHookConjectureRefutation.subsetMinorCountAux n.succ 0 x x_1 = 0"
+        },
+        {
+          "name": "SytHookConjectureRefutation.subsetMinorCountAux.eq_3",
+          "statement": "∀ (x x_1 : SytHookConjectureRefutation.Tableau) (k hi : Nat), SytHookConjectureRefutation.subsetMinorCountAux k.succ hi.succ x x_1 = SytHookConjectureRefutation.subsetMinorCountAux (k + 1) hi x x_1 + SytHookConjectureRefutation.subsetMinorCountAux k hi (SytHookConjectureRefutation.deleteEntry x (hi + 1)) x_1"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.subsetMinorCountAux",
+      "type": "Nat → Nat → SytHookConjectureRefutation.Tableau → SytHookConjectureRefutation.Tableau → Nat",
+      "value": "fun (x x_1 : Nat) (x_2 x_3 : SytHookConjectureRefutation.Tableau) =>\n  Nat.brecOn (motive := fun (x : Nat) =>\n    Nat → SytHookConjectureRefutation.Tableau → SytHookConjectureRefutation.Tableau → Nat) x_1\n    SytHookConjectureRefutation.subsetMinorCountAux._f x x_2 x_3"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.sumRange.eq_1",
+          "statement": "∀ (start : Nat) (x : Nat → Nat), SytHookConjectureRefutation.sumRange start 0 x = 0"
+        },
+        {
+          "name": "SytHookConjectureRefutation.sumRange.eq_2",
+          "statement": "∀ (start : Nat) (x : Nat → Nat) (count : Nat), SytHookConjectureRefutation.sumRange start count.succ x = x start + SytHookConjectureRefutation.sumRange (start + 1) count x"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.sumRange",
+      "type": "Nat → Nat → (Nat → Nat) → Nat",
+      "value": "fun (start x : Nat) (x_1 : Nat → Nat) =>\n  Nat.brecOn (motive := fun (x : Nat) => Nat → (Nat → Nat) → Nat) x SytHookConjectureRefutation.sumRange._f start x_1"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.thueMorseA",
+      "type": "Nat → List SytHookConjectureRefutation.HookDir",
+      "value": "fun (j : Nat) => (SytHookConjectureRefutation.thueMorsePair j).fst"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.thueMorseB",
+      "type": "Nat → List SytHookConjectureRefutation.HookDir",
+      "value": "fun (j : Nat) => (SytHookConjectureRefutation.thueMorsePair j).snd"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.thueMorsePair.eq_1",
+          "statement": "SytHookConjectureRefutation.thueMorsePair 0 = ([SytHookConjectureRefutation.HookDir.R], [SytHookConjectureRefutation.HookDir.C])"
+        },
+        {
+          "name": "SytHookConjectureRefutation.thueMorsePair.eq_2",
+          "statement": "∀ (v : Nat), SytHookConjectureRefutation.thueMorsePair v.succ = ((SytHookConjectureRefutation.thueMorsePair v).fst ++ (SytHookConjectureRefutation.thueMorsePair v).snd, (SytHookConjectureRefutation.thueMorsePair v).snd ++ (SytHookConjectureRefutation.thueMorsePair v).fst)"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.thueMorsePair",
+      "type": "Nat → List SytHookConjectureRefutation.HookDir × List SytHookConjectureRefutation.HookDir",
+      "value": "fun (x : Nat) => Nat.brecOn x SytHookConjectureRefutation.thueMorsePair._f"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.topPartFrom",
+      "type": "Nat → Nat → SytHookConjectureRefutation.Tableau → SytHookConjectureRefutation.TopState",
+      "value": "fun (u J : Nat) (T : SytHookConjectureRefutation.Tableau) =>\n  { lam := SytHookConjectureRefutation.shape T, marked := SytHookConjectureRefutation.collectMarkedCells T (u + 1) J }"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.topReachCutList",
+      "type": "Nat → Nat → SytHookConjectureRefutation.TopState → List SytHookConjectureRefutation.TopState",
+      "value": "fun (k m : Nat) (st : SytHookConjectureRefutation.TopState) =>\n  SytHookConjectureRefutation.dedupTopStates\n    (List.map (SytHookConjectureRefutation.cutTopState m) (SytHookConjectureRefutation.topStepsList k [st]))"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.topSlideLoop.eq_1",
+          "statement": "∀ (x : List Nat) (x_1 : List (Nat × Nat)) (x_2 x_3 : Nat), SytHookConjectureRefutation.topSlideLoop 0 x x_1 x_2 x_3 = { lam := SytHookConjectureRefutation.decDiagramRow x x_2, marked := x_1 }"
+        },
+        {
+          "name": "SytHookConjectureRefutation.topSlideLoop.eq_2",
+          "statement": "∀ (x : List Nat) (x_1 : List (Nat × Nat)) (x_2 x_3 fuel : Nat),\n  SytHookConjectureRefutation.topSlideLoop fuel.succ x x_1 x_2 x_3 =\n    match if x_3 + 1 < SytHookConjectureRefutation.shapeRowLen x x_2 then SytHookConjectureRefutation.indexOfCell (x_2, x_3 + 1) 0 x_1 else none, if x_3 < SytHookConjectureRefutation.shapeRowLen x (x_2 + 1) then SytHookConjectureRefutation.indexOfCell (x_2 + 1, x_3) 0 x_1 else none with\n    | none, none => { lam := SytHookConjectureRefutation.decDiagramRow x x_2, marked := x_1 }\n    | some val, none => SytHookConjectureRefutation.topSlideLoop fuel x (SytHookConjectureRefutation.replaceCell (x_2, x_3 + 1) (x_2, x_3) x_1) x_2 (x_3 + 1)\n    | none, some val => SytHookConjectureRefutation.topSlideLoop fuel x (SytHookConjectureRefutation.replaceCell (x_2 + 1, x_3) (x_2, x_3) x_1) (x_2 + 1) x_3\n    | some rRank, some dRank => if rRank < dRank then SytHookConjectureRefutation.topSlideLoop fuel x (SytHookConjectureRefutation.replaceCell (x_2, x_3 + 1) (x_2, x_3) x_1) x_2 (x_3 + 1) else SytHookConjectureRefutation.topSlideLoop fuel x (SytHookConjectureRefutation.replaceCell (x_2 + 1, x_3) (x_2, x_3) x_1) (x_2 + 1) x_3"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.topSlideLoop",
+      "type": "Nat → List Nat → List (Nat × Nat) → Nat → Nat → SytHookConjectureRefutation.TopState",
+      "value": "fun (x : Nat) (x_1 : List Nat) (x_2 : List (Nat × Nat)) (x_3 x_4 : Nat) =>\n  Nat.brecOn (motive := fun (x : Nat) => List Nat → List (Nat × Nat) → Nat → Nat → SytHookConjectureRefutation.TopState)\n    x SytHookConjectureRefutation.topSlideLoop._f x_1 x_2 x_3 x_4"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.topSteps1",
+      "type": "SytHookConjectureRefutation.TopState → List SytHookConjectureRefutation.TopState",
+      "value": "fun (st : SytHookConjectureRefutation.TopState) =>\n  SytHookConjectureRefutation.dedupTopStates\n    (SytHookConjectureRefutation.markedDeletionSteps st 0 st.marked ++\n      SytHookConjectureRefutation.unmarkedOCSteps st (SytHookConjectureRefutation.diagramCellsAux 0 st.lam))"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.topStepsList.eq_1",
+          "statement": "∀ (x : List SytHookConjectureRefutation.TopState), SytHookConjectureRefutation.topStepsList 0 x = SytHookConjectureRefutation.dedupTopStates x"
+        },
+        {
+          "name": "SytHookConjectureRefutation.topStepsList.eq_2",
+          "statement": "∀ (x : List SytHookConjectureRefutation.TopState) (k : Nat), SytHookConjectureRefutation.topStepsList k.succ x = SytHookConjectureRefutation.topStepsList k (SytHookConjectureRefutation.dedupTopStates (List.flatMap SytHookConjectureRefutation.topSteps1 x))"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.topStepsList",
+      "type": "Nat → List SytHookConjectureRefutation.TopState → List SytHookConjectureRefutation.TopState",
+      "value": "fun (x : Nat) (x_1 : List SytHookConjectureRefutation.TopState) =>\n  Nat.brecOn (motive := fun (x : Nat) =>\n    List SytHookConjectureRefutation.TopState → List SytHookConjectureRefutation.TopState) x\n    SytHookConjectureRefutation.topStepsList._f x_1"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.totalCells",
+      "type": "SytHookConjectureRefutation.Tableau → Nat",
+      "value": "fun (T : SytHookConjectureRefutation.Tableau) =>\n  SytHookConjectureRefutation.diagramSize (SytHookConjectureRefutation.shape T)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.unmarkedOCSteps.eq_1",
+          "statement": "∀ (st : SytHookConjectureRefutation.TopState), SytHookConjectureRefutation.unmarkedOCSteps st [] = []"
+        },
+        {
+          "name": "SytHookConjectureRefutation.unmarkedOCSteps.eq_2",
+          "statement": "∀ (st : SytHookConjectureRefutation.TopState) (r c : Nat) (rest : List (Nat × Nat)), SytHookConjectureRefutation.unmarkedOCSteps st ((r, c) :: rest) = if SytHookConjectureRefutation.isUnmarkedOC st r c = true then SytHookConjectureRefutation.topSlideLoop (SytHookConjectureRefutation.diagramSize st.lam) st.lam st.marked r c :: SytHookConjectureRefutation.unmarkedOCSteps st rest else SytHookConjectureRefutation.unmarkedOCSteps st rest"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.unmarkedOCSteps",
+      "type": "SytHookConjectureRefutation.TopState → List (Nat × Nat) → List SytHookConjectureRefutation.TopState",
+      "value": "fun (st : SytHookConjectureRefutation.TopState) (x : List (Nat × Nat)) =>\n  List.brecOn x (SytHookConjectureRefutation.unmarkedOCSteps._f st)"
+    },
+    {
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.weightedFirstSum",
+      "type": "List SytHookConjectureRefutation.HookDir → List SytHookConjectureRefutation.HookDir → Nat",
+      "value": "fun (x u : List SytHookConjectureRefutation.HookDir) => SytHookConjectureRefutation.weightedFirstSumAux 1 x u"
+    },
+    {
+      "equations": [
+        {
+          "name": "SytHookConjectureRefutation.weightedFirstSumAux.eq_1",
+          "statement": "∀ (pos : Nat) (x : List SytHookConjectureRefutation.HookDir), SytHookConjectureRefutation.weightedFirstSumAux pos x [] = 0"
+        },
+        {
+          "name": "SytHookConjectureRefutation.weightedFirstSumAux.eq_2",
+          "statement": "∀ (pos : Nat) (head : SytHookConjectureRefutation.HookDir) (tail : List SytHookConjectureRefutation.HookDir), SytHookConjectureRefutation.weightedFirstSumAux pos [] (head :: tail) = 0"
+        },
+        {
+          "name": "SytHookConjectureRefutation.weightedFirstSumAux.eq_3",
+          "statement": "∀ (pos : Nat) (a : SytHookConjectureRefutation.HookDir) (xs : List SytHookConjectureRefutation.HookDir) (b : SytHookConjectureRefutation.HookDir) (vs : List SytHookConjectureRefutation.HookDir), SytHookConjectureRefutation.weightedFirstSumAux pos (a :: xs) (b :: vs) = SytHookConjectureRefutation.weightedFirstSumAux (pos + 1) xs (b :: vs) + if a = b then pos * SytHookConjectureRefutation.subseqCount xs vs else 0"
+        }
+      ],
+      "kind": "def",
+      "name": "SytHookConjectureRefutation.weightedFirstSumAux",
+      "type": "Nat → List SytHookConjectureRefutation.HookDir → List SytHookConjectureRefutation.HookDir → Nat",
+      "value": "fun (pos : Nat) (x x_1 : List SytHookConjectureRefutation.HookDir) =>\n  List.brecOn (motive := fun (x : List SytHookConjectureRefutation.HookDir) =>\n    Nat → List SytHookConjectureRefutation.HookDir → Nat) x SytHookConjectureRefutation.weightedFirstSumAux._f pos x_1"
+    }
+  ],
+  "footguns": [],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "SytHookConjectureRefutation.MaxLean.theorem_k2_threshold",
+      "statement": "∀ (n : Nat), 2 ≤ n → (SytHookConjectureRefutation.InjectiveMinorSet 2 n ↔ 8 ≤ n)",
+      "statement_sha256": "fa20d0ae8da0d2161b71a02e7c34862fa87562cdc9d9e6ba964a59b62c8fbe98"
+    },
+    {
+      "name": "SytHookConjectureRefutation.MaxLean.theorem_k3_threshold",
+      "statement": "∀ (n : Nat), 2 ≤ n → (SytHookConjectureRefutation.InjectiveMinorSet 3 n ↔ 11 ≤ n)",
+      "statement_sha256": "c39e83912371ee653e4a2afe3e9197577b6cbb518e368b66b91caa80dc6677fb"
+    },
+    {
+      "name": "SytHookConjectureRefutation.MaxLean.theorem_k4_threshold",
+      "statement": "∀ (n : Nat), 2 ≤ n → (SytHookConjectureRefutation.InjectiveMinorSet 4 n ↔ 13 ≤ n)",
+      "statement_sha256": "8cef0ba0e57edfd2b9e4df2e4a92e9980bbf9dbd833bb3cdb4b7401258139133"
+    },
+    {
+      "name": "SytHookConjectureRefutation.MaxLean.theorem_multiset_k2_to_k4_and_all_lower_bounds",
+      "statement": "(∀ (k n : Nat), 2 ≤ k → k ≤ 6 → 2 ≤ n → n ≤ k + 3 → ¬SytHookConjectureRefutation.InjectiveMinorMultiset k n) ∧ (∀ (n : Nat), 2 ≤ n → (SytHookConjectureRefutation.InjectiveMinorMultiset 2 n ↔ 6 ≤ n)) ∧ (∀ (n : Nat), 2 ≤ n → (SytHookConjectureRefutation.InjectiveMinorMultiset 3 n ↔ 7 ≤ n)) ∧ ∀ (n : Nat), 2 ≤ n → (SytHookConjectureRefutation.InjectiveMinorMultiset 4 n ↔ 8 ≤ n)",
+      "statement_sha256": "0f83160925824315c84589f1817ef8076b1ad8ed2ac46e16581af93755155294"
+    },
+    {
+      "name": "SytHookConjectureRefutation.MaxLean.theorem_tworow_thresholds_k2_to_k6",
+      "statement": "(∀ (n : Nat), 2 ≤ n → (SytHookConjectureRefutation.InjectiveTwoRowMinorSet 2 n ↔ 8 ≤ n)) ∧ (∀ (n : Nat), 2 ≤ n → (SytHookConjectureRefutation.InjectiveTwoRowMinorSet 3 n ↔ 11 ≤ n)) ∧ (∀ (n : Nat), 2 ≤ n → (SytHookConjectureRefutation.InjectiveTwoRowMinorSet 4 n ↔ 13 ≤ n)) ∧ (∀ (n : Nat), 2 ≤ n → (SytHookConjectureRefutation.InjectiveTwoRowMinorSet 5 n ↔ 15 ≤ n)) ∧ ∀ (n : Nat), 2 ≤ n → (SytHookConjectureRefutation.InjectiveTwoRowMinorSet 6 n ↔ 18 ≤ n)",
+      "statement_sha256": "1a63e0e2fb00466ef03de1a9116a44eadf3481e8537cc9fec841957cb054bd17"
+    },
+    {
+      "name": "SytHookConjectureRefutation.lemma10_kdeck_hook_bridge",
+      "statement": "(∀ (z : SytHookConjectureRefutation.HookDir) (w u : List SytHookConjectureRefutation.HookDir), 1 ≤ u.length → SytHookConjectureRefutation.weightedFirstSum w u = SytHookConjectureRefutation.subseqCount (z :: w) (SytHookConjectureRefutation.HookDir.R :: u) + SytHookConjectureRefutation.subseqCount (z :: w) (SytHookConjectureRefutation.HookDir.C :: u)) ∧\n  ∀ (s L k : Nat) (v v' : List SytHookConjectureRefutation.HookDir),\n    2 ≤ s →\n      s ≤ L →\n        v.length = L →\n          v'.length = L →\n            v ≠ v' →\n              SytHookConjectureRefutation.SameSDeck s v v' →\n                L ≤ k + s →\n                  ∃ (z : SytHookConjectureRefutation.HookDir),\n                    ∃ (z' : SytHookConjectureRefutation.HookDir),\n                      ∃ (w : List SytHookConjectureRefutation.HookDir),\n                        ∃ (w' : List SytHookConjectureRefutation.HookDir),\n                          v = z :: w ∧\n                            v' = z' :: w' ∧\n                              w ≠ w' ∧\n                                (∀ (u : List SytHookConjectureRefutation.HookDir), 1 ≤ u.length → u.length + 1 ≤ s → SytHookConjectureRefutation.weightedFirstSum w u = SytHookConjectureRefutation.weightedFirstSum w' u) ∧\n                                  ∀ (pad : List SytHookConjectureRefutation.HookDir),\n                                    w.length + pad.length + 1 = k + s →\n                                      have T := SytHookConjectureRefutation.hookTableau (w ++ pad);\n                                      have T' := SytHookConjectureRefutation.hookTableau (w' ++ pad);\n                                      SytHookConjectureRefutation.IsSYT (k + s) T ∧ SytHookConjectureRefutation.IsSYT (k + s) T' ∧ T ≠ T' ∧ SytHookConjectureRefutation.EqualMinorMultisets k T T' ∧ SytHookConjectureRefutation.EqualSubsetMultisets k T T'",
+      "statement_sha256": "0a5ef3d9da533bdce36668078bb792aec0137c8fa12d19677675dec321f87e52"
+    },
+    {
+      "name": "SytHookConjectureRefutation.lemma1_largest_entry",
+      "statement": "(∀ (n : Nat) (T : SytHookConjectureRefutation.Tableau), 2 ≤ n → SytHookConjectureRefutation.IsSYT n T → SytHookConjectureRefutation.deleteEntry T n = SytHookConjectureRefutation.removeMax n T) ∧ (∀ (n' : Nat) (T : SytHookConjectureRefutation.Tableau) (m r c : Nat), 1 ≤ n' → SytHookConjectureRefutation.IsSYT (n' + 1) T → SytHookConjectureRefutation.entryAt T r c = some (n' + 1) → 1 ≤ m → m ≤ n' → SytHookConjectureRefutation.removeMax n' (SytHookConjectureRefutation.deleteEntry T m) = SytHookConjectureRefutation.deleteEntry (SytHookConjectureRefutation.removeMax (n' + 1) T) m ∧ ∃ (r' : Nat), ∃ (c' : Nat), SytHookConjectureRefutation.entryAt (SytHookConjectureRefutation.deleteEntry T m) r' c' = some n' ∧ (r' = r ∧ c' = c ∨ r' = r ∧ c' + 1 = c ∨ r' + 1 = r ∧ c' = c)) ∧ (∀ (k q n : Nat) (T : SytHookConjectureRefutation.Tableau), 1 ≤ k → 2 ≤ q → q + k = n → SytHookConjectureRefutation.IsSYT n T → ∀ (V : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsKMinor k (SytHookConjectureRefutation.removeMax n T) V ↔ ∃ (U : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsKMinor k T U ∧ V = SytHookConjectureRefutation.removeMax q U) ∧ ∀ (k n : Nat) (T T' : SytHookConjectureRefutation.Tableau), 1 ≤ k → k + 2 ≤ n → SytHookConjectureRefutation.IsSYT n T → SytHookConjectureRefutation.IsSYT n T' → SytHookConjectureRefutation.EqualMinorSets k T T' → SytHookConjectureRefutation.EqualMinorSets k (SytHookConjectureRefutation.removeMax n T) (SytHookConjectureRefutation.removeMax n T')",
+      "statement_sha256": "7e97b97834299787fbdf34ab18aaf209837ea86f40f45d5b1d80d85ad8bc039e"
+    },
+    {
+      "name": "SytHookConjectureRefutation.lemma2_monotone_in_k",
+      "statement": "∀ (j k n : Nat) (T T' : SytHookConjectureRefutation.Tableau), 1 ≤ j → j ≤ k → k < n → SytHookConjectureRefutation.IsSYT n T → SytHookConjectureRefutation.IsSYT n T' → (SytHookConjectureRefutation.EqualMinorSets j T T' → SytHookConjectureRefutation.EqualMinorSets k T T') ∧ (SytHookConjectureRefutation.EqualMinorMultisets j T T' → SytHookConjectureRefutation.EqualMinorMultisets k T T')",
+      "statement_sha256": "a14b62ddce4b6d5d64e79062f6cc0317489c2c8cc4f363578033b2c1ad814dab"
+    },
+    {
+      "name": "SytHookConjectureRefutation.lemma3_minor_shapes",
+      "statement": "∀ (k n : Nat) (T : SytHookConjectureRefutation.Tableau), k < n → SytHookConjectureRefutation.IsSYT n T → ∀ (nu : List Nat), (∃ (U : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsKMinor k T U ∧ SytHookConjectureRefutation.shape U = nu) ↔ SytHookConjectureRefutation.InDiagramsAfterK k (SytHookConjectureRefutation.shape T) nu",
+      "statement_sha256": "1183ec55fe3338d3fee89d26aa0dc45242afc177731784d7558591f009300625"
+    },
+    {
+      "name": "SytHookConjectureRefutation.lemma4_ambiguous_triples",
+      "statement": "∀ (k n : Nat) (mu : List Nat) (r₁ c₁ r₂ c₂ : Nat), 1 ≤ k → k < n → SytHookConjectureRefutation.diagramSize mu + 1 = n → SytHookConjectureRefutation.IsAddableCell mu r₁ c₁ → SytHookConjectureRefutation.IsAddableCell mu r₂ c₂ → r₁ ≠ r₂ ∨ c₁ ≠ c₂ → (SytHookConjectureRefutation.IsAmbiguousTriple k n mu r₁ c₁ r₂ c₂ ↔ n < SytHookConjectureRefutation.rectSize r₁ c₁ + k ∧ n < SytHookConjectureRefutation.rectSize r₂ c₂ + k) ∧ (SytHookConjectureRefutation.IsAmbiguousTriple k n mu r₁ c₁ r₂ c₂ → n + 1 ≤ k * k + 2 * k)",
+      "statement_sha256": "b66d6d70023df1a079b565284524bada7833ac8d2bc2787d2676a82b8bffd3dd"
+    },
+    {
+      "name": "SytHookConjectureRefutation.lemma5_step_and_lifting",
+      "statement": "(∀ (k n' : Nat) (T T' : SytHookConjectureRefutation.Tableau), 1 ≤ k → k + 1 ≤ n' → SytHookConjectureRefutation.IsSYT (n' + 1) T → SytHookConjectureRefutation.IsSYT (n' + 1) T' → T ≠ T' → SytHookConjectureRefutation.EqualMinorSets k T T' → SytHookConjectureRefutation.EqualMinorSets k (SytHookConjectureRefutation.removeMax (n' + 1) T) (SytHookConjectureRefutation.removeMax (n' + 1) T') ∧ (SytHookConjectureRefutation.removeMax (n' + 1) T ≠ SytHookConjectureRefutation.removeMax (n' + 1) T' ∨ ∃ (r₁ : Nat), ∃ (c₁ : Nat), ∃ (r₂ : Nat), ∃ (c₂ : Nat), SytHookConjectureRefutation.removeMax (n' + 1) T = SytHookConjectureRefutation.removeMax (n' + 1) T' ∧ SytHookConjectureRefutation.entryAt T r₁ c₁ = some (n' + 1) ∧ SytHookConjectureRefutation.entryAt T' r₂ c₂ = some (n' + 1) ∧ SytHookConjectureRefutation.IsAmbiguousTriple k (n' + 1) (SytHookConjectureRefutation.shape (SytHookConjectureRefutation.removeMax (n' + 1) T)) r₁ c₁ r₂ c₂)) ∧ (∀ (k n₀ : Nat), 1 ≤ k → k * k + 2 * k ≤ n₀ + 1 → SytHookConjectureRefutation.InjectiveMinorSet k n₀ → ∀ (n : Nat), n₀ ≤ n → SytHookConjectureRefutation.InjectiveMinorSet k n) ∧ ∀ (k n' : Nat), 1 ≤ k → k + 1 ≤ n' → SytHookConjectureRefutation.InjectiveMinorSet k n' → (∀ (mu : List Nat) (r₁ c₁ r₂ c₂ : Nat) (S : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsAmbiguousTriple k (n' + 1) mu r₁ c₁ r₂ c₂ → SytHookConjectureRefutation.IsSYT n' S → SytHookConjectureRefutation.shape S = mu → ¬SytHookConjectureRefutation.EqualMinorSets k (SytHookConjectureRefutation.addCellToRow S r₁ (n' + 1)) (SytHookConjectureRefutation.addCellToRow S r₂ (n' + 1))) → SytHookConjectureRefutation.InjectiveMinorSet k (n' + 1)",
+      "statement_sha256": "ae34b1797a11473971521c0e8de03627badfcd500a09cea31f49d1bdd30b1627"
+    },
+    {
+      "name": "SytHookConjectureRefutation.lemma6_top_part_invariance",
+      "statement": "∀ (u m k n : Nat) (T : SytHookConjectureRefutation.Tableau), 1 ≤ m → 1 ≤ k → u + m + k = n → SytHookConjectureRefutation.IsSYT n T → (∀ (st' : SytHookConjectureRefutation.TopState), SytHookConjectureRefutation.InTopQ k m (SytHookConjectureRefutation.topPartFrom u (m + k) T) st' ↔ ∃ (U : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsKMinor k T U ∧ SytHookConjectureRefutation.topPartFrom u m U = st') ∧ ∀ (T' : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsSYT n T' → (∃ (st' : SytHookConjectureRefutation.TopState), SytHookConjectureRefutation.InTopQ k m (SytHookConjectureRefutation.topPartFrom u (m + k) T) st' ↔ ¬SytHookConjectureRefutation.InTopQ k m (SytHookConjectureRefutation.topPartFrom u (m + k) T') st') → ¬SytHookConjectureRefutation.EqualMinorSets k T T'",
+      "statement_sha256": "0d7f381eb6f5fee72a36b7bc855c02dd166775681e599e0b268661fde8eec976"
+    },
+    {
+      "name": "SytHookConjectureRefutation.lemma7_two_row_deletion",
+      "statement": "∀ (w : List SytHookConjectureRefutation.RowDir), SytHookConjectureRefutation.IsBallot w → SytHookConjectureRefutation.IsTwoRowSYT w.length (SytHookConjectureRefutation.ballotTableau w) ∧ ∀ (idx : Nat), idx < w.length → SytHookConjectureRefutation.IsBallot (SytHookConjectureRefutation.ballotDelete w idx) ∧ SytHookConjectureRefutation.deleteEntry (SytHookConjectureRefutation.ballotTableau w) (idx + 1) = SytHookConjectureRefutation.ballotTableau (SytHookConjectureRefutation.ballotDelete w idx)",
+      "statement_sha256": "03012c5f1016d0760fa008cd1abd4da08d6541c52caff6aefa88054569fff9cf"
+    },
+    {
+      "name": "SytHookConjectureRefutation.lemma8_hook_minor_multiset",
+      "statement": "∀ (x : List SytHookConjectureRefutation.HookDir) (k : Nat), 1 ≤ k → k ≤ x.length → SytHookConjectureRefutation.IsSYT (x.length + 1) (SytHookConjectureRefutation.hookTableau x) ∧ (∀ (U : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsKMinor k (SytHookConjectureRefutation.hookTableau x) U → ∃ (u : List SytHookConjectureRefutation.HookDir), u.length + k = x.length ∧ U = SytHookConjectureRefutation.hookTableau u) ∧ ∀ (u : List SytHookConjectureRefutation.HookDir), 1 ≤ u.length → u.length + k = x.length → SytHookConjectureRefutation.minorCount k (SytHookConjectureRefutation.hookTableau x) (SytHookConjectureRefutation.hookTableau u) = SytHookConjectureRefutation.natFact k * SytHookConjectureRefutation.weightedFirstSum x u ∧ SytHookConjectureRefutation.subsetMinorCount k (SytHookConjectureRefutation.hookTableau x) (SytHookConjectureRefutation.hookTableau u) = SytHookConjectureRefutation.weightedFirstSum x u ∧ SytHookConjectureRefutation.weightedFirstSum x u = SytHookConjectureRefutation.subseqCount x u + SytHookConjectureRefutation.subseqCount x (SytHookConjectureRefutation.HookDir.R :: u) + SytHookConjectureRefutation.subseqCount x (SytHookConjectureRefutation.HookDir.C :: u)",
+      "statement_sha256": "6b5f9473ad3d717c29b9397c13aebceee9651d758e7b53047897ab6186fe50b6"
+    },
+    {
+      "name": "SytHookConjectureRefutation.lemma9_padding",
+      "statement": "∀ (w w' s : List SytHookConjectureRefutation.HookDir), w.length = w'.length → (∀ (u : List SytHookConjectureRefutation.HookDir), 1 ≤ u.length → (∀ (j : Nat), 1 ≤ j → j ≤ u.length → SytHookConjectureRefutation.weightedFirstSum w (List.take j u) = SytHookConjectureRefutation.weightedFirstSum w' (List.take j u)) → SytHookConjectureRefutation.weightedFirstSum (w ++ s) u = SytHookConjectureRefutation.weightedFirstSum (w' ++ s) u) ∧ ∀ (t : Nat), (∀ (v : List SytHookConjectureRefutation.HookDir), 1 ≤ v.length → v.length ≤ t → SytHookConjectureRefutation.weightedFirstSum w v = SytHookConjectureRefutation.weightedFirstSum w' v) → ∀ (u : List SytHookConjectureRefutation.HookDir), 1 ≤ u.length → u.length ≤ t → SytHookConjectureRefutation.weightedFirstSum (w ++ s) u = SytHookConjectureRefutation.weightedFirstSum (w' ++ s) u",
+      "statement_sha256": "be7e370ab382852e1b29e8928c652bafa9a6aee30b188f7d4d143608e2fdfef1"
+    },
+    {
+      "name": "SytHookConjectureRefutation.theorem1_k3_sharpness_and_n14_triple",
+      "statement": "(SytHookConjectureRefutation.IsSYT 10 SytHookConjectureRefutation.k3CounterTableauA ∧ SytHookConjectureRefutation.IsSYT 10 SytHookConjectureRefutation.k3CounterTableauB ∧ SytHookConjectureRefutation.k3CounterTableauA ≠ SytHookConjectureRefutation.k3CounterTableauB ∧ SytHookConjectureRefutation.EqualMinorSets 3 SytHookConjectureRefutation.k3CounterTableauA SytHookConjectureRefutation.k3CounterTableauB ∧ (∃ (L : List SytHookConjectureRefutation.Tableau), L.length = 22 ∧ (∀ (i j : Nat) (T₁ T₂ : SytHookConjectureRefutation.Tableau), i < j → SytHookConjectureRefutation.listGetOpt L i = some T₁ → SytHookConjectureRefutation.listGetOpt L j = some T₂ → T₁ ≠ T₂) ∧ ∀ (U : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsKMinor 3 SytHookConjectureRefutation.k3CounterTableauA U ↔ U ∈ L) ∧ (∀ (n : Nat), 4 ≤ n → n ≤ 10 → SytHookConjectureRefutation.IsSYT n (SytHookConjectureRefutation.prefixTableau n SytHookConjectureRefutation.k3CounterTableauA) ∧ SytHookConjectureRefutation.IsSYT n (SytHookConjectureRefutation.prefixTableau n SytHookConjectureRefutation.k3CounterTableauB) ∧ SytHookConjectureRefutation.prefixTableau n SytHookConjectureRefutation.k3CounterTableauA ≠ SytHookConjectureRefutation.prefixTableau n SytHookConjectureRefutation.k3CounterTableauB ∧ SytHookConjectureRefutation.EqualMinorSets 3 (SytHookConjectureRefutation.prefixTableau n SytHookConjectureRefutation.k3CounterTableauA) (SytHookConjectureRefutation.prefixTableau n SytHookConjectureRefutation.k3CounterTableauB)) ∧ ∀ (n : Nat), 2 ≤ n → n ≤ 10 → ¬SytHookConjectureRefutation.InjectiveMinorSet 3 n) ∧ (SytHookConjectureRefutation.IsAmbiguousTriple 3 14 [4, 4, 3, 2] 2 3 3 2 ∧ ∀ (n : Nat) (mu : List Nat) (r₁ c₁ r₂ c₂ : Nat), 11 ≤ n → SytHookConjectureRefutation.IsAmbiguousTriple 3 n mu r₁ c₁ r₂ c₂ → n = 14 ∧ mu = [4, 4, 3, 2] ∧ (r₁ = 2 ∧ c₁ = 3 ∧ r₂ = 3 ∧ c₂ = 2 ∨ r₁ = 3 ∧ c₁ = 2 ∧ r₂ = 2 ∧ c₂ = 3)) ∧ ∀ (S : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsSYT 13 S → SytHookConjectureRefutation.shape S = [4, 4, 3, 2] → ¬SytHookConjectureRefutation.EqualMinorSets 3 (SytHookConjectureRefutation.addCellToRow S 2 14) (SytHookConjectureRefutation.addCellToRow S 3 14)",
+      "statement_sha256": "7a0e7089ce3abc65555e34c5d9bc61ca682d02bb0c363401e251d2c499a69054"
+    },
+    {
+      "name": "SytHookConjectureRefutation.theorem2_k4_lower_bound",
+      "statement": "SytHookConjectureRefutation.IsSYT 12 SytHookConjectureRefutation.k4CounterTableauA ∧ SytHookConjectureRefutation.IsSYT 12 SytHookConjectureRefutation.k4CounterTableauB ∧ SytHookConjectureRefutation.k4CounterTableauA ≠ SytHookConjectureRefutation.k4CounterTableauB ∧ SytHookConjectureRefutation.EqualMinorSets 4 SytHookConjectureRefutation.k4CounterTableauA SytHookConjectureRefutation.k4CounterTableauB ∧ (∃ (L : List SytHookConjectureRefutation.Tableau), L.length = 51 ∧ (∀ (i j : Nat) (T₁ T₂ : SytHookConjectureRefutation.Tableau), i < j → SytHookConjectureRefutation.listGetOpt L i = some T₁ → SytHookConjectureRefutation.listGetOpt L j = some T₂ → T₁ ≠ T₂) ∧ ∀ (U : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsKMinor 4 SytHookConjectureRefutation.k4CounterTableauA U ↔ U ∈ L) ∧ (∀ (n : Nat), 4 ≤ n → n ≤ 12 → SytHookConjectureRefutation.IsSYT n (SytHookConjectureRefutation.prefixTableau n SytHookConjectureRefutation.k4CounterTableauA) ∧ SytHookConjectureRefutation.IsSYT n (SytHookConjectureRefutation.prefixTableau n SytHookConjectureRefutation.k4CounterTableauB) ∧ SytHookConjectureRefutation.prefixTableau n SytHookConjectureRefutation.k4CounterTableauA ≠ SytHookConjectureRefutation.prefixTableau n SytHookConjectureRefutation.k4CounterTableauB ∧ SytHookConjectureRefutation.EqualMinorSets 4 (SytHookConjectureRefutation.prefixTableau n SytHookConjectureRefutation.k4CounterTableauA) (SytHookConjectureRefutation.prefixTableau n SytHookConjectureRefutation.k4CounterTableauB)) ∧ ∀ (n : Nat), 2 ≤ n → n ≤ 12 → ¬SytHookConjectureRefutation.InjectiveMinorSet 4 n",
+      "statement_sha256": "57ebe20ca56ff4ae4c52b381ce1c79702f30ce123b0af97baf2f07a5f497e6c3"
+    },
+    {
+      "name": "SytHookConjectureRefutation.theorem4_general_lower_bound",
+      "statement": "(∀ (k' : Nat),\n    have w := SytHookConjectureRefutation.blockWord (k' + 3) (k' + 1) (k' + 1);\n    have w' := SytHookConjectureRefutation.blockWord (k' + 3) (k' + 2) k';\n    SytHookConjectureRefutation.IsTwoRowSYT (3 * k' + 5) (SytHookConjectureRefutation.ballotTableau w) ∧ SytHookConjectureRefutation.IsTwoRowSYT (3 * k' + 5) (SytHookConjectureRefutation.ballotTableau w') ∧ SytHookConjectureRefutation.ballotTableau w ≠ SytHookConjectureRefutation.ballotTableau w' ∧ (∀ (U : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsKMinor (k' + 2) (SytHookConjectureRefutation.ballotTableau w) U ↔ SytHookConjectureRefutation.InThm4Set k' U) ∧ (∀ (U : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsKMinor (k' + 2) (SytHookConjectureRefutation.ballotTableau w') U ↔ SytHookConjectureRefutation.InThm4Set k' U) ∧ ∃ (L : List SytHookConjectureRefutation.Tableau), 2 * L.length = (k' + 6) * (k' + 1) ∧ (∀ (i j : Nat) (T₁ T₂ : SytHookConjectureRefutation.Tableau), i < j → SytHookConjectureRefutation.listGetOpt L i = some T₁ → SytHookConjectureRefutation.listGetOpt L j = some T₂ → T₁ ≠ T₂) ∧ ∀ (U : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.InThm4Set k' U ↔ U ∈ L) ∧\n  ∀ (k n : Nat), 2 ≤ k → 2 ≤ n → n + 1 ≤ 3 * k → ¬SytHookConjectureRefutation.InjectiveTwoRowMinorSet k n ∧ ¬SytHookConjectureRefutation.InjectiveMinorSet k n",
+      "statement_sha256": "1f2ef88d8b53ba99f80a544324157ab9e9e8cd59ddf4f5e2b1aaa73b9fc74e3d"
+    },
+    {
+      "name": "SytHookConjectureRefutation.theorem5_refute_conjecture_7_2",
+      "statement": "(SytHookConjectureRefutation.IsSYT 12 SytHookConjectureRefutation.hookK8TableauA ∧ SytHookConjectureRefutation.IsSYT 12 SytHookConjectureRefutation.hookK8TableauB ∧ SytHookConjectureRefutation.hookK8TableauA ≠ SytHookConjectureRefutation.hookK8TableauB ∧ SytHookConjectureRefutation.EqualMinorMultisets 8 SytHookConjectureRefutation.hookK8TableauA SytHookConjectureRefutation.hookK8TableauB ∧ SytHookConjectureRefutation.EqualSubsetMultisets 8 SytHookConjectureRefutation.hookK8TableauA SytHookConjectureRefutation.hookK8TableauB ∧ (∀ (U : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsKMinor 8 SytHookConjectureRefutation.hookK8TableauA U ↔ ∃ (u : List SytHookConjectureRefutation.HookDir), u.length = 3 ∧ U = SytHookConjectureRefutation.hookTableau u) ∧ SytHookConjectureRefutation.subsetMinorCount 8 SytHookConjectureRefutation.hookK8TableauA (SytHookConjectureRefutation.hookTableau [SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.R]) = 17 ∧ SytHookConjectureRefutation.subsetMinorCount 8 SytHookConjectureRefutation.hookK8TableauA (SytHookConjectureRefutation.hookTableau [SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.R]) = 42 ∧ SytHookConjectureRefutation.subsetMinorCount 8 SytHookConjectureRefutation.hookK8TableauA (SytHookConjectureRefutation.hookTableau [SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.C]) = 43 ∧ SytHookConjectureRefutation.subsetMinorCount 8 SytHookConjectureRefutation.hookK8TableauA (SytHookConjectureRefutation.hookTableau [SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.R]) = 66 ∧ SytHookConjectureRefutation.subsetMinorCount 8 SytHookConjectureRefutation.hookK8TableauA (SytHookConjectureRefutation.hookTableau [SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.C]) = 75 ∧ SytHookConjectureRefutation.subsetMinorCount 8 SytHookConjectureRefutation.hookK8TableauA (SytHookConjectureRefutation.hookTableau [SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.C]) = 79 ∧ SytHookConjectureRefutation.subsetMinorCount 8 SytHookConjectureRefutation.hookK8TableauA (SytHookConjectureRefutation.hookTableau [SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.R, SytHookConjectureRefutation.HookDir.C]) = 84 ∧ SytHookConjectureRefutation.subsetMinorCount 8 SytHookConjectureRefutation.hookK8TableauA (SytHookConjectureRefutation.hookTableau [SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.C, SytHookConjectureRefutation.HookDir.R]) = 89 ∧ (∀ (u : List SytHookConjectureRefutation.HookDir), u.length = 3 → SytHookConjectureRefutation.minorCount 8 SytHookConjectureRefutation.hookK8TableauA (SytHookConjectureRefutation.hookTableau u) = SytHookConjectureRefutation.natFact 8 * SytHookConjectureRefutation.subsetMinorCount 8 SytHookConjectureRefutation.hookK8TableauA (SytHookConjectureRefutation.hookTableau u)) ∧ SytHookConjectureRefutation.natFact 8 * (17 + 42 + 43 + 66 + 75 + 79 + 84 + 89) = 19958400) ∧\n  (∀ (s : List SytHookConjectureRefutation.HookDir),\n      have k := 8 + s.length;\n      have T := SytHookConjectureRefutation.hookTableau (SytHookConjectureRefutation.hookWordK8A ++ s);\n      have T' := SytHookConjectureRefutation.hookTableau (SytHookConjectureRefutation.hookWordK8B ++ s);\n      SytHookConjectureRefutation.IsSYT (k + 4) T ∧ SytHookConjectureRefutation.IsSYT (k + 4) T' ∧ T ≠ T' ∧ SytHookConjectureRefutation.EqualMinorMultisets k T T' ∧ SytHookConjectureRefutation.EqualSubsetMultisets k T T') ∧\n    ∀ (k : Nat), 8 ≤ k → ¬SytHookConjectureRefutation.InjectiveMinorMultiset k (k + 4) ∧ ¬∀ (T T' : SytHookConjectureRefutation.Tableau), SytHookConjectureRefutation.IsSYT (k + 4) T → SytHookConjectureRefutation.IsSYT (k + 4) T' → SytHookConjectureRefutation.EqualSubsetMultisets k T T' → T = T'",
+      "statement_sha256": "da2fa2d4418d686505f939e3780e4bf9417f9610158f3ce9cb0be59b2a301d04"
+    },
+    {
+      "name": "SytHookConjectureRefutation.theorem6_no_additive_multiset_bound",
+      "statement": "(∀ (j : Nat), 1 ≤ j → (SytHookConjectureRefutation.thueMorseA j).length = 2 ^ j ∧ (SytHookConjectureRefutation.thueMorseB j).length = 2 ^ j ∧ SytHookConjectureRefutation.thueMorseA j ≠ SytHookConjectureRefutation.thueMorseB j ∧ SytHookConjectureRefutation.SameSDeck j (SytHookConjectureRefutation.thueMorseA j) (SytHookConjectureRefutation.thueMorseB j)) ∧ (∀ (s k n : Nat), 2 ≤ s → 2 ^ s ≤ k + s → 2 ≤ n → n ≤ k + s → ¬SytHookConjectureRefutation.InjectiveMinorMultiset k n) ∧ (¬∃ (c : Nat), ∀ (k n : Nat), 1 ≤ k → k + c ≤ n → SytHookConjectureRefutation.InjectiveMinorMultiset k n) ∧ (∀ (k : Nat), 11 ≤ k → ¬SytHookConjectureRefutation.InjectiveMinorMultiset k (k + 5)) ∧ ∀ (k : Nat), 24 ≤ k → ¬SytHookConjectureRefutation.InjectiveMinorMultiset k (k + 6)",
+      "statement_sha256": "a3d5ef42f74986e0cddcedb0014aaaec35ef52558c12badfd47dd27f4b2176fd"
+    },
+    {
+      "name": "SytHookConjectureRefutation.theorem8ab_two_row_propagation",
+      "statement": "(∀ (k n₀ : Nat), 2 ≤ k → 3 * k ≤ n₀ + 1 → SytHookConjectureRefutation.InjectiveTwoRowMinorSet k n₀ → ∀ (n : Nat), n₀ ≤ n → SytHookConjectureRefutation.InjectiveTwoRowMinorSet k n) ∧ ∀ (k n : Nat), 2 ≤ k → 2 ≤ n → n + 1 ≤ 3 * k → ¬SytHookConjectureRefutation.InjectiveTwoRowMinorSet k n",
+      "statement_sha256": "7e540ab22070ec9adfc29bd8fe06512935c989530eb6faab87927794ca4026dc"
+    }
+  ]
+}

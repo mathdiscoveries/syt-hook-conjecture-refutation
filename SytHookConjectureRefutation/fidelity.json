@@ -1,0 +1,198 @@
+{
+  "schema_version": 2,
+  "target": "SytHookConjectureRefutation",
+  "sources_sha256": "3812208ba27ddd09734cbceb14fcc015c57dc04a8a41830f83c20a695de1d05e",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "For every `T in YT(n)` with `n >= 2`: (a) `T - n = R_n T`; (b) for every `1 <= m < n`, `R_{n-1}(T - m) = (R_n T) - m`, and the cell of `n - 1` in `T - m` is the cell `c` of `n` in `T`, directly left of `c`, or directly above `c`; (c) for `1 <= k <= n - 2`, `M_k(R_n T) = { R_{n-k} U : U in M_k(T) }`; (d) `M_k(T) = M_k(T')` implies `M_k(R_n T) = M_k(R_n T')`.",
+      "lean_theorem": "SytHookConjectureRefutation.lemma1_largest_entry",
+      "lean_statement_sha256": "7e97b97834299787fbdf34ab18aaf209837ea86f40f45d5b1d80d85ad8bc039e",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "For integers `1 <= j <= k < n` and tableaux `T, T' in YT(n)`, `EqualMinorSets j T T'` implies `EqualMinorSets k T T'`, and `EqualMinorMultisets j T T'` implies `EqualMinorMultisets k T T'`.",
+      "lean_theorem": "SytHookConjectureRefutation.lemma2_monotone_in_k",
+      "lean_statement_sha256": "a14b62ddce4b6d5d64e79062f6cc0317489c2c8cc4f363578033b2c1ad814dab",
+      "nonvacuous_witness": "SytHookConjectureRefutationSanity.lemma2_monotone_in_k_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "For every `T in YT(n)` and `k < n`, the shapes of tableaux in `M_k(T)` are precisely `D_k(shape T)`.",
+      "lean_theorem": "SytHookConjectureRefutation.lemma3_minor_shapes",
+      "lean_statement_sha256": "1183ec55fe3338d3fee89d26aa0dc45242afc177731784d7558591f009300625",
+      "nonvacuous_witness": "SytHookConjectureRefutationSanity.lemma3_minor_shapes_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "For `1 <= k < n`, a Young diagram `mu` of size `n - 1`, and distinct addable cells `(r_1, c_1)` and `(r_2, c_2)` of `mu`, `(mu, (r_1, c_1), (r_2, c_2))` is a `k`-ambiguous triple if and only if `n < rectSize r_1 c_1 + k` and `n < rectSize r_2 c_2 + k`, and any ambiguous triple satisfies `n + 1 <= k^2 + 2k`.",
+      "lean_theorem": "SytHookConjectureRefutation.lemma4_ambiguous_triples",
+      "lean_statement_sha256": "b66d6d70023df1a079b565284524bada7833ac8d2bc2787d2676a82b8bffd3dd",
+      "nonvacuous_witness": "SytHookConjectureRefutationSanity.lemma4_ambiguous_triples_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "(i) Distinct `T, T' in YT(n' + 1)` (`1 <= k <= n' - 1`) with `M_k(T) = M_k(T')` satisfy `M_k(R_{n'+1} T) = M_k(R_{n'+1} T')`, and either have distinct reduced prefixes or share a common prefix whose shape forms a `k`-ambiguous triple; (ii) injectivity of `M_k` on `YT(n_0)` propagates to all `n >= n_0` once `n_0 + 1 >= k^2 + 2k`; (iii) injectivity propagates from `n'` to `n' + 1` whenever every `k`-ambiguous triple of size `n' + 1` separates.",
+      "lean_theorem": "SytHookConjectureRefutation.lemma5_step_and_lifting",
+      "lean_statement_sha256": "ae34b1797a11473971521c0e8de03627badfcd500a09cea31f49d1bdd30b1627",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "For `m >= 1`, `k >= 1`, `u + m + k = n`, and `T in YT(n)`, the abstract `k`-step truncated reachability set `InTopQ k m (topPartFrom u (m + k) T)` equals `{ topPartFrom u m U : IsKMinor k T U }`, so distinct abstract `Q_J` sets imply `not (EqualMinorSets k T T')`.",
+      "lean_theorem": "SytHookConjectureRefutation.lemma6_top_part_invariance",
+      "lean_statement_sha256": "0d7f381eb6f5fee72a36b7bc855c02dd166775681e599e0b268661fde8eec976",
+      "nonvacuous_witness": "SytHookConjectureRefutationSanity.lemma6_top_part_invariance_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C7",
+      "informal_statement": "For every ballot word `w`, `ballotTableau w` is a two-row SYT of size `w.length`, and for every `idx < w.length`, `ballotDelete w idx` is a ballot word with `deleteEntry (ballotTableau w) (idx + 1) = ballotTableau (ballotDelete w idx)`.",
+      "lean_theorem": "SytHookConjectureRefutation.lemma7_two_row_deletion",
+      "lean_statement_sha256": "03012c5f1016d0760fa008cd1abd4da08d6541c52caff6aefa88054569fff9cf",
+      "nonvacuous_witness": "SytHookConjectureRefutationSanity.lemma7_two_row_deletion_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C8",
+      "informal_statement": "For every `k = k' + 2 >= 2`, the block-word two-row tableaux `w = blockWord (k'+3) (k'+1) (k'+1)` and `w' = blockWord (k'+3) (k'+2) k'` of size `3k - 1` are distinct two-row SYTs sharing exact `k`-minor set `InThm4Set k'` of cardinality `(k + 4)(k - 1)/2`; hence for every `k >= 2` and `2 <= n <= 3k - 1`, neither `InjectiveTwoRowMinorSet k n` nor `InjectiveMinorSet k n` holds.",
+      "lean_theorem": "SytHookConjectureRefutation.theorem4_general_lower_bound",
+      "lean_statement_sha256": "1f2ef88d8b53ba99f80a544324157ab9e9e8cd59ddf4f5e2b1aaa73b9fc74e3d",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C9",
+      "informal_statement": "For every `k >= 2`: (a) injectivity of `M_k` on `YT_2(n_0)` for `n_0 >= 3k - 1` propagates to `YT_2(n)` for every `n >= n_0`; (b) `M_k` is not injective on `YT_2(n)` for any `2 <= n <= 3k - 1`.",
+      "lean_theorem": "SytHookConjectureRefutation.theorem8ab_two_row_propagation",
+      "lean_statement_sha256": "7e540ab22070ec9adfc29bd8fe06512935c989530eb6faab87927794ca4026dc",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C10",
+      "informal_statement": "For every hook word `x` over `{R, C}` and `1 <= k <= x.length`, `hookTableau x` is an SYT of size `x.length + 1`, every `k`-minor of `hookTableau x` is a hook tableau of word length `x.length - k`, and for every nonempty `u` of length `x.length - k`, `minorCount k (hookTableau x) (hookTableau u) = natFact k * weightedFirstSum x u`, `subsetMinorCount k (hookTableau x) (hookTableau u) = weightedFirstSum x u`, and `weightedFirstSum x u = subseqCount x u + subseqCount x (R :: u) + subseqCount x (C :: u)`.",
+      "lean_theorem": "SytHookConjectureRefutation.lemma8_hook_minor_multiset",
+      "lean_statement_sha256": "6b5f9473ad3d717c29b9397c13aebceee9651d758e7b53047897ab6186fe50b6",
+      "nonvacuous_witness": "SytHookConjectureRefutationSanity.lemma8_hook_minor_multiset_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C11",
+      "informal_statement": "For equal-length hook words `w, w'` and any suffix `s`, agreement of `weightedFirstSum w` and `weightedFirstSum w'` on all nonempty prefixes of `u` implies `weightedFirstSum (w ++ s) u = weightedFirstSum (w' ++ s) u`, and agreement on all nonempty words of length `<= t` is preserved by right-padding with `s`.",
+      "lean_theorem": "SytHookConjectureRefutation.lemma9_padding",
+      "lean_statement_sha256": "be7e370ab382852e1b29e8928c652bafa9a6aee30b188f7d4d143608e2fdfef1",
+      "nonvacuous_witness": "SytHookConjectureRefutationSanity.lemma9_padding_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C12",
+      "informal_statement": "(a) `weightedFirstSum w u = subseqCount (z :: w) (R :: u) + subseqCount (z :: w) (C :: u)` for every `z`, `w`, and nonempty `u`; (b) any distinct length-`L` words `v, v'` (`2 <= s <= L`) with `SameSDeck s v v'` decompose as `z :: w` and `z' :: w'` with `w != w'`, agreeing in `weightedFirstSum` on nonempty words of length `<= s - 1`, and for every `k` with `L <= k + s` and every suffix `pad` of length `k + s - L`, `hookTableau (w ++ pad)` and `hookTableau (w' ++ pad)` are distinct SYTs of size `k + s` sharing identical `k`-minor multisets (both sequence and subset conventions).",
+      "lean_theorem": "SytHookConjectureRefutation.lemma10_kdeck_hook_bridge",
+      "lean_statement_sha256": "0a5ef3d9da533bdce36668078bb792aec0137c8fa12d19677675dec321f87e52",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C13",
+      "informal_statement": "`hookK8TableauA` and `hookK8TableauB` are distinct elements of `YT(12)` sharing identical `8`-minor multisets (sequence and subset) over all 8 length-3 hooks with exact subset multiplicities `{17, 42, 43, 66, 75, 79, 84, 89}` and total sequence count `19,958,400`; right-padding `hookWordK8A` and `hookWordK8B` by any suffix `s` gives colliding hook tableaux in `YT(k + 4)` for `k = 8 + s.length`; hence for every `k >= 8`, neither `InjectiveMinorMultiset k (k + 4)` nor `k`-subset multiset injectivity on `YT(k + 4)` holds.",
+      "lean_theorem": "SytHookConjectureRefutation.theorem5_refute_conjecture_7_2",
+      "lean_statement_sha256": "da2fa2d4418d686505f939e3780e4bf9417f9610158f3ce9cb0be59b2a301d04",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C14",
+      "informal_statement": "For every `j >= 1`, Thue-Morse words `thueMorseA j` and `thueMorseB j` have length `2^j`, are distinct, and share equal `j`-decks; hence for every `s >= 2`, `k >= 2^s - s`, and `2 <= n <= k + s`, `not (InjectiveMinorMultiset k n)`, so no constant `c` makes `mM_k` injective for all `n >= k + c`; moreover `not (InjectiveMinorMultiset k (k + 5))` for all `k >= 11` and `not (InjectiveMinorMultiset k (k + 6))` for all `k >= 24`.",
+      "lean_theorem": "SytHookConjectureRefutation.theorem6_no_additive_multiset_bound",
+      "lean_statement_sha256": "a3d5ef42f74986e0cddcedb0014aaaec35ef52558c12badfd47dd27f4b2176fd",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C15",
+      "informal_statement": "`k3CounterTableauA` and `k3CounterTableauB` are distinct `SYT 10` sharing 22 common `3`-minors with colliding prefixes for `4 <= n <= 10`, proving `not (InjectiveMinorSet 3 n)` for `2 <= n <= 10`; `([4, 4, 3, 2], (2, 3), (3, 2))` is the unique `3`-ambiguous triple for `n >= 11` (up to swapping cells); and for every `S in YT(13)` of shape `[4, 4, 3, 2]`, `M_3` separates `addCellToRow S 2 14` from `addCellToRow S 3 14`.",
+      "lean_theorem": "SytHookConjectureRefutation.theorem1_k3_sharpness_and_n14_triple",
+      "lean_statement_sha256": "7a0e7089ce3abc65555e34c5d9bc61ca682d02bb0c363401e251d2c499a69054",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C16",
+      "informal_statement": "`k4CounterTableauA` and `k4CounterTableauB` are distinct `SYT 12` sharing 51 common `4`-minors with colliding prefixes for `4 <= n <= 12`, proving `not (InjectiveMinorSet 4 n)` for `2 <= n <= 12`.",
+      "lean_theorem": "SytHookConjectureRefutation.theorem2_k4_lower_bound",
+      "lean_statement_sha256": "57ebe20ca56ff4ae4c52b381ce1c79702f30ce123b0af97baf2f07a5f497e6c3",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C17",
+      "informal_statement": "For every `n >= 2`, `InjectiveMinorSet 2 n` holds if and only if `8 <= n` (`N(2) = 8`).",
+      "lean_theorem": "SytHookConjectureRefutation.MaxLean.theorem_k2_threshold",
+      "lean_statement_sha256": "fa20d0ae8da0d2161b71a02e7c34862fa87562cdc9d9e6ba964a59b62c8fbe98",
+      "nonvacuous_witness": "SytHookConjectureRefutationSanity.theorem_k2_threshold_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C18",
+      "informal_statement": "For every `n >= 2`, `InjectiveMinorSet 3 n` holds if and only if `11 <= n` (`N(3) = 11`).",
+      "lean_theorem": "SytHookConjectureRefutation.MaxLean.theorem_k3_threshold",
+      "lean_statement_sha256": "c39e83912371ee653e4a2afe3e9197577b6cbb518e368b66b91caa80dc6677fb",
+      "nonvacuous_witness": "SytHookConjectureRefutationSanity.theorem_k3_threshold_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C19",
+      "informal_statement": "For every `n >= 2`, `InjectiveMinorSet 4 n` holds if and only if `13 <= n` (`N(4) = 13`).",
+      "lean_theorem": "SytHookConjectureRefutation.MaxLean.theorem_k4_threshold",
+      "lean_statement_sha256": "8cef0ba0e57edfd2b9e4df2e4a92e9980bbf9dbd833bb3cdb4b7401258139133",
+      "nonvacuous_witness": "SytHookConjectureRefutationSanity.theorem_k4_threshold_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C20",
+      "informal_statement": "For every `2 <= k <= 6` and `2 <= n <= k + 3`, `not (InjectiveMinorMultiset k n)`, and for every `n >= 2`, `InjectiveMinorMultiset 2 n <-> 6 <= n`, `InjectiveMinorMultiset 3 n <-> 7 <= n`, and `InjectiveMinorMultiset 4 n <-> 8 <= n`.",
+      "lean_theorem": "SytHookConjectureRefutation.MaxLean.theorem_multiset_k2_to_k4_and_all_lower_bounds",
+      "lean_statement_sha256": "0f83160925824315c84589f1817ef8076b1ad8ed2ac46e16581af93755155294",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C21",
+      "informal_statement": "For every `n >= 2`, `InjectiveTwoRowMinorSet 2 n <-> 8 <= n`, `InjectiveTwoRowMinorSet 3 n <-> 11 <= n`, `InjectiveTwoRowMinorSet 4 n <-> 13 <= n`, `InjectiveTwoRowMinorSet 5 n <-> 15 <= n`, and `InjectiveTwoRowMinorSet 6 n <-> 18 <= n`.",
+      "lean_theorem": "SytHookConjectureRefutation.MaxLean.theorem_tworow_thresholds_k2_to_k6",
+      "lean_statement_sha256": "1a63e0e2fb00466ef03de1a9116a44eadf3481e8537cc9fec841957cb054bd17",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    }
+  ],
+  "footgun_signoffs": [],
+  "shipped_source_files": 64
+}
