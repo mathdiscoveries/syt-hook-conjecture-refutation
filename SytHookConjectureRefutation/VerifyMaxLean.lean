@@ -7,7 +7,7 @@ module
 
 import SytHookConjectureRefutation.MaxLeanThresholds
 
--- Complete axiom audit across all 548 public theorems/lemmas in all 54 MaxLean modules
+-- Axiom audit: 548 explicit #print axioms queries across proved theorems and lemmas in the 54 MaxLean modules
 -- Headline threshold, multiset, and atomic external-compute-scale reduction theorems
 #print axioms SytHookConjectureRefutation.MaxLean.k2_injective_8
 #print axioms SytHookConjectureRefutation.MaxLean.theorem_k2_threshold

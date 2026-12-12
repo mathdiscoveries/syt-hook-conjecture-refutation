@@ -23,7 +23,7 @@ sources:
     location: "https://mathdiscoveries.org/results/syt-hook-conjecture-refutation"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion preprint stating and proving all 21 compared theorems in writing; this package formalizes 9 of 13 proved main results (69%, 17 of 21 all proved claims, plus 4 additional pure-kernel threshold theorems = 21 compared Lean theorems, including unconditional N(2) = 8, N(3) = 11, N(4) = 13, multiset thresholds for k = 2..4, and two-row thresholds N_2(2..6)) in pure core Lean 4 (zero Mathlib imports), while 4 mixed main results (exact set thresholds N(5) = 15 and N(6) = 18, multiset sharpness at k = 5, 6, and two-row thresholds N_2(7) = 21 and N_2(8) = 24) combine the Lean lifting, lower-bound, and partial pure-kernel threshold theorems with archived independent computational certificates. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion preprint stating and proving all 21 compared theorems in writing; this package formalizes 9 of 13 proved main results (69%, 17 of 21 all proved claims, plus 4 additional pure-kernel threshold theorems = 21 compared Lean theorems, including unconditional N(2) = 8, N(3) = 11, N(4) = 13, multiset thresholds for k = 2..4, and two-row thresholds N_2(2..6)) in pure core Lean 4 (zero Mathlib imports), while 4 mixed main results (exact set thresholds N(5) = 15 and N(6) = 18, multiset sharpness at k = 5, 6, and two-row thresholds N_2(7) = 21 and N_2(8) = 24) combine the Lean lifting, lower-bound, and partial pure-kernel threshold theorems with external finite computations reported in the companion preprint/archive (not shipped in this standalone package). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "Young tableau reconstruction via minors"
     authors:
       - "William Q. Erickson"
@@ -107,7 +107,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24519849"
     relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Y. Fang, preprint, Zenodo (2026-11-25, v1.0; PDF text and supplement README read; supplement code not run, proofs not checked by us). Precedes our 2026-11-28 public release by about 3 days on N(k) >= 3k for k >= 3 (Theorem 1) and the four exact set thresholds N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18 (Theorem 2), and quotes the unread JCTA 209 (2025) Conjecture 7.1 as n >= 2k + 5 for k >= 3 (unverified against the journal text; refuted for k >= 6 if that quotation holds); does not treat mM_k or Conjecture 7.2."
+    note: "Y. Fang, preprint, Zenodo (2026-11-25, v1.0; PDF text and supplement README read; supplement code not run, proofs not checked by us). Precedes our 2026-11-28 public release by about 3 days on N(k) >= 3k for k >= 3 (Theorem 1) and the four exact set thresholds N(3) = 11, N(4) = 13, N(5) = 15, N(6) = 18 (Theorem 2), also proves family F2 ((T^k B^{k-1} T^k, T^k B^k T^{k-1}) for k >= 3 in Section 3.2, eqs. (4)-(5), with k = 2 direct), and quotes the unread JCTA 209 (2025) Conjecture 7.1 as n >= 2k + 5 for k >= 3 (unverified against the journal text; refuted for k >= 6 if that quotation holds); does not treat mM_k or Conjecture 7.2."
   - title: "Sharp reconstruction thresholds from sequential tableau minors"
     authors:
       - "Zixuan He"
@@ -116,12 +116,50 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24807770"
     relationship: background
     author_endorsement: n/a
-    note: "Z. He, preprint, Zenodo (2026-12-04, v1.0; full 4-page PDF text read, no Lean or code shipped): claims sharp ordered-multiset mM_k thresholds 11, 13, 14, 15 for k = 7, 8, 9, 10, settling arXiv:2307.13161v1 Conjecture 7.2 at k = 7 for all n >= 11 (including 15 <= n < N(7)); finite base checks independently re-run, Theorem 1 checked by reading only; does not treat set thresholds N(k) or the k-subset convention."
+    note: "Z. He, preprint, Zenodo (2026-12-04, v1.0; full 4-page PDF text read, no Lean or code shipped): claims sharp ordered-multiset mM_k thresholds 11, 13, 14, 15 for k = 7, 8, 9, 10, settling arXiv:2307.13161v1 Conjecture 7.2 at k = 7 for all n >= 11 (including 15 <= n < N(7)); companion archive reports finite-base reruns and reading-only inspection of Theorem 1 (no external rerun artifacts are shipped in this standalone package); does not treat set thresholds N(k) or the k-subset convention."
+  - title: "Reconstructing partitions from their multisets of k-minors"
+    authors:
+      - "Pakawut Jiradilok"
+    id: "https://arxiv.org/abs/1610.05354"
+    type: paper
+    location: "https://arxiv.org/abs/1610.05354"
+    relationship: background
+    author_endorsement: n/a
+    note: "Preprint arXiv:1610.05354v1 (2016), read in full. Contextual background cited in the companion paper on skew-SYT-weighted partition reconstruction from k-minor multisets (without jeu de taquin)."
+  - title: "Permutation reconstruction from minors"
+    authors:
+      - "Mariana Raykova"
+    id: "doi:10.37236/1092"
+    type: paper
+    location: "https://doi.org/10.37236/1092"
+    relationship: background
+    author_endorsement: n/a
+    note: "Electron. J. Combin. 13(1) (2006), #R66, read in full. Contextual background cited in the companion paper on permutation reconstruction from minors."
+  - title: "Improvements on permutation reconstruction from minors"
+    authors:
+      - "Y. Ma"
+      - "W. Zhong"
+      - "X. Zhang"
+    id: "doi:10.3934/amc.2025044"
+    type: paper
+    location: "https://doi.org/10.3934/amc.2025044"
+    relationship: background
+    author_endorsement: n/a
+    note: "Adv. Math. Commun. 21 (2026), 95-106 (arXiv:2411.12718 read in full; journal page not compared). Contextual background cited in the companion paper on permutation minor reconstruction."
+  - title: "Reconstructing sequences"
+    authors:
+      - "Alex D. Scott"
+    id: "doi:10.1016/S0012-365X(96)00153-7"
+    type: paper
+    location: "https://doi.org/10.1016/S0012-365X(96)00153-7"
+    relationship: background
+    author_endorsement: n/a
+    note: "Discrete Math. 175(1-3) (1997), 231-238 (zbMATH Zbl 0890.05003 review only; full journal text unread). Contextual background cited in the companion paper on asymptotic binary k-deck reconstruction."
 
 related_formalizations: []
 
 status:
-  scope: "Main results: 9 of 13 in Lean (69%, 17 of 21 all proved claims, 21 compared Lean theorems in the VerifyDraft4/Verify.lean build covering unconditional N(2) = 8, N(3) = 11, N(4) = 13, multiset k = 2..4, and N_2(2..6); zero Mathlib imports, zero sorry, zero native_decide, standard axioms only) · 4 mixed results combining Lean lifting/lower-bound lemmas and partial pure-kernel threshold theorems with archived independent computational certificates (exact set thresholds N(5) = 15 and N(6) = 18; multiset sharpness at k = 5, 6; two-row thresholds N_2(7) = 21 and N_2(8) = 24; N(k) >= 3k for k >= 3 and N(3..6) were stated ~3 days earlier in Y. Fang, preprint, Zenodo 2026-11-25, doi:10.5281/zenodo.24519849). Exact set thresholds N(k) for k >= 7 (Erickson et al. arXiv:2307.13161v1 Conjecture 7.1: N(k) <= k^2 + 2k, open for k >= 7; unread JCTA 209, 2025 Conjecture 7.1 quoted by Fang as n >= 2k + 5 for k >= 3, unverified against the journal text, refuted for k >= 6 if accurate; companion-paper Conjecture 12: M_k is injective on YT(n) iff n >= 3k for k >= 7, with N(7) >= 21 and N(8) >= 24), N_2(k) = 3k for k >= 9, families F2-F5, exact mM_k thresholds for k >= 11, and all k-subset thresholds remain open; arXiv:2307.13161v1 Conjecture 7.2 at k = 7 for 15 <= n < N(7) is claimed settled in Z. He, preprint, Zenodo (2026-12-04), doi:10.5281/zenodo.24807770 (finite checks independently re-run, Theorem 1 checked by reading only, no Lean or code shipped)."
+  scope: "Main results: 9 of 13 in Lean (69%, 17 of 21 all proved claims, 21 compared Lean theorems in Solution.lean matched against the 21 intentional sorry specification placeholders in Challenge.lean via comparator.json; Solution.lean and the proof library use zero Mathlib imports, zero sorry, zero native_decide, and standard axioms only, covering unconditional N(2) = 8, N(3) = 11, N(4) = 13, multiset k = 2..4, and N_2(2..6); current canonical receipt SytHookConjectureRefutation/receipt.json records 21/21 claims, 199/199 kernel-Expr checks, and 864 explicit #print axioms queries in Verify.lean / VerifyDraft4.lean, while public definitions like IsSYT, TopState, and minorCount lie outside those query lists and VerifyMaxLean.lean is the 548-query subset) · 4 mixed results pairing Lean lifting/lower-bound lemmas and conditional pure-kernel threshold reductions with external finite computations reported in the companion preprint/archive, outside this standalone package (exact set thresholds N(5) = 15 and N(6) = 18; multiset sharpness at k = 5, 6; two-row thresholds N_2(7) = 21 and N_2(8) = 24; N(k) >= 3k for k >= 3 and N(3..6) were stated ~3 days earlier in Y. Fang, preprint, Zenodo 2026-11-25, doi:10.5281/zenodo.24519849). Exact set thresholds N(k) for k >= 7 (Erickson et al. arXiv:2307.13161v1 Conjecture 7.1: N(k) <= k^2 + 2k, open for k >= 7; unread JCTA 209, 2025 Conjecture 7.1 quoted by Fang as n >= 2k + 5 for k >= 3, unverified against the journal text, refuted for k >= 6 via 3k - 1 >= 2k + 5 if accurate; companion-paper Conjecture 12: M_k is injective on YT(n) iff n >= 3k for k >= 7, where lower bounds N(7) >= 21 and N(8) >= 24 are proved while exact equality N(7) = 21 and N(8) = 24 remains open), N_2(k) = 3k for k >= 9, families F3-F5 (family F2 is proved for all k >= 3 in Y. Fang, doi:10.5281/zenodo.24519849, Section 3.2 eqs. (4)-(5), with k = 2 direct), exact mM_k thresholds for k >= 11, and k-subset thresholds for k >= 2 remain open (for k = 1, subset and sequence counts coincide with threshold 5 via Cain-Lehtonen); arXiv:2307.13161v1 Conjecture 7.2 at k = 7 for 15 <= n < N(7) is claimed settled in Z. He, preprint, Zenodo (2026-12-04), doi:10.5281/zenodo.24807770 (companion archive reports finite-base reruns and reading-only inspection of Theorem 1; no external rerun artifacts are shipped in this standalone package, and He ships no Lean or code)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -131,28 +169,28 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human maintainer (Tyler B. Hughes) handled problem selection, workflow operation, and release curation; automated AI systems performed statement-first pure-kernel Lean 4 formalization, automated statement-fidelity assessment, and preprint drafting, while mechanical checking was performed by the Lean 4 kernel (lake build, SytHookConjectureRefutation/Verify.lean, VerifyDraft4.lean, Sanity.lean) and lake comparator. Specific model identifiers, prompt transcripts, and session logs are omitted from the public reader export."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel Lean 4 formalization with zero Mathlib dependencies, blind cross-model back-translation, and blind statement-fidelity verification."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Recorded audit models appear in the internal repository metadata; prompt transcripts, session logs, and scrubbed model identities are omitted from the public export. No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "None on the 21 compared Lean theorems; automated statement-fidelity assessment confirmed all 21 compared Lean theorems exact (0 weaker, 0 different, 0 blocking reds) and 194/194 kernel-Expr checks matched. Unconditional pure-kernel theorems cover N(2) = 8 (theorem_k2_threshold), N(3) = 11 (theorem_k3_threshold), N(4) = 13 (theorem_k4_threshold), multiset thresholds for k = 2..4, and two-row thresholds N_2(2..6); the 4 mixed main results of the companion paper (exact set thresholds N(5) = 15 and N(6) = 18, multiset sharpness at k = 5, 6, and two-row thresholds N_2(7) = 21 and N_2(8) = 24) combine the Lean-proved lifting, lower-bound, and partial pure-kernel threshold theorems with archived independent computational certificates, so overall companion-paper coverage is 9 of 13 proved main results in Lean (69%, 17 of 21 all proved claims, 21 compared Lean theorems) · 4 mixed results (N(k) >= 3k for k >= 3 and N(3..6) were stated ~3 days earlier in Y. Fang, preprint, Zenodo 2026-11-25, doi:10.5281/zenodo.24519849). Exact set thresholds N(k) for k >= 7 (including arXiv:2307.13161v1 Conjecture 7.1, unread JCTA 209, 2025 Conjecture 7.1 quoted by Fang as n >= 2k + 5 — unverified against the journal text, N(7) >= 21, N(8) >= 24, and Conjecture 12 that M_k is injective on YT(n) iff n >= 3k for k >= 7), N_2(k) = 3k for k >= 9, families F2-F5, exact mM_k thresholds for k >= 11, and all k-subset thresholds remain open; arXiv:2307.13161v1 Conjecture 7.2 at k = 7 on 15 <= n < N(7) is claimed settled in Z. He, preprint, Zenodo (2026-12-04), doi:10.5281/zenodo.24807770 (finite checks independently re-run, Theorem 1 checked by reading only, no Lean or code shipped)."
+  divergences: "None on the 21 compared Lean theorems; automated statement-fidelity assessment recorded in the canonical module receipt SytHookConjectureRefutation/receipt.json confirmed all 21 compared Lean theorems exact (0 weaker, 0 different, 0 blocking reds) and 199/199 kernel-Expr checks matched. Unconditional pure-kernel theorems cover N(2) = 8 (theorem_k2_threshold), N(3) = 11 (theorem_k3_threshold), N(4) = 13 (theorem_k4_threshold), multiset thresholds for k = 2..4, and two-row thresholds N_2(2..6); the 4 mixed main results of the companion paper (exact set thresholds N(5) = 15 and N(6) = 18, multiset sharpness at k = 5, 6, and two-row thresholds N_2(7) = 21 and N_2(8) = 24) pair the Lean-proved lifting, lower-bound, and conditional pure-kernel threshold reductions with external finite computations reported in the companion preprint/archive (not shipped in this standalone package), so overall companion-paper coverage is 9 of 13 proved main results in Lean (69%, 17 of 21 all proved claims, 21 compared Lean theorems) · 4 mixed results (N(k) >= 3k for k >= 3 and N(3..6) were stated ~3 days earlier in Y. Fang, preprint, Zenodo 2026-11-25, doi:10.5281/zenodo.24519849). Exact set thresholds N(k) for k >= 7 (including arXiv:2307.13161v1 Conjecture 7.1, unread JCTA 209, 2025 Conjecture 7.1 quoted by Fang as n >= 2k + 5 — unverified against the journal text, and Conjecture 12 that M_k is injective on YT(n) iff n >= 3k for k >= 7, where lower bounds N(7) >= 21 and N(8) >= 24 are proved while exact equality N(7) = 21 and N(8) = 24 remains open), N_2(k) = 3k for k >= 9, families F3-F5 (family F2 is proved for all k >= 3 in Y. Fang, doi:10.5281/zenodo.24519849, Section 3.2 eqs. (4)-(5), with k = 2 direct), exact mM_k thresholds for k >= 11, and k-subset thresholds for k >= 2 remain open (for k = 1, subset and sequence counts coincide with threshold 5 via Cain-Lehtonen); arXiv:2307.13161v1 Conjecture 7.2 at k = 7 on 15 <= n < N(7) is claimed settled in Z. He, preprint, Zenodo (2026-12-04), doi:10.5281/zenodo.24807770 (companion archive reports finite-base reruns and reading-only inspection of Theorem 1; no external rerun artifacts are shipped in this standalone package, and He ships no Lean or code)."
 
 review:
   status: unchecked
   reviewers: []
-  notes: "All 864 public library declarations are checked via SytHookConjectureRefutation/Verify.lean and VerifyDraft4.lean (zero sorry, zero native_decide, standard axioms propext, Classical.choice, Quot.sound only), and all 21 compared theorems in Solution.lean match Challenge.lean via lake comparator (comparator.json). No human mathematician has yet refereed the proof."
+  notes: "SytHookConjectureRefutation/Verify.lean and VerifyDraft4.lean each run 864 explicit #print axioms queries across proved library theorems and lemmas (VerifyMaxLean.lean runs the 548-query subset; public definitions such as IsSYT, TopState, and minorCount lie outside those query lists). Solution.lean and the proof library use zero sorry, zero native_decide, and standard axioms propext, Classical.choice, Quot.sound only; all 21 compared theorems in Solution.lean match the 21 intentional sorry specification placeholders in Challenge.lean via lake comparator (comparator.json), as recorded in the canonical module receipt SytHookConjectureRefutation/receipt.json. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "SytHookConjectureRefutation"
   theorems:
     - name: "lemma1_largest_entry"
-      informal: "Lemma 1 (Largest-entry commutation, adapting Erickson et al. 2025): deleting n gives R_n T; for 1 <= m < n, R_{n-1}(T - m) = (R_n T) - m and the cell of n - 1 stays at or moves one step left/up from the cell of n; for 1 <= k <= n - 2, M_k(R_n T) = {R_{n-k} U : U in M_k(T)} and M_k(T) = M_k(T') implies M_k(R_n T) = M_k(R_n T')."
+      informal: "Lemma 1 (Largest-entry commutation, adapting Erickson et al. arXiv:2307.13161v1; JCTA 209, 2025 journal text unread): deleting n gives R_n T; for 1 <= m < n, R_{n-1}(T - m) = (R_n T) - m and the cell of n - 1 stays at or moves one step left/up from the cell of n; for 1 <= k <= n - 2, M_k(R_n T) = {R_{n-k} U : U in M_k(T)} and M_k(T) = M_k(T') implies M_k(R_n T) = M_k(R_n T')."
     - name: "lemma2_monotone_in_k"
       informal: "Lemma 2 (Monotonicity in k): for 1 <= j <= k < n and T, T' in YT(n), equal j-minor sets imply equal k-minor sets and equal j-minor multisets imply equal k-minor multisets."
     - name: "lemma3_minor_shapes"
@@ -160,7 +198,7 @@ alignment:
     - name: "lemma4_ambiguous_triples"
       informal: "Lemma 4 (Ambiguous triples, adapting Monks 2009 Cor. 3.4 and Lemmas 3.5-3.6): for 1 <= k < n and distinct addable cells c_1, c_2 of mu (|mu| = n - 1), (mu, c_1, c_2) is k-ambiguous iff both minimal rectangles rect(c_i) have size >= n - k + 1, and every ambiguous triple satisfies n <= k^2 + 2k - 1."
     - name: "lemma5_step_and_lifting"
-      informal: "Lemma 5 (Step and lifting reduction): distinct colliding pairs at size n' + 1 either have distinct colliding prefixes at size n' or share a prefix whose shape forms an ambiguous triple; hence injectivity propagates from n_0 >= k^2 + 2k - 1 to all n >= n_0, and from n' to n' + 1 whenever every ambiguous triple at n' + 1 separates."
+      informal: "Lemma 5 (Step and lifting reduction): for 1 <= k and k + 1 <= n', distinct colliding pairs at size n' + 1 either have distinct colliding prefixes at size n' or share a prefix whose shape forms an ambiguous triple; hence injectivity propagates from n_0 >= k^2 + 2k - 1 to all n >= n_0, and from n' to n' + 1 (for 1 <= k and k + 1 <= n') whenever every ambiguous triple at n' + 1 separates."
     - name: "lemma6_top_part_invariance"
       informal: "Lemma 6 (Top-part invariance): for u + m + k = n with m, k >= 1, the abstract k-step truncated reachability set Q_J(top_J(T)) equals the set of top-m parts of all k-minors of T, so distinct Q_J sets force M_k(T) != M_k(T')."
     - name: "lemma7_two_row_deletion"
@@ -174,7 +212,7 @@ alignment:
     - name: "lemma9_padding"
       informal: "Lemma 21 / Lemma 9 (Right-padding invariance): for equal-length hook words w, w' and any suffix s, agreement of F_w and F_{w'} on all nonempty prefixes of u implies F_{ws}(u) = F_{w's}(u), and agreement through length t is preserved by right-padding with s."
     - name: "lemma10_kdeck_hook_bridge"
-      informal: "Proposition 22 / Lemma 10 (Binary s-deck bridge): F_w(u) = cnt_{zw}(Ru) + cnt_{zw}(Cu) for any prefix letter z; any distinct length-L words v, v' (L >= s >= 2) with equal s-decks split as v = z :: w, v' = z' :: w' with w != w', equal F through length s - 1, and distinct hook tableaux hookTableau (w ++ pad) and hookTableau (w' ++ pad) in YT(k + s) sharing identical k-minor multisets (sequence and subset) for every k >= L - s and every suffix pad of length k + s - L."
+      informal: "Proposition 22 / Lemma 10 (Binary s-deck bridge): for nonempty u and any prefix letter z, F_w(u) = cnt_{zw}(Ru) + cnt_{zw}(Cu); any distinct length-L words v, v' (L >= s >= 2) with equal s-decks split as v = z :: w, v' = z' :: w' with w != w', equal F through length s - 1, and distinct hook tableaux hookTableau (w ++ pad) and hookTableau (w' ++ pad) in YT(k + s) sharing identical k-minor multisets (sequence and subset) for every k >= L - s and every suffix pad of length k + s - L."
     - name: "theorem5_refute_conjecture_7_2"
       informal: "Theorem 1 / Theorem 5 (Refutation of Erickson et al. Conjecture 7.2 for every k >= 8): the 12-entry hook tableaux 1 2 3 6 10 11 / 4 / 5 / 7 / 8 / 9 / 12 and 1 5 6 8 12 / 2 / 3 / 4 / 7 / 9 / 10 / 11 are distinct elements of YT(12) sharing all 8 length-3 hook minors with exact subset multiplicities {17, 42, 43, 66, 75, 79, 84, 89}, sequence multiplicities 8! times those values, and total sequence count 19,958,400; right-padding by every suffix s in {R, C}^{k-8} yields distinct colliding hook tableaux in YT(k + 4) under both conventions for every k >= 8."
     - name: "theorem6_no_additive_multiset_bound"

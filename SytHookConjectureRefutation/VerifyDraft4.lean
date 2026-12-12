@@ -8,7 +8,7 @@ module
 import SytHookConjectureRefutation
 import SytHookConjectureRefutation.MaxLeanThresholds
 
--- Unified Draft 4 axiom audit covering all 564 public declarations (16 base + 548 MaxLean)
+-- Unified Draft 4 axiom audit: 864 explicit #print axioms queries across proved library theorems and lemmas (public definitions such as IsSYT, TopState, and minorCount lie outside this list)
 #print axioms SytHookConjectureRefutation.lemma1_largest_entry
 #print axioms SytHookConjectureRefutation.lemma2_monotone_in_k
 #print axioms SytHookConjectureRefutation.lemma3_minor_shapes

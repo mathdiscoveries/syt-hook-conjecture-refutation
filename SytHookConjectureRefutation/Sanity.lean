@@ -9,13 +9,13 @@ public import SytHookConjectureRefutation
 public import SytHookConjectureRefutation.MaxLeanThresholds
 
 /-!
-# Definition Sanity and Non-Vacuity Witnesses for `SytHookConjectureRefutation`
+# Definition Sanity and Hypothesis-Satisfiability Witnesses for `SytHookConjectureRefutation`
 
 Every test is a named `theorem` referencing the frozen `SytHookConjectureRefutation.Defs`
 and `Challenge.lean` definitions, proved in pure core Lean 4 (zero `sorry`, zero
 `native_decide`, standard axioms only):
 
-* Non-vacuity witnesses for all 10 quantified theorems in `Challenge.lean`
+* Hypothesis-satisfiability witnesses for all 10 quantified theorems in `Challenge.lean`
   (`lemma2_monotone_in_k`, `lemma3_minor_shapes`, `lemma4_ambiguous_triples`,
   `lemma6_top_part_invariance`, `lemma7_two_row_deletion`, `lemma8_hook_minor_multiset`,
   `lemma9_padding`, `MaxLean.theorem_k2_threshold`, `MaxLean.theorem_k3_threshold`,
@@ -112,7 +112,7 @@ private theorem isSYT_tab4B : IsSYT 4 tab4B := by
     rcases entryAt_tab4B r c e₁ h1 with ⟨rfl, rfl, rfl⟩ | ⟨rfl, rfl, rfl⟩ | ⟨rfl, rfl, rfl⟩ | ⟨rfl, rfl, rfl⟩ <;>
     rcases entryAt_tab4B _ _ e₂ h2 with ⟨hA, hB, rfl⟩ | ⟨hA, hB, rfl⟩ | ⟨hA, hB, rfl⟩ | ⟨hA, hB, rfl⟩ <;> omega
 
-/-! ### Non-vacuity witnesses for all 7 quantified theorems in `Challenge.lean` -/
+/-! ### Hypothesis-satisfiability witnesses for the 7 base quantified theorems in `Challenge.lean` -/
 
 theorem lemma2_monotone_in_k_nonvacuous :
     ∃ (j k n : Nat) (T T' : Tableau)

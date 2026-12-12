@@ -10,7 +10,7 @@ module
 
 Zero-Mathlib pure core Lean 4 specification (zero imports, zero `Nat.sub`, zero `Nat.div`,
 zero `Nat.pred`, zero junk-value APIs) formalizing the exact jeu de taquin `k`-minor
-definitions of Erickson et al. (*J. Combin. Theory Ser. A*, 2025, Section 2) and all
+definitions of Erickson et al. (arXiv:2307.13161v1, Section 2; *J. Combin. Theory Ser. A* 209, 2025 journal text unread) and all
 21 frozen Lean theorem statements (no extra axioms beyond each statement) covering:
 
 * Lemmas 1–6 (largest-entry commutation, monotonicity in `k`, minor shapes, Monks's
@@ -18,8 +18,8 @@ definitions of Erickson et al. (*J. Combin. Theory Ser. A*, 2025, Section 2) and
 * Lemma 7, Theorem 4, and Theorem 8(a)–(b) (two-row ballot deletion rule, universal
   general lower bound `N(k) ≥ 3k` for all `k ≥ 2`, two-row propagation from `n₀ ≥ 3k - 1`);
 * Lemmas 8–10, Theorem 5, and Theorem 6 + Corollary (hook minor multiset formula `k! F_x(u)`
-  and `k`-subset formula `F_x(u)`, padding invariance, binary `s`-deck bridge, refutation
-  of Erickson et al. Conjecture 7.2 for every `k ≥ 8`, no additive bound `n ≥ k + c` via
+  and `k`-subset formula `F_x(u)` for nonempty surviving words `u`, padding invariance, binary `s`-deck bridge, refutation
+  of Erickson et al. (arXiv:2307.13161v1) Conjecture 7.2 for every `k ≥ 8`, no additive bound `n ≥ k + c` via
   Thue–Morse words for every `s ≥ 2` and `k ≥ 2^s - s`, plus sharper `s = 5` (`k ≥ 11`)
   and OEIS A335892 `s = 6` (`k ≥ 24`) witnesses);
 * Theorem 1 (`k = 3`) lower bound (`2 ≤ n ≤ 10`), unique ambiguous triple at `n = 14`,
@@ -154,7 +154,7 @@ def slideLoop : Nat → Tableau → Nat → Nat → Tableau
           if vR < vD then slideLoop fuel (setCell T r c vR) r (c + 1)
           else slideLoop fuel (setCell T r c vD) (r + 1) c
 
-/-- Jeu de taquin 1-minor `T - m` (Erickson et al., JCTA 2025, Section 2): delete `m`,
+/-- Jeu de taquin 1-minor `T - m` (Erickson et al., arXiv:2307.13161v1, Section 2; JCTA 209, 2025 journal text unread): delete `m`,
 slide the smaller of right/below neighbours into the hole until reaching an outer corner,
 remove that corner, and decrement every entry strictly larger than `m`. -/
 def deleteEntry (T : Tableau) (m : Nat) : Tableau :=
@@ -197,7 +197,7 @@ def sumRange (start : Nat) : Nat → (Nat → Nat) → Nat
 
 /-- Sequence multiset multiplicity `mM_k(T)(U)`: exact number of `k`-step valid deletion
 sequences `(m_1, ..., m_k)` from `T` resulting in `U` (total `n(n-1)...(n-k+1)` sequences,
-matching Erickson et al., JCTA 2025, Section 2 and proof of Theorem 4.1). -/
+matching Erickson et al., arXiv:2307.13161v1, Section 2 and proof of Theorem 4.1; JCTA 209, 2025 journal text unread). -/
 def minorCount : Nat → Tableau → Tableau → Nat
   | 0, T, U => if T = U then 1 else 0
   | k + 1, T, U =>
@@ -705,7 +705,8 @@ theorem theorem8ab_two_row_propagation :
   sorry
 
 /-- **Claim L8 (Lemma 8):** Hook minor multiset formula (both sequence and `k`-subset
-conventions) and the subsequence identity `F_x(u) = cnt_x(u) + cnt_x(Ru) + cnt_x(Cu)`. -/
+conventions) and the subsequence identity `F_x(u) = cnt_x(u) + cnt_x(Ru) + cnt_x(Cu)`
+for every nonempty surviving word `u` (`1 ≤ u.length`, `|u| + k = |x|`). -/
 theorem lemma8_hook_minor_multiset (x : List HookDir) (k : Nat)
     (hk : 1 ≤ k) (hkx : k ≤ x.length) :
     IsSYT (x.length + 1) (hookTableau x) ∧
@@ -737,7 +738,7 @@ theorem lemma9_padding (w w' s : List HookDir)
   sorry
 
 /-- **Claim L10 (Lemma 10):** Binary `s`-deck to hook-minor multiset bridge:
-(a) `F_w(u) = cnt_{z :: w}(R :: u) + cnt_{z :: w}(C :: u)`;
+(a) for every nonempty word `u` (`1 ≤ u.length`) and prefix letter `z`, `F_w(u) = cnt_{z :: w}(R :: u) + cnt_{z :: w}(C :: u)`;
 (b) Any two distinct words `v, v'` of length `L ≥ s ≥ 2` with equal `s`-decks decompose as
     `v = z :: w`, `v' = z' :: w'` with distinct tails `w ≠ w'` agreeing in `F` on every
     nonempty word of length `≤ s - 1`, and for every `k` with `L ≤ k + s` and every suffix
@@ -762,7 +763,7 @@ theorem lemma10_kdeck_hook_bridge :
           EqualMinorMultisets k T T' ∧ EqualSubsetMultisets k T T')) := by
   sorry
 
-/-- **Claim T5 (Theorem 5 — REFUTATION of Erickson et al. Conjecture 7.2 for every `k ≥ 8`):**
+/-- **Claim T5 (Theorem 5 — REFUTATION of Erickson et al. (arXiv:2307.13161v1) Conjecture 7.2 for every `k ≥ 8`):**
 (a) The explicit 12-entry hook tableaux `hookK8TableauA` and `hookK8TableauB` are distinct
     elements of `YT(12)` with identical `8`-minor multisets (both sequence and subset
     conventions), consisting of all 8 length-3 hooks with exact subset multiplicities

@@ -11,11 +11,11 @@ public import SytHookConjectureRefutation.Defs
 # Hook Tableaux, Binary `s`-Decks, Refutation of Conjecture 7.2 (arXiv:2307.13161v1), and No Additive Bound
 
 Proves unconditionally in pure core Lean 4 (zero Mathlib, zero `sorry`, zero `native_decide`):
-* `lemma8_hook_minor_multiset` (Lemma 8: `k! F_x(u)` sequence count, `F_x(u)` subset count,
-  and `F_x(u) = cnt_x(u) + cnt_x(Ru) + cnt_x(Cu)`);
+* `lemma8_hook_minor_multiset` (Lemma 8: for nonempty surviving words `u`, `k! F_x(u)` sequence count,
+  `F_x(u)` subset count, and `F_x(u) = cnt_x(u) + cnt_x(Ru) + cnt_x(Cu)`);
 * `lemma9_padding` (Lemma 9: right-padding invariance of `F_w`);
-* `lemma10_kdeck_hook_bridge` (Lemma 10: `F_w(u) = cnt_{zw}(Ru) + cnt_{zw}(Cu)` and the
-  binary `s`-deck to hook-minor multiset bridge);
+* `lemma10_kdeck_hook_bridge` (Lemma 10: `F_w(u) = cnt_{zw}(Ru) + cnt_{zw}(Cu)` for every nonempty `u`
+  and the binary `s`-deck to hook-minor multiset bridge);
 * `theorem5_refute_conjecture_7_2` (Theorem 5: concrete 12-entry pair at `k = 8` and
   refutation of Erickson et al. (arXiv:2307.13161v1) Conjecture 7.2 for every `k ≥ 8`);
 * `theorem6_no_additive_multiset_bound` (Theorem 6 + Corollary: Thue–Morse words prove

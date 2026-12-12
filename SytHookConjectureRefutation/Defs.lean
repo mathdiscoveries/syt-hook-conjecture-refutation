@@ -18,7 +18,7 @@ definitions of Erickson et al. (arXiv:2307.13161v1, Section 2; JCTA 209, 2025 un
 * Lemma 7, Theorem 4, and Theorem 8(a)–(b) (two-row ballot deletion rule, universal
   general lower bound `N(k) ≥ 3k` for all `k ≥ 2`, two-row propagation from `n₀ ≥ 3k - 1`);
 * Lemmas 8–10, Theorem 5, and Theorem 6 + Corollary (hook minor multiset formula `k! F_x(u)`
-  and `k`-subset formula `F_x(u)`, padding invariance, binary `s`-deck bridge, refutation
+  and `k`-subset formula `F_x(u)` for nonempty surviving words `u`, padding invariance, binary `s`-deck bridge, refutation
   of Erickson et al. (arXiv:2307.13161v1) Conjecture 7.2 for every `k ≥ 8`, no additive bound `n ≥ k + c` via
   Thue–Morse words for every `s ≥ 2` and `k ≥ 2^s - s`, plus sharper `s = 5` (`k ≥ 11`)
   and OEIS A335892 `s = 6` (`k ≥ 24`) witnesses);
@@ -154,7 +154,7 @@ def slideLoop : Nat → Tableau → Nat → Nat → Tableau
           if vR < vD then slideLoop fuel (setCell T r c vR) r (c + 1)
           else slideLoop fuel (setCell T r c vD) (r + 1) c
 
-/-- Jeu de taquin 1-minor `T - m` (Erickson et al., JCTA 2025, Section 2): delete `m`,
+/-- Jeu de taquin 1-minor `T - m` (Erickson et al., arXiv:2307.13161v1, Section 2; JCTA 209, 2025 journal text unread): delete `m`,
 slide the smaller of right/below neighbours into the hole until reaching an outer corner,
 remove that corner, and decrement every entry strictly larger than `m`. -/
 def deleteEntry (T : Tableau) (m : Nat) : Tableau :=
@@ -197,7 +197,7 @@ def sumRange (start : Nat) : Nat → (Nat → Nat) → Nat
 
 /-- Sequence multiset multiplicity `mM_k(T)(U)`: exact number of `k`-step valid deletion
 sequences `(m_1, ..., m_k)` from `T` resulting in `U` (total `n(n-1)...(n-k+1)` sequences,
-matching Erickson et al., JCTA 2025, Section 2 and proof of Theorem 4.1). -/
+matching Erickson et al., arXiv:2307.13161v1, Section 2 and proof of Theorem 4.1; JCTA 209, 2025 journal text unread). -/
 def minorCount : Nat → Tableau → Tableau → Nat
   | 0, T, U => if T = U then 1 else 0
   | k + 1, T, U =>
