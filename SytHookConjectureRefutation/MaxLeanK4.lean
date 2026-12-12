@@ -28,8 +28,10 @@ public import SytHookConjectureRefutation.MaxLeanK4N12_1
 /-!
 # Unconditional Pure-Kernel Exact Threshold `N(4) = 13` (`k = 4` Half of Theorem 7)
 
-Assembles the independent parallel masked `SYTTrie` shards (`n = 8..13`) and all 23 `k = 4`
-`TopTree` ambiguous-triple separations (`10 ≤ n ≤ 23`) into the unconditional pure-kernel theorem
+Assembles the successive kernel-checked masked `SYTTrie` cover refinements across `n = 9..13`
+(lifting each collision cover from `n - 1` to `n` via `collidingCover_lift`, with disjoint
+slice shards checked at each fixed size) and all 23 `k = 4` `TopTree` ambiguous-triple
+separations (`10 ≤ n ≤ 23`) into the unconditional pure-kernel theorem
 `theorem_k4_threshold : ∀ n ≥ 2, InjectiveMinorSet 4 n ↔ 13 ≤ n`.
 -/
 

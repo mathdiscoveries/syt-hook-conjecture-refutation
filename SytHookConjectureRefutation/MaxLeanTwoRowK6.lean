@@ -15,8 +15,11 @@ public import SytHookConjectureRefutation.MaxLeanTwoRowK6N18
 /-!
 # Unconditional Pure-Kernel Two-Row Threshold `N_2(6) = 18`
 
-Assembles the independent parallel `n = 14, 15, 16, 17, 18` masked sparse `LTrie` verifications
-and zero-sort two-row ambiguous-triple separations into the unconditional pure-kernel theorem
+Assembles the successive kernel-checked masked sparse `LTrie` cover refinements across
+`n = 14, 15, 16, 17, 18` (starting from `tr6N14_cover` and lifting each collision cover from
+`n - 1` to `n` via `twoRowCover_lift_twoRow`, with the `n = 16, 17, 18` checker modules
+explicitly consuming the preceding cover to reach an empty cover at `n = 18`) and the two-row
+ambiguous-triple separations into the unconditional pure-kernel theorem
 `twoRow_k6_threshold : ∀ n, 2 ≤ n → (InjectiveTwoRowMinorSet 6 n ↔ 18 ≤ n)`.
 -/
 

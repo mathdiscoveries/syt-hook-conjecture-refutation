@@ -41,6 +41,16 @@
       "dossier_code_sha256": "06b3151231ec4a2c911f0a6b3d2c91ea75ffb6c4a7d697db06900911a8ae0dad"
     },
     {
+      "path": "SytHookConjectureRefutation/MaxLeanK4.lean",
+      "source_sha256": "4397b1aa29535b8491485435b84fe1b0ec1334232460d7d1fd5f24da3884d7b3",
+      "source_lines": 156,
+      "reader_sha256": "4397b1aa29535b8491485435b84fe1b0ec1334232460d7d1fd5f24da3884d7b3",
+      "reader_lines": 156,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "1284be25ab2f8c7d2fd913bb78ff8af46c81d83885f8e783fa10f47779ab84ae",
+      "dossier_code_sha256": "144b298c74c82d761b5c45a78f40e1ec34e76c4b368989e8ee8834ada7ea16d4"
+    },
+    {
       "path": "SytHookConjectureRefutation/MaxLeanMultiset.lean",
       "source_sha256": "96fd89b72f71ba808fa27e30cd9679b74c0981f345513154d73604d01b7b7306",
       "source_lines": 94,
@@ -49,6 +59,16 @@
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "5fe2500b58e9eb7c34b9294b6eb87b1a989c791fed84efb0ec8a2640f2be2918",
       "dossier_code_sha256": "808fd31e5b3b2cd9891d59032a135d21d6997a74883cac333506be18aa209891"
+    },
+    {
+      "path": "SytHookConjectureRefutation/MaxLeanTwoRowK6.lean",
+      "source_sha256": "b570871ab043907059a335b420ebe52d08ba0727584ddfe7af363a41fcf02da7",
+      "source_lines": 66,
+      "reader_sha256": "b570871ab043907059a335b420ebe52d08ba0727584ddfe7af363a41fcf02da7",
+      "reader_lines": 66,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "4502765ef446c6897be88107d39ca9629fabea0c56a7e8ccaf038542e7f2d3d0",
+      "dossier_code_sha256": "b06ee121a690d7f4348c95e5506efd03b3cca6c82f389698c9c7041a58b78928"
     },
     {
       "path": "SytHookConjectureRefutation/Sanity.lean",
@@ -74,23 +94,23 @@
       "path": "SytHookConjectureRefutation/fidelity.json",
       "source_sha256": "44e65b797520e6313e11d36fec5e0901f9c15ecf0aa7604ff867c95ba38fe566",
       "source_lines": 233,
-      "reader_sha256": "330afa827ee1d909670ddbf646b79b12ce96fd94991924c899c469c540d4d17a",
+      "reader_sha256": "c7d04123ea760aad05b8a78a8bf3773cb481c90b0139dd95d19ad03635b01936",
       "reader_lines": 198,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "SytHookConjectureRefutation/receipt.json",
-      "source_sha256": "9dcea3857e70828611451790389be485861b17d88f431bf0b39a36ce21435faa",
-      "source_lines": 8336,
-      "reader_sha256": "716be0db61fe9debd22fc3747a2f040e05d5f46f2c952c32eb2ec4a02527146d",
+      "source_sha256": "a3c7f6343e7a9aca640637a4f97024db444e3e99ed9bda58fa6637f71c6d4baa",
+      "source_lines": 8332,
+      "reader_sha256": "f0e95d1ad3ad111d631c47b343d54a20648fc648b47145246485a57419efc2c5",
       "reader_lines": 7357,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "d1a7639e58f6c6aed4659710fdc934ee2c867f2964a2627d08bb2b555f554d0d",
+      "source_sha256": "7e918b2c26123fa1a32d1baf17e7a573baddddd04cb5c62f37c9a5e7bc0370b5",
       "source_lines": 233,
-      "reader_sha256": "e2e0ec9d2d38f44a7e5606a51cabb6d83c3f3a241f2ec332314f1704325fd9ff",
+      "reader_sha256": "5151f0c90f62e970c98dba598afa56bbedffdcae3b7eb8606216dab6f99d670a",
       "reader_lines": 233,
       "summary": "standalone reader metadata export"
     }
