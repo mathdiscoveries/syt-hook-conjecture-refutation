@@ -660,9 +660,11 @@ theorem lemma6_top_part_invariance (u m k n : Nat) (T : Tableau)
       ¬ EqualMinorSets k T T') := by
   sorry
 
-/-- **Claim L7 (Lemma 7):** Two-row ballot word bijection and deletion rule: every ballot
+/-- **Claim L7 (Lemma 7):** Two-row ballot word construction and deletion rule: every ballot
 word defines a valid two-row SYT, and jeu de taquin deletion of entry `idx + 1` matches
-`ballotDelete`. -/
+`ballotDelete` (injectivity and surjectivity of the full bijection are proved separately
+outside `comparator.json` as `ballotTableau_injective_of_isBallot` in `TwoRow.lean` and
+`MaxLean.exists_ballot_of_twoRow` in `MaxLeanTwoRowEngine.lean`). -/
 theorem lemma7_two_row_deletion (w : List RowDir) (hb : IsBallot w) :
     IsTwoRowSYT w.length (ballotTableau w) ∧
     (∀ idx, idx < w.length →

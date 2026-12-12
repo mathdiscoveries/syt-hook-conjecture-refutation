@@ -11,8 +11,10 @@ public import SytHookConjectureRefutation.Basic
 # Two-Row Ballot Theory, General Lower Bound `N(k) ≥ 3k`, Propagation, and `k = 4` Sharpness
 
 Pure-kernel Lean 4 proofs (zero Mathlib, zero `sorry`, zero `native_decide`) of:
-* **Claim L7 (`lemma7_two_row_deletion`)**: two-row ballot word bijection and jeu de taquin
-  deletion rule;
+* **Claim L7 (`lemma7_two_row_deletion`)**: two-row ballot word construction and jeu de taquin
+  deletion rule (injectivity and surjectivity of the full bijection are proved separately
+  outside `comparator.json` by `ballotTableau_injective_of_isBallot` in this module and
+  `MaxLean.exists_ballot_of_twoRow` in `MaxLeanTwoRowEngine.lean`);
 * **Claim T4 (`theorem4_general_lower_bound`)**: explicit two-row block-word family of size
   `3k - 1` proving `N(k) ≥ N_2(k) ≥ 3k` for every `k ≥ 2` and non-injectivity on `YT_2(n)`
   and `YT(n)` for every `2 ≤ n ≤ 3k - 1`;
