@@ -25,7 +25,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "SytHookConjectureRefutation/Sanity.lean",
   "source_files": 64,
-  "sources_sha256": "ce5b719bffc33b18212c2c011ff2fdb15e98968593e21141b0a06ed01a788f6a",
+  "sources_sha256": "6d9f575eaa3d55172d8b57e347eb847e94b1deb9fee0fdf7c981d3f699b3af65",
   "per_file_sha256": {
     "SytHookConjectureRefutation.lean": "84b2dcb220987865c7cd0677a0d75e25aed8ecc996c35b9212a0d56d63b1d6dc",
     "SytHookConjectureRefutation/Basic.lean": "aaf3a74acb959bd96ea3e7a187bed360eb437e2707b358468775650d47a2a865",
@@ -35,57 +35,57 @@
     "SytHookConjectureRefutation/MaxLeanK3Triples.lean": "8357d00c1ff802844785019e07dfe4fab3a4e51b649d52e813f72b59e2b10a48",
     "SytHookConjectureRefutation/MaxLeanK4.lean": "4397b1aa29535b8491485435b84fe1b0ec1334232460d7d1fd5f24da3884d7b3",
     "SytHookConjectureRefutation/MaxLeanK4Data.lean": "68dc281ea4671b0a87f30a07145421daf3b96ee113399b6a7de1886dca0576b0",
-    "SytHookConjectureRefutation/MaxLeanK4N10_0.lean": "53caf84555c0b15e1f4e7fc2892c096c613d24b3006917bd133cd4c6953dbf13",
-    "SytHookConjectureRefutation/MaxLeanK4N10_1.lean": "53847997611a399be44b79f4d3befd104482b3e46b99969114d5e67775a86c73",
-    "SytHookConjectureRefutation/MaxLeanK4N10_2.lean": "d0eb8ee1a348e7997b26c56bd44f657d2bc1469a67b49e7a979f3189c396955f",
-    "SytHookConjectureRefutation/MaxLeanK4N10_3.lean": "7a9500d4cf18b08e50591adfacafb7dec7c55631ec8f52ee22f796eacf571821",
-    "SytHookConjectureRefutation/MaxLeanK4N10_4.lean": "3d3d15ffdba44503c777fc26b8b3f2305ae274c6e3e5d8b11a9adab7a8667da9",
-    "SytHookConjectureRefutation/MaxLeanK4N10_5.lean": "727e6fdfe24ab0494376c334401ab0539876029d9d07aa031225c6781426db49",
-    "SytHookConjectureRefutation/MaxLeanK4N11_0.lean": "1ace627f8a61186dfde7c3c134e2efffb32e5e4a33191659b724305dc72bf096",
-    "SytHookConjectureRefutation/MaxLeanK4N11_1.lean": "c97537212b9beb211c0a747167858d331c359eef08a96c8fc20a3b05c3271c17",
-    "SytHookConjectureRefutation/MaxLeanK4N11_2.lean": "85c9e903de16b66f66c8d066cbfad39953dbf58bf3318f78b75420c2e5f6c6ee",
-    "SytHookConjectureRefutation/MaxLeanK4N11_3.lean": "7a9433203fd21c735c7949b388339ff89a9e640fa952f80d679d9cddb4acf8db",
-    "SytHookConjectureRefutation/MaxLeanK4N12_0.lean": "f13a5556e64f8568a371b923e9eca367beadb858b438ba79353b45fedc9f487f",
-    "SytHookConjectureRefutation/MaxLeanK4N12_1.lean": "05a628d395a070ab760aa3004d85803d8afa1a47c273912defc7080eb261344b",
-    "SytHookConjectureRefutation/MaxLeanK4N13.lean": "380a3f755f35bd0a6365e35803daf2040c0b1d6a74f2881caabb30cb8e6a6be4",
-    "SytHookConjectureRefutation/MaxLeanK4N8.lean": "b34389041142e07778f70cbb04bcb9c78ce257c87edc533022ddea6348016847",
-    "SytHookConjectureRefutation/MaxLeanK4N9_0.lean": "3b2bc2f2e5f99a705c2758badb19d2719b16fe66e02652a4fc024c43291e4d56",
-    "SytHookConjectureRefutation/MaxLeanK4N9_1.lean": "db937403faf53df23cf370e895e738c02d3598998d930695c48e63e9528d247e",
-    "SytHookConjectureRefutation/MaxLeanK4N9_2.lean": "feed9511d2c30b851b154839ec54d04cbe39f61f3611b0097387a3872a46b385",
-    "SytHookConjectureRefutation/MaxLeanK4N9_3.lean": "2f8498a04a4dc7ec03643ea74d2347446e21758601eba157b0e8eefec25e92dc",
-    "SytHookConjectureRefutation/MaxLeanK4Triples.lean": "fd38bcede534657a5265b390a49ca631bcb6e0ca728504bc9da17e8085d9788f",
-    "SytHookConjectureRefutation/MaxLeanK4TriplesA.lean": "2b4bcbfdd39bae8bc4d5669274aabb3489d431d11794acf4435a8499f7ec3d6a",
-    "SytHookConjectureRefutation/MaxLeanK4TriplesB.lean": "68031844856f63941d7e59c9437e6b4a3d486ea9f9ae9da7bc624ae8fdeb7442",
-    "SytHookConjectureRefutation/MaxLeanK4TriplesC.lean": "412a34eab04350e8bf39e547510c1dae839c4e12a2eefc85c57004e5c8d8f260",
+    "SytHookConjectureRefutation/MaxLeanK4N10_0.lean": "5832b0d7a4b6850d5534163933084d9a1e575c2080457a88b8e4b3fc338605c2",
+    "SytHookConjectureRefutation/MaxLeanK4N10_1.lean": "624373b934a15f951be37af11bc4b3485e513034f428c1c0a5b30c4ed2903fe3",
+    "SytHookConjectureRefutation/MaxLeanK4N10_2.lean": "e396265b493207fce52b2ded8aa6ce497ebe048c26543caaa22b8378082f8a20",
+    "SytHookConjectureRefutation/MaxLeanK4N10_3.lean": "55920ab5d9d23a2926ad3bf4e9e4485ed6c957ea0f3e87cadbcef32df01ad6d2",
+    "SytHookConjectureRefutation/MaxLeanK4N10_4.lean": "39590b1c90991dc710abde0a8abbcb4b9f75e05e31e75a4d18c9c2d67e2ea76a",
+    "SytHookConjectureRefutation/MaxLeanK4N10_5.lean": "a4aa9e11dfd52870525c2513cc404ed18e02488d50767a2705781d521072705e",
+    "SytHookConjectureRefutation/MaxLeanK4N11_0.lean": "996099fe827733bc53e4a5c332efdc3593dee90a964ab31fa5d7ddfdecb3fd1e",
+    "SytHookConjectureRefutation/MaxLeanK4N11_1.lean": "5d298523f147b0cc12563227cb22904db29bdc294ae69f58a1042a26c762945b",
+    "SytHookConjectureRefutation/MaxLeanK4N11_2.lean": "f95738d019d933522a52421a95498d635becbcefc518cc08938390c9f6bf12d1",
+    "SytHookConjectureRefutation/MaxLeanK4N11_3.lean": "fd610000bf266a389b5aa9d8f462ee098da96cceaf6c15ccbc5761126f4b8cf0",
+    "SytHookConjectureRefutation/MaxLeanK4N12_0.lean": "672712560597d03d54341d403dd25016fb2946c5c9dbf20833a81cb27821245b",
+    "SytHookConjectureRefutation/MaxLeanK4N12_1.lean": "a145e5657d216b3d880c3218184476aad0a7c7f30f84ae05dabbeca689268d44",
+    "SytHookConjectureRefutation/MaxLeanK4N13.lean": "a6fd86063b6752bd5df62299f4169f30a80525edd100c8f5c842ff05f9ef01e7",
+    "SytHookConjectureRefutation/MaxLeanK4N8.lean": "b927e0198762a134f7ec5d9ae078ffa279afb3c708b67e03438bc8d6e52095b5",
+    "SytHookConjectureRefutation/MaxLeanK4N9_0.lean": "e659d354190e033503eb10425dc280d190a71fddf0b9c334a120516cf2488b1b",
+    "SytHookConjectureRefutation/MaxLeanK4N9_1.lean": "a5e63de85fa3ae00ec147af03b5440d73542c3010edb25ebd4c97d46f9eb302c",
+    "SytHookConjectureRefutation/MaxLeanK4N9_2.lean": "e20b883c8abd6153f2f34254a9bf016546805f20045c7f267c2014538b0b4a82",
+    "SytHookConjectureRefutation/MaxLeanK4N9_3.lean": "4d7b6ead6d972ecddb4b080f4e46302371322a7b369481f4f51ae8603f6c2f35",
+    "SytHookConjectureRefutation/MaxLeanK4Triples.lean": "e70a5c77a45ffa9f4af6a8a821aba886339b3d4e4ea4b85c8b53b22850cd7168",
+    "SytHookConjectureRefutation/MaxLeanK4TriplesA.lean": "6aa7e0721a64e6246f6e0298aefe4e73cc4149eac6d49e8a8d40eb527cde7651",
+    "SytHookConjectureRefutation/MaxLeanK4TriplesB.lean": "0d4bdf7238eab92b19cab7910d72a9fe720509894da82d932a5ef7221849bb02",
+    "SytHookConjectureRefutation/MaxLeanK4TriplesC.lean": "ec96ba2dc8306d312de9519aa618a1188ff57375306a15363b84c3868a3b2f33",
     "SytHookConjectureRefutation/MaxLeanMultiset.lean": "96fd89b72f71ba808fa27e30cd9679b74c0981f345513154d73604d01b7b7306",
     "SytHookConjectureRefutation/MaxLeanMultisetEngine.lean": "7dac3f6ae7e6b1a993632a830e85903921b40f1e30537263d2def237119019ad",
     "SytHookConjectureRefutation/MaxLeanMultisetK2K3.lean": "d2e4061a14348b416d8967e7672bb934f2a59511292590eac827c8412b0fe778",
-    "SytHookConjectureRefutation/MaxLeanMultisetK4A.lean": "4635dc89544d19cd1a4c59c5bc31c938350fbc5654e73e0ad2458802999f31ea",
-    "SytHookConjectureRefutation/MaxLeanMultisetK4B.lean": "5f0f8de72ade7d1ca0bdf9616911bc5b91b11e241350a2d1b140653044691477",
+    "SytHookConjectureRefutation/MaxLeanMultisetK4A.lean": "fc28a0d5c71f277058c0a07490a1a2f31f4caa0cdfed830a42abe87292a52512",
+    "SytHookConjectureRefutation/MaxLeanMultisetK4B.lean": "25e85ed83a5898bf65652c8d768b3e2bced5219a828f71a03391efdc53a1bec7",
     "SytHookConjectureRefutation/MaxLeanSYTEngine.lean": "a78f1dc9fddd87cd6f320ee1198ba21280ef47a4e5cd88af7f618260f2c51b51",
     "SytHookConjectureRefutation/MaxLeanSYTMasked.lean": "08beed18f877d1694dd735d624c0c6b003a904ecb5c8831a00746193fb1f9940",
     "SytHookConjectureRefutation/MaxLeanSYTSparse.lean": "0503b941784e9ab0d78cc1d741e0f419c27255585e65b18dca93118f8f8e2364",
-    "SytHookConjectureRefutation/MaxLeanSYTTrie.lean": "bb9e23471a157122e6db4bece30208067e7f37e7d3dca4e6104f554c9d45bb28",
-    "SytHookConjectureRefutation/MaxLeanSYTWord.lean": "abfdaffb11c000d1b2f4b8561522e4a11d609c80c474e45f96ee3d2d7483928d",
-    "SytHookConjectureRefutation/MaxLeanThresholds.lean": "2ee32ec72bfd762ced7ac7a73a1df4055782164fb36d36d02592bbc8cac2cd53",
+    "SytHookConjectureRefutation/MaxLeanSYTTrie.lean": "15eeefe06a8598c6db8ae0f191f823d533d686f16104f9ce453350ca3bc0ca33",
+    "SytHookConjectureRefutation/MaxLeanSYTWord.lean": "e17c04d91a6b2e3fa549d2220895e9357bbfbf78be2d4adaa6438100b9c070d8",
+    "SytHookConjectureRefutation/MaxLeanThresholds.lean": "60489e87b6184af31b743a7bf584d23912fd5abbf53ee9041175762adf0987f5",
     "SytHookConjectureRefutation/MaxLeanTopEngine.lean": "d81f747b4fbfcda4b0b9500bccba2119a475d2afdd295edc7e94e53d4f8e34ab",
     "SytHookConjectureRefutation/MaxLeanTwoRowBalanced.lean": "a18f2a16181f420a2a184d5926ffb12f84dd1b2774cdc93cf24b501f247b4a35",
-    "SytHookConjectureRefutation/MaxLeanTwoRowEngine.lean": "31bcc68f5b669e31224cc181efdac3c5a787b18f3cd0ce09732246275b7281eb",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK5.lean": "ae03de8dccf4439ca6ee99ff302058adc8121ae4757f1c3aaca25687626cb0fb",
+    "SytHookConjectureRefutation/MaxLeanTwoRowEngine.lean": "50aff7c49e6fe59c2532224407ee3eb1dc334a665dd3c55531c67a8046c19841",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK5.lean": "37562771bd01864bf1eaa716158447b7c4e683842c9a118837ceb3e3fbd71488",
     "SytHookConjectureRefutation/MaxLeanTwoRowK6.lean": "b570871ab043907059a335b420ebe52d08ba0727584ddfe7af363a41fcf02da7",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6Data.lean": "30c231d9d70c1aab968a42927fc8bd968dabca2b00154f85dc1f9c2ecbc73606",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6N14.lean": "7ef28cf59fb902c313ce24f3d113d9f554933830830dd11c42196d65c73b4857",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6N15.lean": "08bd02badee3e13995d328cf03ae1f7e2dde959cbea73fb2a383fdb410b6389d",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6Data.lean": "a8cd8b38567176e53f801333ab46fff13d8ecdb9b461b55ee16b13e337f10bb6",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6N14.lean": "51d7bdac74ab7bc2aa089194618e363d0f52b760fcd48a6a3ec953d0e728966b",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6N15.lean": "e62181f585a737ada56b8f7f880d04f7ad03b54db3d040a1affda524cfbacc17",
     "SytHookConjectureRefutation/MaxLeanTwoRowK6N16.lean": "eaf13ebb19ced916204e03e5c6be1fa969ad0614098c29f4afc2c89eb3cf94cc",
     "SytHookConjectureRefutation/MaxLeanTwoRowK6N17.lean": "d96e9b7e72f90ec5aaeeea82006722f66bd3142bfb0181ffcf16ced518cf33de",
     "SytHookConjectureRefutation/MaxLeanTwoRowK6N18.lean": "8fb613ef280fc29e877b8886ac741ff72956736777119a0b8ec7bed88077d5d7",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6Triples.lean": "da198d4f498aea7507b5058b24ae4a94f291d141f4645cda7305ed7e4f95ac3f",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesA.lean": "e31dbe2935e736d36466183204be3b257242af0c50cde0dccaa96d422bca36f2",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesB.lean": "9a161bd118324bdf9ef174d357e184db9088ce7eb3f088cf11e61ae90eb355cb",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesC.lean": "4693604a4bccf7596406fc0e69c528b7703fcd9ac464f3eb44a71d883b10f190",
-    "SytHookConjectureRefutation/MaxLeanTwoRowMasked.lean": "d79f42bbcba07bccdb7b7b9ebfd7cfbf9390139978f5ce0b92abfeba157d323b",
-    "SytHookConjectureRefutation/MaxLeanTwoRowSparse.lean": "0dfbfeb7f5d85cf8c530e4311f36306ffb042e38ce2ae78b541923924f2ec7eb",
-    "SytHookConjectureRefutation/Sanity.lean": "3999db947fb696edb8e0ff710a9f5b518b53c2977e6af0a3cfe5eefda06af1b0",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6Triples.lean": "34b1bf425ffcd5699e29d258e05d0aada1bc18e16725de8afd253642450ece37",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesA.lean": "44c3454884e64305efd875fade47b400662fc9ca667ac609ee211d492d13d73d",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesB.lean": "2f49b8777beeaf54f3b3bd3a7b218b34defc7ce97161181851e2251911d6166b",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesC.lean": "1badedd7bf2dc1929df7a03693cb6d1fadf26ff29abf34c25f747f2443b5863d",
+    "SytHookConjectureRefutation/MaxLeanTwoRowMasked.lean": "0154318dca0fd1b3a1c2668974c7ffaac7b79ae84bab9da7a47f0eff2c547e49",
+    "SytHookConjectureRefutation/MaxLeanTwoRowSparse.lean": "4db2fcd21cdb23a8996a0f1c0289795acbbac65b4eec1c9fe3d79ae4c241e1a5",
+    "SytHookConjectureRefutation/Sanity.lean": "42645a475133505b39dc29485dd323ed49c75ad3a60e9f75dbc1cb67ca2c9f03",
     "SytHookConjectureRefutation/TopPart.lean": "09b3f95fb32ca011eac86ead51619f843259284f16f8386de20d0caa234154fd",
     "SytHookConjectureRefutation/TwoRow.lean": "5b9e6317f3ad650ee5dcd13e4fbca741d9344b58d4a0c7287e887d056c3833b3",
     "SytHookConjectureRefutation/Verify.lean": "77b589897fb667741a7960a88df71022caa3be8ca183076c7f746708ce1dc8ef",
@@ -102,56 +102,56 @@
     "SytHookConjectureRefutation/MaxLeanK3Triples.lean": "8357d00c1ff802844785019e07dfe4fab3a4e51b649d52e813f72b59e2b10a48",
     "SytHookConjectureRefutation/MaxLeanK4.lean": "4397b1aa29535b8491485435b84fe1b0ec1334232460d7d1fd5f24da3884d7b3",
     "SytHookConjectureRefutation/MaxLeanK4Data.lean": "68dc281ea4671b0a87f30a07145421daf3b96ee113399b6a7de1886dca0576b0",
-    "SytHookConjectureRefutation/MaxLeanK4N10_0.lean": "53caf84555c0b15e1f4e7fc2892c096c613d24b3006917bd133cd4c6953dbf13",
-    "SytHookConjectureRefutation/MaxLeanK4N10_1.lean": "53847997611a399be44b79f4d3befd104482b3e46b99969114d5e67775a86c73",
-    "SytHookConjectureRefutation/MaxLeanK4N10_2.lean": "d0eb8ee1a348e7997b26c56bd44f657d2bc1469a67b49e7a979f3189c396955f",
-    "SytHookConjectureRefutation/MaxLeanK4N10_3.lean": "7a9500d4cf18b08e50591adfacafb7dec7c55631ec8f52ee22f796eacf571821",
-    "SytHookConjectureRefutation/MaxLeanK4N10_4.lean": "3d3d15ffdba44503c777fc26b8b3f2305ae274c6e3e5d8b11a9adab7a8667da9",
-    "SytHookConjectureRefutation/MaxLeanK4N10_5.lean": "727e6fdfe24ab0494376c334401ab0539876029d9d07aa031225c6781426db49",
-    "SytHookConjectureRefutation/MaxLeanK4N11_0.lean": "1ace627f8a61186dfde7c3c134e2efffb32e5e4a33191659b724305dc72bf096",
-    "SytHookConjectureRefutation/MaxLeanK4N11_1.lean": "c97537212b9beb211c0a747167858d331c359eef08a96c8fc20a3b05c3271c17",
-    "SytHookConjectureRefutation/MaxLeanK4N11_2.lean": "85c9e903de16b66f66c8d066cbfad39953dbf58bf3318f78b75420c2e5f6c6ee",
-    "SytHookConjectureRefutation/MaxLeanK4N11_3.lean": "7a9433203fd21c735c7949b388339ff89a9e640fa952f80d679d9cddb4acf8db",
-    "SytHookConjectureRefutation/MaxLeanK4N12_0.lean": "f13a5556e64f8568a371b923e9eca367beadb858b438ba79353b45fedc9f487f",
-    "SytHookConjectureRefutation/MaxLeanK4N12_1.lean": "05a628d395a070ab760aa3004d85803d8afa1a47c273912defc7080eb261344b",
-    "SytHookConjectureRefutation/MaxLeanK4N13.lean": "380a3f755f35bd0a6365e35803daf2040c0b1d6a74f2881caabb30cb8e6a6be4",
-    "SytHookConjectureRefutation/MaxLeanK4N8.lean": "b34389041142e07778f70cbb04bcb9c78ce257c87edc533022ddea6348016847",
-    "SytHookConjectureRefutation/MaxLeanK4N9_0.lean": "3b2bc2f2e5f99a705c2758badb19d2719b16fe66e02652a4fc024c43291e4d56",
-    "SytHookConjectureRefutation/MaxLeanK4N9_1.lean": "db937403faf53df23cf370e895e738c02d3598998d930695c48e63e9528d247e",
-    "SytHookConjectureRefutation/MaxLeanK4N9_2.lean": "feed9511d2c30b851b154839ec54d04cbe39f61f3611b0097387a3872a46b385",
-    "SytHookConjectureRefutation/MaxLeanK4N9_3.lean": "2f8498a04a4dc7ec03643ea74d2347446e21758601eba157b0e8eefec25e92dc",
-    "SytHookConjectureRefutation/MaxLeanK4Triples.lean": "fd38bcede534657a5265b390a49ca631bcb6e0ca728504bc9da17e8085d9788f",
-    "SytHookConjectureRefutation/MaxLeanK4TriplesA.lean": "2b4bcbfdd39bae8bc4d5669274aabb3489d431d11794acf4435a8499f7ec3d6a",
-    "SytHookConjectureRefutation/MaxLeanK4TriplesB.lean": "68031844856f63941d7e59c9437e6b4a3d486ea9f9ae9da7bc624ae8fdeb7442",
-    "SytHookConjectureRefutation/MaxLeanK4TriplesC.lean": "412a34eab04350e8bf39e547510c1dae839c4e12a2eefc85c57004e5c8d8f260",
+    "SytHookConjectureRefutation/MaxLeanK4N10_0.lean": "5832b0d7a4b6850d5534163933084d9a1e575c2080457a88b8e4b3fc338605c2",
+    "SytHookConjectureRefutation/MaxLeanK4N10_1.lean": "624373b934a15f951be37af11bc4b3485e513034f428c1c0a5b30c4ed2903fe3",
+    "SytHookConjectureRefutation/MaxLeanK4N10_2.lean": "e396265b493207fce52b2ded8aa6ce497ebe048c26543caaa22b8378082f8a20",
+    "SytHookConjectureRefutation/MaxLeanK4N10_3.lean": "55920ab5d9d23a2926ad3bf4e9e4485ed6c957ea0f3e87cadbcef32df01ad6d2",
+    "SytHookConjectureRefutation/MaxLeanK4N10_4.lean": "39590b1c90991dc710abde0a8abbcb4b9f75e05e31e75a4d18c9c2d67e2ea76a",
+    "SytHookConjectureRefutation/MaxLeanK4N10_5.lean": "a4aa9e11dfd52870525c2513cc404ed18e02488d50767a2705781d521072705e",
+    "SytHookConjectureRefutation/MaxLeanK4N11_0.lean": "996099fe827733bc53e4a5c332efdc3593dee90a964ab31fa5d7ddfdecb3fd1e",
+    "SytHookConjectureRefutation/MaxLeanK4N11_1.lean": "5d298523f147b0cc12563227cb22904db29bdc294ae69f58a1042a26c762945b",
+    "SytHookConjectureRefutation/MaxLeanK4N11_2.lean": "f95738d019d933522a52421a95498d635becbcefc518cc08938390c9f6bf12d1",
+    "SytHookConjectureRefutation/MaxLeanK4N11_3.lean": "fd610000bf266a389b5aa9d8f462ee098da96cceaf6c15ccbc5761126f4b8cf0",
+    "SytHookConjectureRefutation/MaxLeanK4N12_0.lean": "672712560597d03d54341d403dd25016fb2946c5c9dbf20833a81cb27821245b",
+    "SytHookConjectureRefutation/MaxLeanK4N12_1.lean": "a145e5657d216b3d880c3218184476aad0a7c7f30f84ae05dabbeca689268d44",
+    "SytHookConjectureRefutation/MaxLeanK4N13.lean": "a6fd86063b6752bd5df62299f4169f30a80525edd100c8f5c842ff05f9ef01e7",
+    "SytHookConjectureRefutation/MaxLeanK4N8.lean": "b927e0198762a134f7ec5d9ae078ffa279afb3c708b67e03438bc8d6e52095b5",
+    "SytHookConjectureRefutation/MaxLeanK4N9_0.lean": "e659d354190e033503eb10425dc280d190a71fddf0b9c334a120516cf2488b1b",
+    "SytHookConjectureRefutation/MaxLeanK4N9_1.lean": "a5e63de85fa3ae00ec147af03b5440d73542c3010edb25ebd4c97d46f9eb302c",
+    "SytHookConjectureRefutation/MaxLeanK4N9_2.lean": "e20b883c8abd6153f2f34254a9bf016546805f20045c7f267c2014538b0b4a82",
+    "SytHookConjectureRefutation/MaxLeanK4N9_3.lean": "4d7b6ead6d972ecddb4b080f4e46302371322a7b369481f4f51ae8603f6c2f35",
+    "SytHookConjectureRefutation/MaxLeanK4Triples.lean": "e70a5c77a45ffa9f4af6a8a821aba886339b3d4e4ea4b85c8b53b22850cd7168",
+    "SytHookConjectureRefutation/MaxLeanK4TriplesA.lean": "6aa7e0721a64e6246f6e0298aefe4e73cc4149eac6d49e8a8d40eb527cde7651",
+    "SytHookConjectureRefutation/MaxLeanK4TriplesB.lean": "0d4bdf7238eab92b19cab7910d72a9fe720509894da82d932a5ef7221849bb02",
+    "SytHookConjectureRefutation/MaxLeanK4TriplesC.lean": "ec96ba2dc8306d312de9519aa618a1188ff57375306a15363b84c3868a3b2f33",
     "SytHookConjectureRefutation/MaxLeanMultiset.lean": "96fd89b72f71ba808fa27e30cd9679b74c0981f345513154d73604d01b7b7306",
     "SytHookConjectureRefutation/MaxLeanMultisetEngine.lean": "7dac3f6ae7e6b1a993632a830e85903921b40f1e30537263d2def237119019ad",
     "SytHookConjectureRefutation/MaxLeanMultisetK2K3.lean": "d2e4061a14348b416d8967e7672bb934f2a59511292590eac827c8412b0fe778",
-    "SytHookConjectureRefutation/MaxLeanMultisetK4A.lean": "4635dc89544d19cd1a4c59c5bc31c938350fbc5654e73e0ad2458802999f31ea",
-    "SytHookConjectureRefutation/MaxLeanMultisetK4B.lean": "5f0f8de72ade7d1ca0bdf9616911bc5b91b11e241350a2d1b140653044691477",
+    "SytHookConjectureRefutation/MaxLeanMultisetK4A.lean": "fc28a0d5c71f277058c0a07490a1a2f31f4caa0cdfed830a42abe87292a52512",
+    "SytHookConjectureRefutation/MaxLeanMultisetK4B.lean": "25e85ed83a5898bf65652c8d768b3e2bced5219a828f71a03391efdc53a1bec7",
     "SytHookConjectureRefutation/MaxLeanSYTEngine.lean": "a78f1dc9fddd87cd6f320ee1198ba21280ef47a4e5cd88af7f618260f2c51b51",
     "SytHookConjectureRefutation/MaxLeanSYTMasked.lean": "08beed18f877d1694dd735d624c0c6b003a904ecb5c8831a00746193fb1f9940",
     "SytHookConjectureRefutation/MaxLeanSYTSparse.lean": "0503b941784e9ab0d78cc1d741e0f419c27255585e65b18dca93118f8f8e2364",
-    "SytHookConjectureRefutation/MaxLeanSYTTrie.lean": "bb9e23471a157122e6db4bece30208067e7f37e7d3dca4e6104f554c9d45bb28",
-    "SytHookConjectureRefutation/MaxLeanSYTWord.lean": "abfdaffb11c000d1b2f4b8561522e4a11d609c80c474e45f96ee3d2d7483928d",
-    "SytHookConjectureRefutation/MaxLeanThresholds.lean": "2ee32ec72bfd762ced7ac7a73a1df4055782164fb36d36d02592bbc8cac2cd53",
+    "SytHookConjectureRefutation/MaxLeanSYTTrie.lean": "15eeefe06a8598c6db8ae0f191f823d533d686f16104f9ce453350ca3bc0ca33",
+    "SytHookConjectureRefutation/MaxLeanSYTWord.lean": "e17c04d91a6b2e3fa549d2220895e9357bbfbf78be2d4adaa6438100b9c070d8",
+    "SytHookConjectureRefutation/MaxLeanThresholds.lean": "60489e87b6184af31b743a7bf584d23912fd5abbf53ee9041175762adf0987f5",
     "SytHookConjectureRefutation/MaxLeanTopEngine.lean": "d81f747b4fbfcda4b0b9500bccba2119a475d2afdd295edc7e94e53d4f8e34ab",
     "SytHookConjectureRefutation/MaxLeanTwoRowBalanced.lean": "a18f2a16181f420a2a184d5926ffb12f84dd1b2774cdc93cf24b501f247b4a35",
-    "SytHookConjectureRefutation/MaxLeanTwoRowEngine.lean": "31bcc68f5b669e31224cc181efdac3c5a787b18f3cd0ce09732246275b7281eb",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK5.lean": "ae03de8dccf4439ca6ee99ff302058adc8121ae4757f1c3aaca25687626cb0fb",
+    "SytHookConjectureRefutation/MaxLeanTwoRowEngine.lean": "50aff7c49e6fe59c2532224407ee3eb1dc334a665dd3c55531c67a8046c19841",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK5.lean": "37562771bd01864bf1eaa716158447b7c4e683842c9a118837ceb3e3fbd71488",
     "SytHookConjectureRefutation/MaxLeanTwoRowK6.lean": "b570871ab043907059a335b420ebe52d08ba0727584ddfe7af363a41fcf02da7",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6Data.lean": "30c231d9d70c1aab968a42927fc8bd968dabca2b00154f85dc1f9c2ecbc73606",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6N14.lean": "7ef28cf59fb902c313ce24f3d113d9f554933830830dd11c42196d65c73b4857",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6N15.lean": "08bd02badee3e13995d328cf03ae1f7e2dde959cbea73fb2a383fdb410b6389d",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6Data.lean": "a8cd8b38567176e53f801333ab46fff13d8ecdb9b461b55ee16b13e337f10bb6",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6N14.lean": "51d7bdac74ab7bc2aa089194618e363d0f52b760fcd48a6a3ec953d0e728966b",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6N15.lean": "e62181f585a737ada56b8f7f880d04f7ad03b54db3d040a1affda524cfbacc17",
     "SytHookConjectureRefutation/MaxLeanTwoRowK6N16.lean": "eaf13ebb19ced916204e03e5c6be1fa969ad0614098c29f4afc2c89eb3cf94cc",
     "SytHookConjectureRefutation/MaxLeanTwoRowK6N17.lean": "d96e9b7e72f90ec5aaeeea82006722f66bd3142bfb0181ffcf16ced518cf33de",
     "SytHookConjectureRefutation/MaxLeanTwoRowK6N18.lean": "8fb613ef280fc29e877b8886ac741ff72956736777119a0b8ec7bed88077d5d7",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6Triples.lean": "da198d4f498aea7507b5058b24ae4a94f291d141f4645cda7305ed7e4f95ac3f",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesA.lean": "e31dbe2935e736d36466183204be3b257242af0c50cde0dccaa96d422bca36f2",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesB.lean": "9a161bd118324bdf9ef174d357e184db9088ce7eb3f088cf11e61ae90eb355cb",
-    "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesC.lean": "4693604a4bccf7596406fc0e69c528b7703fcd9ac464f3eb44a71d883b10f190",
-    "SytHookConjectureRefutation/MaxLeanTwoRowMasked.lean": "d79f42bbcba07bccdb7b7b9ebfd7cfbf9390139978f5ce0b92abfeba157d323b",
-    "SytHookConjectureRefutation/MaxLeanTwoRowSparse.lean": "0dfbfeb7f5d85cf8c530e4311f36306ffb042e38ce2ae78b541923924f2ec7eb",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6Triples.lean": "34b1bf425ffcd5699e29d258e05d0aada1bc18e16725de8afd253642450ece37",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesA.lean": "44c3454884e64305efd875fade47b400662fc9ca667ac609ee211d492d13d73d",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesB.lean": "2f49b8777beeaf54f3b3bd3a7b218b34defc7ce97161181851e2251911d6166b",
+    "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesC.lean": "1badedd7bf2dc1929df7a03693cb6d1fadf26ff29abf34c25f747f2443b5863d",
+    "SytHookConjectureRefutation/MaxLeanTwoRowMasked.lean": "0154318dca0fd1b3a1c2668974c7ffaac7b79ae84bab9da7a47f0eff2c547e49",
+    "SytHookConjectureRefutation/MaxLeanTwoRowSparse.lean": "4db2fcd21cdb23a8996a0f1c0289795acbbac65b4eec1c9fe3d79ae4c241e1a5",
     "SytHookConjectureRefutation/TopPart.lean": "09b3f95fb32ca011eac86ead51619f843259284f16f8386de20d0caa234154fd",
     "SytHookConjectureRefutation/TwoRow.lean": "5b9e6317f3ad650ee5dcd13e4fbca741d9344b58d4a0c7287e887d056c3833b3",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
@@ -918,155 +918,155 @@
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N10_0.lean": {
-      "code_sha256": "7999bec0b37b48b39a078d8a6b532135fb5c22dd1c71bdbea848a6abc7a33a15",
-      "code_lines": 189,
+      "code_sha256": "26edf169843e2840270fde3112127418c849bf06b00fd2a6984830f584c8fbd6",
+      "code_lines": 190,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N10_1.lean": {
-      "code_sha256": "a88dfe351a937e61f1c9c395b4c02c991a462869d4b25d37a239e081310ccd52",
-      "code_lines": 170,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SytHookConjectureRefutation/MaxLeanK4N10_2.lean": {
-      "code_sha256": "dcf4cd79b00f8f811dc1eccbedf2cd23be57cc2a3e380192f5a428ef72c74eb6",
-      "code_lines": 151,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SytHookConjectureRefutation/MaxLeanK4N10_3.lean": {
-      "code_sha256": "2d8008a19c228917cca3aaad960e421609b1ea199687298edc4f3980a0331279",
-      "code_lines": 185,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SytHookConjectureRefutation/MaxLeanK4N10_4.lean": {
-      "code_sha256": "ddbf622fcb8111b56ad9e15c09755d3b8812d4b6b53a74ddea2c1f980f48e5e3",
-      "code_lines": 142,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SytHookConjectureRefutation/MaxLeanK4N10_5.lean": {
-      "code_sha256": "bc9b3360550bd68aae5e6f6abbecc95e0fe1653d279bb8da4bbc7b22a1388162",
+      "code_sha256": "0605cd4da2748b5e5b32ef04698fc86a2aaaf803336ec0c583a607da92aebc5a",
       "code_lines": 171,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
+    "SytHookConjectureRefutation/MaxLeanK4N10_2.lean": {
+      "code_sha256": "0fc206a559d69b431c146b87278f1ca99daaed8267a571102fe40d194d9eaa0c",
+      "code_lines": 152,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SytHookConjectureRefutation/MaxLeanK4N10_3.lean": {
+      "code_sha256": "358edeb169b0179e9c9438dfbd77c648a9101421e999bd06908580eb6d0b5995",
+      "code_lines": 186,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SytHookConjectureRefutation/MaxLeanK4N10_4.lean": {
+      "code_sha256": "c9313942add5b30dad5d13a71822acb9dcb833d09a1b9f491a21eb68a3df82d1",
+      "code_lines": 143,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SytHookConjectureRefutation/MaxLeanK4N10_5.lean": {
+      "code_sha256": "65b8d084fa0f532d46e9d6f2ad551db739a60022686237d20b06e761ecc828ea",
+      "code_lines": 172,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
     "SytHookConjectureRefutation/MaxLeanK4N11_0.lean": {
-      "code_sha256": "ab96d8df7a8711f1cc9b35b78d42d5d3897ee4f8ddee8d2429fea2f5e1dc27c0",
-      "code_lines": 153,
+      "code_sha256": "426b888347a3596c4935a947e0e4fad72ca4187bef1d63aaff45e1c1a0284ebe",
+      "code_lines": 154,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N11_1.lean": {
-      "code_sha256": "887b4ab38570bd4342136e15a960f791ad336eba94224dc9c4c34f6948074dcd",
-      "code_lines": 211,
+      "code_sha256": "4777c53245d00167cc24513e31c2a786bb1b311c561f06fe13e6d0b3616becbb",
+      "code_lines": 212,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N11_2.lean": {
-      "code_sha256": "aaee60826ffda408c8bb83490b35558ea7827752d569402ebe5f2cd4d6e0b472",
-      "code_lines": 187,
+      "code_sha256": "b5a48c17964b2fd90c96df6dde0e926cb2cb34e65739c5da2c38221553bd047b",
+      "code_lines": 188,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N11_3.lean": {
-      "code_sha256": "ac8a96e4c9aaa5126399aa1068c9c5055564ce7906b2c51220276f63a6e69ea5",
-      "code_lines": 123,
+      "code_sha256": "cdd45de0279ab5227c104942823ce426ebebab2bcfb0060025a413f534ac9809",
+      "code_lines": 124,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N12_0.lean": {
-      "code_sha256": "bc88209639e747f50d10a149e76172622e53acb400335821bc5b12870c6d7ff7",
-      "code_lines": 167,
+      "code_sha256": "c8773080900b3a97b72bfdb1c3e6769ab3d561b9b7a54c1786b37f98b4310696",
+      "code_lines": 168,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N12_1.lean": {
-      "code_sha256": "b7308fe5828cdc3c0833bddbc2e807d1cc109119b560501bf360edc877732fd4",
-      "code_lines": 146,
+      "code_sha256": "c5af6aa97da730f4779c2992f108037c062bf0b0d038011167f9d50fee356cea",
+      "code_lines": 147,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N13.lean": {
-      "code_sha256": "c2efd944558c828e9df2a8d302ff8ee03a2b4fde46ef4cd40ac9814467fa0839",
-      "code_lines": 162,
+      "code_sha256": "a6c54c3ac41e6e5bc0b09a026e450ad03ad3c16c487d3f90de3dab3ec1e7289a",
+      "code_lines": 163,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N8.lean": {
-      "code_sha256": "37bdd05941cbe9d43c4e91a2500a193cbed08f43c02d922d59cf879fbfebebd9",
-      "code_lines": 76,
+      "code_sha256": "e386077944191f9e6f9457745b9ddd32b70b0d0590e3746b452b91f991f1ecbe",
+      "code_lines": 77,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N9_0.lean": {
-      "code_sha256": "376b43b865e53ec0b7a5998bf67cf9aa19807c22db6f8033df0865c381dd57ed",
-      "code_lines": 196,
+      "code_sha256": "b595d93fd6b4b4317a9aa8afcb26025964b95a714e75c35a49555cd3deeb409b",
+      "code_lines": 197,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N9_1.lean": {
-      "code_sha256": "f534749e2aca6fba20e2de2024daeb1b0bb737df81f7d3f589383d18a5412f22",
-      "code_lines": 210,
+      "code_sha256": "79be58fa63603ca6df603fe3b4cbf7fd206d00a86cac076bbc0311d4f8d30fd8",
+      "code_lines": 211,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N9_2.lean": {
-      "code_sha256": "84bea271709825f516ac6b1623933fe95bfdaba331d11c566ba62056ac32dd6b",
-      "code_lines": 222,
+      "code_sha256": "c9eda0af815272dfff79d2eee17108b04f8d17e02f979a458b43c956babe068d",
+      "code_lines": 223,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4N9_3.lean": {
-      "code_sha256": "5bc917adafa3f2aa3f1a43daae02ff7b238f9dfbd0bf3b484137ec88cdc390a2",
-      "code_lines": 86,
+      "code_sha256": "d576c18b60c37d61aba8403e3195ead2d7a4d16f0fa24fac0970233e18e97b8d",
+      "code_lines": 87,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4Triples.lean": {
-      "code_sha256": "39603d49445d7f41ff506e39e67af4ba3936b1e1972825a5679cabe7272a3df7",
-      "code_lines": 25,
+      "code_sha256": "f12e34a0b331b677cacc085cfb297dfb62c5f0146b04aa54edb198cbd3203018",
+      "code_lines": 26,
       "doc_slots": [
         [
-          6,
+          7,
           false,
           "decl_doc"
         ]
@@ -1076,24 +1076,24 @@
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4TriplesA.lean": {
-      "code_sha256": "a0334f58a09cd404c69db20ae1094dc9b48e9909980674a130d783e2692f87cf",
-      "code_lines": 86,
+      "code_sha256": "8a0c89da4ad0972c8070a15db5aa41a0fb4bbfae082d1d2cb71eb4e006f2ecc5",
+      "code_lines": 87,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4TriplesB.lean": {
-      "code_sha256": "8f1ef12a55e283b57c92d313cd5a3026e58687c7d3eb22b47ba77840b9e17bad",
-      "code_lines": 36,
+      "code_sha256": "63be75ad5236d4e6eabe06e4d1a6b02b22fd10bd38b98170f96cea73a857caf5",
+      "code_lines": 37,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanK4TriplesC.lean": {
-      "code_sha256": "fdb3a043beb63ded3ba4aca0c24b57a5e4438ffe84353d648d21dc73747c4299",
-      "code_lines": 46,
+      "code_sha256": "4ba39a4c4d4f76fc7386083377037f1209431a947298f6ed73bf73d641373fef",
+      "code_lines": 47,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
@@ -1207,16 +1207,16 @@
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanMultisetK4A.lean": {
-      "code_sha256": "722dc47936210e2f40ee55a1af455fac7ab2fa0bd0867cc6ad29923652eed44d",
-      "code_lines": 222,
+      "code_sha256": "862e6262b9b2efbbe0014dcac9dca1780545de2980bb451ee694671e2bdc0465",
+      "code_lines": 224,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanMultisetK4B.lean": {
-      "code_sha256": "88bc96a9eb21d87377bb294b9baa3d2b2d93e4aff93f1807cdb28bc14fd04270",
-      "code_lines": 474,
+      "code_sha256": "a258a0b6b295ad7afc1fbb8878d2fa5a9c8a43aeaf89dd8346a224ff5144ea76",
+      "code_lines": 475,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
@@ -1600,146 +1600,146 @@
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanSYTTrie.lean": {
-      "code_sha256": "b55fdecb9dbe795efd95980f834f20406c2d225bee0fd0d86d073ae1a60ab49b",
-      "code_lines": 1045,
+      "code_sha256": "a8aaf298e78214ce88ac4bfd41cefcc0db4ccb084c0ebbeb97da5dd11fa99931",
+      "code_lines": 1046,
       "doc_slots": [
         [
-          2,
+          3,
           false,
           "mod_doc"
         ],
         [
-          5,
+          6,
           false,
           "mod_doc"
         ],
         [
-          5,
+          6,
           false,
           "decl_doc"
         ],
         [
-          13,
+          14,
           false,
           "decl_doc"
         ],
         [
-          77,
+          78,
           false,
           "mod_doc"
         ],
         [
-          77,
+          78,
           false,
           "decl_doc"
         ],
         [
-          81,
+          82,
           false,
           "decl_doc"
         ],
         [
-          88,
+          89,
           false,
           "decl_doc"
         ],
         [
-          100,
+          101,
           false,
           "decl_doc"
         ],
         [
-          112,
+          113,
           false,
           "decl_doc"
         ],
         [
-          117,
+          118,
           false,
           "decl_doc"
         ],
         [
-          132,
+          133,
           false,
           "decl_doc"
         ],
         [
-          145,
+          146,
           false,
           "decl_doc"
         ],
         [
-          148,
+          149,
           false,
           "mod_doc"
         ],
         [
-          197,
+          198,
           false,
           "decl_doc"
         ],
         [
-          275,
+          276,
           false,
           "decl_doc"
         ],
         [
-          592,
+          593,
           false,
           "decl_doc"
         ],
         [
-          689,
+          690,
           false,
           "mod_doc"
         ],
         [
-          689,
+          690,
           false,
           "decl_doc"
         ],
         [
-          707,
+          708,
           false,
           "decl_doc"
         ],
         [
-          711,
+          712,
           false,
           "decl_doc"
         ],
         [
-          877,
+          878,
           false,
           "decl_doc"
         ],
         [
-          883,
+          884,
           false,
           "decl_doc"
         ],
         [
-          921,
+          922,
           false,
           "decl_doc"
         ],
         [
-          928,
+          929,
           false,
           "decl_doc"
         ],
         [
-          938,
+          939,
           false,
           "mod_doc"
         ],
         [
-          938,
+          939,
           false,
           "decl_doc"
         ],
         [
-          992,
+          993,
           false,
           "decl_doc"
         ]
@@ -1749,86 +1749,86 @@
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanSYTWord.lean": {
-      "code_sha256": "254b5f5a4b5777eefdd4d40b5d858e9d84bf93c2f566cb209a90b42b9ed50a65",
-      "code_lines": 966,
+      "code_sha256": "1e79128367194e5936ca378b6858717ba6fddba1021f350275ac64da99fbaa15",
+      "code_lines": 967,
       "doc_slots": [
         [
-          2,
+          3,
           false,
           "mod_doc"
         ],
         [
-          5,
+          6,
           false,
           "mod_doc"
         ],
         [
-          5,
+          6,
           false,
           "decl_doc"
         ],
         [
-          8,
+          9,
           false,
           "decl_doc"
         ],
         [
-          19,
+          20,
           false,
           "decl_doc"
         ],
         [
-          27,
+          28,
           false,
           "decl_doc"
         ],
         [
-          33,
+          34,
           false,
           "decl_doc"
         ],
         [
-          41,
+          42,
           false,
           "mod_doc"
         ],
         [
-          330,
+          331,
           false,
           "mod_doc"
         ],
         [
-          330,
+          331,
           false,
           "decl_doc"
         ],
         [
-          381,
+          382,
           false,
           "decl_doc"
         ],
         [
-          468,
+          469,
           false,
           "decl_doc"
         ],
         [
-          546,
+          547,
           false,
           "mod_doc"
         ],
         [
-          728,
+          729,
           false,
           "decl_doc"
         ],
         [
-          799,
+          800,
           false,
           "mod_doc"
         ],
         [
-          925,
+          926,
           false,
           "decl_doc"
         ]
@@ -2090,156 +2090,156 @@
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanTwoRowEngine.lean": {
-      "code_sha256": "9579d3ffcbb8a784214e3f8e38faf8112b9d31ef312c9a0a72041bb55c48e0f2",
-      "code_lines": 1012,
+      "code_sha256": "ea98acbe94a54e841af8b2198827a465c4c0a9f848fabc362c72900c4ac80620",
+      "code_lines": 1013,
       "doc_slots": [
         [
-          6,
+          7,
           false,
           "mod_doc"
         ],
         [
-          9,
+          10,
           false,
           "mod_doc"
         ],
         [
-          144,
+          145,
           false,
           "mod_doc"
         ],
         [
-          144,
+          145,
           false,
           "decl_doc"
         ],
         [
-          148,
+          149,
           false,
           "decl_doc"
         ],
         [
-          153,
+          154,
           false,
           "decl_doc"
         ],
         [
-          158,
+          159,
           false,
           "decl_doc"
         ],
         [
-          164,
+          165,
           false,
           "decl_doc"
         ],
         [
-          176,
+          177,
           false,
           "decl_doc"
         ],
         [
-          184,
+          185,
           false,
           "decl_doc"
         ],
         [
-          190,
+          191,
           false,
           "decl_doc"
         ],
         [
-          193,
+          194,
           false,
           "decl_doc"
         ],
         [
-          197,
+          198,
           false,
           "decl_doc"
         ],
         [
-          214,
+          215,
           false,
           "decl_doc"
         ],
         [
-          218,
+          219,
           false,
           "decl_doc"
         ],
         [
-          220,
+          221,
           false,
           "mod_doc"
         ],
         [
-          289,
+          290,
           false,
           "decl_doc"
         ],
         [
-          376,
+          377,
           false,
           "decl_doc"
         ],
         [
-          606,
+          607,
           false,
           "decl_doc"
         ],
         [
-          685,
+          686,
           false,
           "decl_doc"
         ],
         [
-          759,
+          760,
           false,
           "mod_doc"
         ],
         [
-          911,
+          912,
           false,
           "decl_doc"
         ],
         [
-          924,
+          925,
           false,
           "mod_doc"
         ],
         [
-          928,
+          929,
           false,
           "decl_doc"
         ],
         [
-          966,
+          967,
           false,
           "decl_doc"
         ],
         [
-          968,
+          969,
           false,
           "decl_doc"
         ],
         [
-          970,
+          971,
           false,
           "decl_doc"
         ],
         [
-          972,
+          973,
           false,
           "decl_doc"
         ],
         [
-          985,
+          986,
           false,
           "decl_doc"
         ],
         [
-          998,
+          999,
           false,
           "decl_doc"
         ]
@@ -2249,21 +2249,21 @@
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanTwoRowK5.lean": {
-      "code_sha256": "8367e4a84b95daacdb327dde25073a19c0d9dc90903c82dae08028f57cd35ea7",
-      "code_lines": 12,
+      "code_sha256": "98b78b34220a56fe1aeb651a7ee0e2d6be4e62b223ca925def7b3d3df307d685",
+      "code_lines": 13,
       "doc_slots": [
         [
-          2,
+          3,
           false,
           "mod_doc"
         ],
         [
-          6,
+          7,
           false,
           "decl_doc"
         ],
         [
-          8,
+          9,
           false,
           "decl_doc"
         ]
@@ -2297,24 +2297,24 @@
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanTwoRowK6Data.lean": {
-      "code_sha256": "7f876a08f33001b0a6fcb0683e49d278cfdfa1fc7de0cbf8b15c706f9cc81923",
-      "code_lines": 545,
+      "code_sha256": "193859020d9a001d7e406f9eb52d6f5985c5295a1eef8fc41ef2e38e2e57572f",
+      "code_lines": 546,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanTwoRowK6N14.lean": {
-      "code_sha256": "30c928ece1d2bdf6010375ac32c6eafdd4d8847cc107633cd7b043c6f244cea6",
-      "code_lines": 9,
+      "code_sha256": "33927fac814eca443849c0c27f5ea5f1f093c3fcd38523cc6da74ae3b267eb54",
+      "code_lines": 10,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanTwoRowK6N15.lean": {
-      "code_sha256": "0326bab439af36db983ffc79ae46422ccf0c302fa34e19bf81e43958391deb9b",
-      "code_lines": 436,
+      "code_sha256": "1db0a47c1ac982ea59c426cd7ac4ada32ec37cc9b6e29f93c59aae85378bcdf6",
+      "code_lines": 437,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
@@ -2345,11 +2345,11 @@
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanTwoRowK6Triples.lean": {
-      "code_sha256": "03bb593f10ea0307026e32cc6f53bb529c7f4846bc44fc8032c1b76ff4fbd9b3",
-      "code_lines": 65,
+      "code_sha256": "71fcc51d4c4a359ffdc35cfd98f4739b41ecdb0a11d7a852cd71569d11e59fea",
+      "code_lines": 66,
       "doc_slots": [
         [
-          4,
+          5,
           false,
           "mod_doc"
         ]
@@ -2359,121 +2359,32 @@
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesA.lean": {
-      "code_sha256": "c27c243657defb803bde8994e3b23d2bf9a05b71499f245edc14c805ed31b3e9",
-      "code_lines": 306,
+      "code_sha256": "061b5fb558b836f6a3dbc53074ece55a5b735757f887466cef0a60a6191cfe29",
+      "code_lines": 307,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesB.lean": {
-      "code_sha256": "9bf39481833962e71fb2295e38d2899f6b39b8b248090d892f101be9de5ef4c7",
-      "code_lines": 182,
+      "code_sha256": "8feb9a93afee94be6a688b126578b507c02a1888273db1eba4d54f9952d37470",
+      "code_lines": 183,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanTwoRowK6TriplesC.lean": {
-      "code_sha256": "a1c0f624c9ddf5bc833376e60360ed253d9c368910829a55abaa8051a10c555d",
-      "code_lines": 212,
+      "code_sha256": "590220152babab8fb1819ae364cdadc48d23c890c6b62c708afdbb1b1d61720c",
+      "code_lines": 213,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/MaxLeanTwoRowMasked.lean": {
-      "code_sha256": "3337c7fe92712bace470916f930ffd27c15c59a39ede54501d5ad2431c3f13d2",
-      "code_lines": 1001,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "mod_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "mod_doc"
-        ],
-        [
-          267,
-          false,
-          "mod_doc"
-        ],
-        [
-          399,
-          false,
-          "decl_doc"
-        ],
-        [
-          649,
-          false,
-          "decl_doc"
-        ],
-        [
-          657,
-          false,
-          "decl_doc"
-        ],
-        [
-          726,
-          false,
-          "mod_doc"
-        ],
-        [
-          726,
-          false,
-          "decl_doc"
-        ],
-        [
-          774,
-          false,
-          "decl_doc"
-        ],
-        [
-          829,
-          false,
-          "decl_doc"
-        ],
-        [
-          878,
-          false,
-          "decl_doc"
-        ],
-        [
-          963,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SytHookConjectureRefutation/MaxLeanTwoRowSparse.lean": {
-      "code_sha256": "a2087662828db769be3f8547577b2019d66ae07abea727a0f18834cf80e8a0da",
-      "code_lines": 1072,
+      "code_sha256": "028adfe7bf3f7e6963c5690f8d33ac6605cdb1ecfae26b0662d0b200ec158f01",
+      "code_lines": 1002,
       "doc_slots": [
         [
           3,
@@ -2491,92 +2402,181 @@
           "decl_doc"
         ],
         [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          104,
-          false,
-          "decl_doc"
-        ],
-        [
-          141,
+          45,
           false,
           "mod_doc"
         ],
         [
-          327,
+          61,
           false,
           "decl_doc"
         ],
         [
-          412,
+          66,
           false,
           "mod_doc"
         ],
         [
-          412,
+          268,
+          false,
+          "mod_doc"
+        ],
+        [
+          400,
           false,
           "decl_doc"
         ],
         [
-          458,
+          650,
           false,
           "decl_doc"
         ],
         [
-          616,
+          658,
           false,
           "decl_doc"
         ],
         [
-          633,
+          727,
+          false,
+          "mod_doc"
+        ],
+        [
+          727,
           false,
           "decl_doc"
         ],
         [
-          635,
+          775,
           false,
           "decl_doc"
         ],
         [
-          854,
+          830,
           false,
           "decl_doc"
         ],
         [
-          904,
+          879,
           false,
           "decl_doc"
         ],
         [
-          945,
+          964,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SytHookConjectureRefutation/MaxLeanTwoRowSparse.lean": {
+      "code_sha256": "021ca971cd9c722b9b439401af7d4d1fd1c04459c2b5a6cce07875d0d8eed436",
+      "code_lines": 1073,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
           false,
           "decl_doc"
         ],
         [
-          979,
+          12,
           false,
           "decl_doc"
         ],
         [
-          1045,
+          27,
           false,
           "decl_doc"
         ],
         [
-          1048,
+          105,
           false,
           "decl_doc"
         ],
         [
-          1058,
+          142,
+          false,
+          "mod_doc"
+        ],
+        [
+          328,
+          false,
+          "decl_doc"
+        ],
+        [
+          413,
+          false,
+          "mod_doc"
+        ],
+        [
+          413,
+          false,
+          "decl_doc"
+        ],
+        [
+          459,
+          false,
+          "decl_doc"
+        ],
+        [
+          617,
+          false,
+          "decl_doc"
+        ],
+        [
+          634,
+          false,
+          "decl_doc"
+        ],
+        [
+          636,
+          false,
+          "decl_doc"
+        ],
+        [
+          855,
+          false,
+          "decl_doc"
+        ],
+        [
+          905,
+          false,
+          "decl_doc"
+        ],
+        [
+          946,
+          false,
+          "decl_doc"
+        ],
+        [
+          980,
+          false,
+          "decl_doc"
+        ],
+        [
+          1046,
+          false,
+          "decl_doc"
+        ],
+        [
+          1049,
+          false,
+          "decl_doc"
+        ],
+        [
+          1059,
           false,
           "decl_doc"
         ]
@@ -2586,8 +2586,8 @@
       "unclosed_string": false
     },
     "SytHookConjectureRefutation/Sanity.lean": {
-      "code_sha256": "5202d97fe0d04dcd7e36af93997ce43511795a4f1803e03d911a43a8144601fd",
-      "code_lines": 499,
+      "code_sha256": "21591b4a311f104485a7b275a0e071b08964de3aa6eec2c414b27ee78ab64356",
+      "code_lines": 504,
       "doc_slots": [
         [
           3,
@@ -2726,192 +2726,194 @@
     "file": "Sanity.lean",
     "spec_file": "Challenge.lean",
     "theorems": [
-      "SytHookConjectureRefutationSanity.lemma2_monotone_in_k_nonvacuous",
-      "SytHookConjectureRefutationSanity.lemma3_minor_shapes_nonvacuous",
-      "SytHookConjectureRefutationSanity.lemma4_ambiguous_triples_nonvacuous",
-      "SytHookConjectureRefutationSanity.lemma6_top_part_invariance_nonvacuous",
-      "SytHookConjectureRefutationSanity.lemma7_two_row_deletion_nonvacuous",
-      "SytHookConjectureRefutationSanity.lemma8_hook_minor_multiset_nonvacuous",
-      "SytHookConjectureRefutationSanity.lemma9_padding_nonvacuous",
-      "SytHookConjectureRefutationSanity.sanity_IsYoungDiagram_pos",
-      "SytHookConjectureRefutationSanity.sanity_IsYoungDiagram_neg",
-      "SytHookConjectureRefutationSanity.sanity_IsSYT_pos",
-      "SytHookConjectureRefutationSanity.sanity_IsSYT_neg_shape",
-      "SytHookConjectureRefutationSanity.sanity_IsSYT_neg_order",
-      "SytHookConjectureRefutationSanity.sanity_deleteEntry_tab4A_1",
-      "SytHookConjectureRefutationSanity.sanity_deleteEntry_tab4A_4",
-      "SytHookConjectureRefutationSanity.sanity_deleteEntry_neg",
-      "SytHookConjectureRefutationSanity.sanity_tab4A_tab4B_equal_M1",
-      "SytHookConjectureRefutationSanity.sanity_minorCount_tab4A_132",
-      "SytHookConjectureRefutationSanity.sanity_minorCount_tab4B_132",
-      "SytHookConjectureRefutationSanity.sanity_minorCount_neg",
-      "SytHookConjectureRefutationSanity.sanity_not_injective_M1_4",
-      "SytHookConjectureRefutationSanity.sanity_hookK8_matches_word",
-      "SytHookConjectureRefutationSanity.sanity_hookK8_F_values",
-      "SytHookConjectureRefutationSanity.sanity_hookK8_F_diff_len4",
-      "SytHookConjectureRefutationSanity.sanity_thueMorse_len_diff",
-      "SytHookConjectureRefutationSanity.sanity_ballot_pos",
-      "SytHookConjectureRefutationSanity.sanity_ballot_neg",
-      "SytHookConjectureRefutationSanity.sanity_rectSize_pos",
-      "SytHookConjectureRefutationSanity.sanity_rectSize_neg",
-      "SytHookConjectureRefutationSanity.sanity_topPart_pos",
-      "SytHookConjectureRefutationSanity.sanity_topPart_neg",
-      "SytHookConjectureRefutationSanity.sanity_listGetOpt_neg",
-      "SytHookConjectureRefutationSanity.sanity_listSet_pos",
-      "SytHookConjectureRefutationSanity.sanity_listSet_neg",
-      "SytHookConjectureRefutationSanity.sanity_listDropLast_pos",
-      "SytHookConjectureRefutationSanity.sanity_listDropLast_neg",
-      "SytHookConjectureRefutationSanity.sanity_eraseAt_pos",
-      "SytHookConjectureRefutationSanity.sanity_eraseAt_neg",
-      "SytHookConjectureRefutationSanity.sanity_shape_neg",
-      "SytHookConjectureRefutationSanity.sanity_shapeRowLen_pos",
-      "SytHookConjectureRefutationSanity.sanity_shapeRowLen_neg",
-      "SytHookConjectureRefutationSanity.sanity_diagramSize_neg",
-      "SytHookConjectureRefutationSanity.sanity_totalCells_pos",
-      "SytHookConjectureRefutationSanity.sanity_totalCells_neg",
-      "SytHookConjectureRefutationSanity.sanity_entryAt_neg",
-      "SytHookConjectureRefutationSanity.sanity_findInRow_pos",
-      "SytHookConjectureRefutationSanity.sanity_findInRow_neg",
-      "SytHookConjectureRefutationSanity.sanity_findEntryAux_pos",
-      "SytHookConjectureRefutationSanity.sanity_findEntryAux_neg",
-      "SytHookConjectureRefutationSanity.sanity_findEntry_pos",
-      "SytHookConjectureRefutationSanity.sanity_findEntry_neg",
-      "SytHookConjectureRefutationSanity.sanity_setCell_pos",
-      "SytHookConjectureRefutationSanity.sanity_setCell_neg",
-      "SytHookConjectureRefutationSanity.sanity_removeRowLast_pos",
-      "SytHookConjectureRefutationSanity.sanity_removeRowLast_neg",
-      "SytHookConjectureRefutationSanity.sanity_slideLoop_pos",
-      "SytHookConjectureRefutationSanity.sanity_slideLoop_neg",
-      "SytHookConjectureRefutationSanity.sanity_decIfGt_pos",
-      "SytHookConjectureRefutationSanity.sanity_decIfGt_neg",
-      "SytHookConjectureRefutationSanity.sanity_removeMax_neg",
-      "SytHookConjectureRefutationSanity.sanity_prefixTableau_pos",
-      "SytHookConjectureRefutationSanity.sanity_prefixTableau_neg",
-      "SytHookConjectureRefutationSanity.sanity_addCellToRow_pos",
-      "SytHookConjectureRefutationSanity.sanity_addCellToRow_neg",
-      "SytHookConjectureRefutationSanity.sanity_addCellToDiagram_pos",
-      "SytHookConjectureRefutationSanity.sanity_addCellToDiagram_neg",
-      "SytHookConjectureRefutationSanity.sanity_sumRange_pos",
-      "SytHookConjectureRefutationSanity.sanity_sumRange_neg",
-      "SytHookConjectureRefutationSanity.sanity_IsKMinor_pos",
-      "SytHookConjectureRefutationSanity.sanity_IsKMinor_neg",
-      "SytHookConjectureRefutationSanity.sanity_EqualMinorSets_neg",
-      "SytHookConjectureRefutationSanity.sanity_EqualMinorMultisets_pos",
-      "SytHookConjectureRefutationSanity.sanity_EqualMinorMultisets_neg",
-      "SytHookConjectureRefutationSanity.sanity_subsetMinorCountAux_pos",
-      "SytHookConjectureRefutationSanity.sanity_subsetMinorCountAux_neg",
-      "SytHookConjectureRefutationSanity.sanity_subsetMinorCount_pos",
-      "SytHookConjectureRefutationSanity.sanity_subsetMinorCount_neg",
-      "SytHookConjectureRefutationSanity.sanity_EqualSubsetMultisets_pos",
-      "SytHookConjectureRefutationSanity.sanity_EqualSubsetMultisets_neg",
-      "SytHookConjectureRefutationSanity.sanity_InjectiveMinorSet_pos",
-      "SytHookConjectureRefutationSanity.sanity_InjectiveMinorMultiset_pos",
-      "SytHookConjectureRefutationSanity.sanity_InjectiveMinorMultiset_neg",
-      "SytHookConjectureRefutationSanity.sanity_IsTwoRowSYT_pos",
-      "SytHookConjectureRefutationSanity.sanity_IsTwoRowSYT_neg",
-      "SytHookConjectureRefutationSanity.sanity_InjectiveTwoRowMinorSet_pos",
-      "SytHookConjectureRefutationSanity.sanity_InjectiveTwoRowMinorSet_neg",
-      "SytHookConjectureRefutationSanity.sanity_Subdiagram_pos",
-      "SytHookConjectureRefutationSanity.sanity_Subdiagram_neg",
-      "SytHookConjectureRefutationSanity.sanity_InDiagramsAfterK_pos",
-      "SytHookConjectureRefutationSanity.sanity_InDiagramsAfterK_neg",
-      "SytHookConjectureRefutationSanity.sanity_IsAddableCell_neg",
-      "SytHookConjectureRefutationSanity.sanity_IsAmbiguousTriple_pos",
-      "SytHookConjectureRefutationSanity.sanity_IsAmbiguousTriple_neg",
-      "SytHookConjectureRefutationSanity.sanity_beqTopState_pos",
-      "SytHookConjectureRefutationSanity.sanity_beqTopState_neg",
-      "SytHookConjectureRefutationSanity.sanity_memTopState_pos",
-      "SytHookConjectureRefutationSanity.sanity_memTopState_neg",
-      "SytHookConjectureRefutationSanity.sanity_collectMarkedCells_pos",
-      "SytHookConjectureRefutationSanity.sanity_collectMarkedCells_neg",
-      "SytHookConjectureRefutationSanity.sanity_indexOfCell_pos",
-      "SytHookConjectureRefutationSanity.sanity_indexOfCell_neg",
-      "SytHookConjectureRefutationSanity.sanity_replaceCell_pos",
-      "SytHookConjectureRefutationSanity.sanity_replaceCell_neg",
-      "SytHookConjectureRefutationSanity.sanity_decDiagramRow_pos",
-      "SytHookConjectureRefutationSanity.sanity_decDiagramRow_neg",
-      "SytHookConjectureRefutationSanity.sanity_topSlideLoop_pos",
-      "SytHookConjectureRefutationSanity.sanity_topSlideLoop_neg",
-      "SytHookConjectureRefutationSanity.sanity_memCell_pos",
-      "SytHookConjectureRefutationSanity.sanity_memCell_neg",
-      "SytHookConjectureRefutationSanity.sanity_isUnmarkedCell_pos",
-      "SytHookConjectureRefutationSanity.sanity_isUnmarkedCell_neg",
-      "SytHookConjectureRefutationSanity.sanity_isUnmarkedOC_pos",
-      "SytHookConjectureRefutationSanity.sanity_isUnmarkedOC_neg",
-      "SytHookConjectureRefutationSanity.sanity_rowCells_pos",
-      "SytHookConjectureRefutationSanity.sanity_rowCells_neg",
-      "SytHookConjectureRefutationSanity.sanity_diagramCellsAux_pos",
-      "SytHookConjectureRefutationSanity.sanity_diagramCellsAux_neg",
-      "SytHookConjectureRefutationSanity.sanity_dedupTopStates_pos",
-      "SytHookConjectureRefutationSanity.sanity_dedupTopStates_neg",
-      "SytHookConjectureRefutationSanity.sanity_markedDeletionSteps_pos",
-      "SytHookConjectureRefutationSanity.sanity_markedDeletionSteps_neg",
-      "SytHookConjectureRefutationSanity.sanity_unmarkedOCSteps_pos",
-      "SytHookConjectureRefutationSanity.sanity_unmarkedOCSteps_neg",
-      "SytHookConjectureRefutationSanity.sanity_topSteps1_pos",
-      "SytHookConjectureRefutationSanity.sanity_topSteps1_neg",
-      "SytHookConjectureRefutationSanity.sanity_topStepsList_pos",
-      "SytHookConjectureRefutationSanity.sanity_topStepsList_neg",
-      "SytHookConjectureRefutationSanity.sanity_cutTopState_pos",
-      "SytHookConjectureRefutationSanity.sanity_cutTopState_neg",
-      "SytHookConjectureRefutationSanity.sanity_topReachCutList_pos",
-      "SytHookConjectureRefutationSanity.sanity_topReachCutList_neg",
-      "SytHookConjectureRefutationSanity.sanity_InTopQ_pos",
-      "SytHookConjectureRefutationSanity.sanity_InTopQ_neg",
-      "SytHookConjectureRefutationSanity.sanity_IsBallotFrom_neg",
-      "SytHookConjectureRefutationSanity.sanity_ballotTableauAux_pos",
-      "SytHookConjectureRefutationSanity.sanity_ballotTableauAux_neg",
-      "SytHookConjectureRefutationSanity.sanity_ballotTableau_neg",
-      "SytHookConjectureRefutationSanity.sanity_flipFirstNeg_pos",
-      "SytHookConjectureRefutationSanity.sanity_flipFirstNeg_neg",
-      "SytHookConjectureRefutationSanity.sanity_ballotDelete_neg",
       "SytHookConjectureRefutationSanity.sanity_blockWord_pos",
-      "SytHookConjectureRefutationSanity.sanity_blockWord_neg",
-      "SytHookConjectureRefutationSanity.sanity_InThm4Set_pos",
-      "SytHookConjectureRefutationSanity.sanity_InThm4Set_neg",
-      "SytHookConjectureRefutationSanity.sanity_HookDir_ctorIdx_pos",
-      "SytHookConjectureRefutationSanity.sanity_HookDir_ctorIdx_neg",
-      "SytHookConjectureRefutationSanity.sanity_hookTableauAux_pos",
-      "SytHookConjectureRefutationSanity.sanity_hookTableauAux_neg",
-      "SytHookConjectureRefutationSanity.sanity_hookTableau_neg",
-      "SytHookConjectureRefutationSanity.sanity_natFact_pos",
-      "SytHookConjectureRefutationSanity.sanity_natFact_neg",
-      "SytHookConjectureRefutationSanity.sanity_subseqCount_pos",
-      "SytHookConjectureRefutationSanity.sanity_subseqCount_neg",
-      "SytHookConjectureRefutationSanity.sanity_weightedFirstSumAux_pos",
+      "SytHookConjectureRefutationSanity.sanity_EqualMinorMultisets_pos",
       "SytHookConjectureRefutationSanity.sanity_weightedFirstSumAux_neg",
-      "SytHookConjectureRefutationSanity.sanity_SameSDeck_pos",
-      "SytHookConjectureRefutationSanity.sanity_SameSDeck_neg",
-      "SytHookConjectureRefutationSanity.sanity_thueMorsePair_pos",
-      "SytHookConjectureRefutationSanity.sanity_thueMorsePair_neg",
-      "SytHookConjectureRefutationSanity.sanity_thueMorseA_neg",
+      "SytHookConjectureRefutationSanity.sanity_natFact_neg",
+      "SytHookConjectureRefutationSanity.sanity_dedupTopStates_neg",
+      "SytHookConjectureRefutationSanity.sanity_hookK8_F_diff_len4",
+      "SytHookConjectureRefutationSanity.sanity_diagramCellsAux_neg",
+      "SytHookConjectureRefutationSanity.lemma9_padding_nonvacuous",
+      "SytHookConjectureRefutationSanity.sanity_EqualMinorMultisets_neg",
+      "SytHookConjectureRefutationSanity.lemma3_minor_shapes_nonvacuous",
+      "SytHookConjectureRefutationSanity.sanity_findInRow_neg",
+      "SytHookConjectureRefutationSanity.sanity_hookK8_matches_word",
+      "SytHookConjectureRefutationSanity.sanity_minorCount_neg",
+      "SytHookConjectureRefutationSanity.sanity_Subdiagram_pos",
+      "SytHookConjectureRefutationSanity.sanity_rowCells_pos",
+      "SytHookConjectureRefutationSanity.sanity_subseqCount_pos",
+      "SytHookConjectureRefutationSanity.sanity_eraseAt_pos",
+      "SytHookConjectureRefutationSanity.sanity_markedDeletionSteps_pos",
+      "SytHookConjectureRefutationSanity.sanity_InDiagramsAfterK_neg",
+      "SytHookConjectureRefutationSanity.sanity_k3CounterTableauB_pos",
+      "SytHookConjectureRefutationSanity.sanity_ballotTableauAux_neg",
+      "SytHookConjectureRefutationSanity.sanity_hookTableauAux_pos",
+      "SytHookConjectureRefutationSanity.sanity_minorCount_tab4B_132",
       "SytHookConjectureRefutationSanity.sanity_thueMorseB_neg",
-      "SytHookConjectureRefutationSanity.sanity_hookK8TableauA_neg",
-      "SytHookConjectureRefutationSanity.sanity_hookK8TableauB_neg",
+      "SytHookConjectureRefutationSanity.sanity_thueMorseA_neg",
+      "SytHookConjectureRefutationSanity.sanity_ballot_neg",
+      "SytHookConjectureRefutationSanity.sanity_thueMorsePair_pos",
+      "SytHookConjectureRefutationSanity.sanity_tab4A_tab4B_equal_M1",
+      "SytHookConjectureRefutationSanity.sanity_isUnmarkedOC_pos",
+      "SytHookConjectureRefutationSanity.sanity_slideLoop_pos",
+      "SytHookConjectureRefutationSanity.lemma7_two_row_deletion_nonvacuous",
+      "SytHookConjectureRefutationSanity.sanity_shape_neg",
+      "SytHookConjectureRefutationSanity.sanity_findEntry_neg",
       "SytHookConjectureRefutationSanity.sanity_k3CounterTableauA_pos",
       "SytHookConjectureRefutationSanity.sanity_k3CounterTableauA_neg",
-      "SytHookConjectureRefutationSanity.sanity_k3CounterTableauB_pos",
-      "SytHookConjectureRefutationSanity.sanity_k3CounterTableauB_neg",
-      "SytHookConjectureRefutationSanity.sanity_k4CounterTableauA_pos",
-      "SytHookConjectureRefutationSanity.sanity_k4CounterTableauA_neg",
+      "SytHookConjectureRefutationSanity.sanity_EqualSubsetMultisets_neg",
+      "SytHookConjectureRefutationSanity.sanity_listGetOpt_neg",
+      "SytHookConjectureRefutationSanity.sanity_cutTopState_neg",
+      "SytHookConjectureRefutationSanity.sanity_shapeRowLen_neg",
+      "SytHookConjectureRefutationSanity.sanity_listSet_neg",
+      "SytHookConjectureRefutationSanity.sanity_deleteEntry_tab4A_4",
+      "SytHookConjectureRefutationSanity.sanity_entryAt_neg",
+      "SytHookConjectureRefutationSanity.sanity_IsAddableCell_neg",
+      "SytHookConjectureRefutationSanity.sanity_IsAmbiguousTriple_pos",
+      "SytHookConjectureRefutationSanity.sanity_thueMorse_len_diff",
+      "SytHookConjectureRefutationSanity.sanity_findEntryAux_neg",
+      "SytHookConjectureRefutationSanity.sanity_slideLoop_neg",
+      "SytHookConjectureRefutationSanity.sanity_shapeRowLen_pos",
+      "SytHookConjectureRefutationSanity.sanity_rowCells_neg",
+      "SytHookConjectureRefutationSanity.sanity_ballotTableau_neg",
+      "SytHookConjectureRefutationSanity.sanity_addCellToRow_neg",
+      "SytHookConjectureRefutationSanity.lemma8_hook_minor_multiset_nonvacuous",
+      "SytHookConjectureRefutationSanity.sanity_isUnmarkedCell_neg",
+      "SytHookConjectureRefutationSanity.sanity_unmarkedOCSteps_neg",
+      "SytHookConjectureRefutationSanity.sanity_collectMarkedCells_pos",
+      "SytHookConjectureRefutationSanity.sanity_addCellToDiagram_pos",
+      "SytHookConjectureRefutationSanity.sanity_rectSize_pos",
+      "SytHookConjectureRefutationSanity.sanity_sumRange_neg",
+      "SytHookConjectureRefutationSanity.sanity_IsBallot_pos",
+      "SytHookConjectureRefutationSanity.sanity_SameSDeck_pos",
+      "SytHookConjectureRefutationSanity.sanity_topPart_neg",
+      "SytHookConjectureRefutationSanity.sanity_InTopQ_neg",
+      "SytHookConjectureRefutationSanity.sanity_findEntryAux_pos",
+      "SytHookConjectureRefutationSanity.sanity_removeRowLast_neg",
+      "SytHookConjectureRefutationSanity.lemma4_ambiguous_triples_nonvacuous",
+      "SytHookConjectureRefutationSanity.sanity_IsSYT_neg_shape",
+      "SytHookConjectureRefutationSanity.sanity_topSlideLoop_pos",
+      "SytHookConjectureRefutationSanity.sanity_eraseAt_neg",
+      "SytHookConjectureRefutationSanity.sanity_InjectiveMinorMultiset_neg",
+      "SytHookConjectureRefutationSanity.sanity_totalCells_pos",
+      "SytHookConjectureRefutationSanity.sanity_subsetMinorCountAux_neg",
+      "SytHookConjectureRefutationSanity.sanity_EqualSubsetMultisets_pos",
+      "SytHookConjectureRefutationSanity.sanity_removeRowLast_pos",
+      "SytHookConjectureRefutationSanity.sanity_beqTopState_neg",
+      "SytHookConjectureRefutationSanity.sanity_not_injective_M1_4",
+      "SytHookConjectureRefutationSanity.sanity_replaceCell_pos",
+      "SytHookConjectureRefutationSanity.sanity_prefixTableau_pos",
+      "SytHookConjectureRefutationSanity.sanity_diagramSize_pos",
+      "SytHookConjectureRefutationSanity.sanity_diagramSize_neg",
+      "SytHookConjectureRefutationSanity.sanity_IsKMinor_pos",
+      "SytHookConjectureRefutationSanity.sanity_thueMorsePair_neg",
+      "SytHookConjectureRefutationSanity.sanity_IsAmbiguousTriple_neg",
       "SytHookConjectureRefutationSanity.sanity_k4CounterTableauB_pos",
-      "SytHookConjectureRefutationSanity.sanity_k4CounterTableauB_neg",
-      "SytHookConjectureRefutationSanity.theorem_k2_threshold_nonvacuous",
-      "SytHookConjectureRefutationSanity.theorem_k3_threshold_nonvacuous",
-      "SytHookConjectureRefutationSanity.theorem_k4_threshold_nonvacuous",
-      "SytHookConjectureRefutationSanity.sanity_shape_pos",
+      "SytHookConjectureRefutationSanity.lemma6_top_part_invariance_nonvacuous",
+      "SytHookConjectureRefutationSanity.sanity_ballotDelete_neg",
+      "SytHookConjectureRefutationSanity.sanity_subsetMinorCount_pos",
+      "SytHookConjectureRefutationSanity.sanity_InThm4Set_neg",
+      "SytHookConjectureRefutationSanity.sanity_Subdiagram_neg",
+      "SytHookConjectureRefutationSanity.sanity_IsKMinor_neg",
+      "SytHookConjectureRefutationSanity.sanity_InjectiveMinorSet_pos",
+      "SytHookConjectureRefutationSanity.sanity_IsAddableCell_pos",
+      "SytHookConjectureRefutationSanity.sanity_IsTwoRowSYT_pos",
+      "SytHookConjectureRefutationSanity.sanity_subsetMinorCountAux_pos",
+      "SytHookConjectureRefutationSanity.sanity_ballot_pos",
+      "SytHookConjectureRefutationSanity.sanity_removeMax_neg",
+      "SytHookConjectureRefutationSanity.sanity_decIfGt_pos",
+      "SytHookConjectureRefutationSanity.sanity_setCell_pos",
+      "SytHookConjectureRefutationSanity.sanity_memTopState_neg",
+      "SytHookConjectureRefutationSanity.sanity_HookDir_ctorIdx_neg",
+      "SytHookConjectureRefutationSanity.sanity_isUnmarkedOC_neg",
+      "SytHookConjectureRefutationSanity.sanity_listSet_pos",
+      "SytHookConjectureRefutationSanity.sanity_k3CounterTableauB_neg",
+      "SytHookConjectureRefutationSanity.sanity_decDiagramRow_pos",
+      "SytHookConjectureRefutationSanity.sanity_setCell_neg",
       "SytHookConjectureRefutationSanity.sanity_entryAt_pos",
+      "SytHookConjectureRefutationSanity.sanity_sumRange_pos",
+      "SytHookConjectureRefutationSanity.sanity_topSteps1_neg",
+      "SytHookConjectureRefutationSanity.sanity_weightedFirstSumAux_pos",
+      "SytHookConjectureRefutationSanity.sanity_SameSDeck_neg",
+      "SytHookConjectureRefutationSanity.sanity_unmarkedOCSteps_pos",
+      "SytHookConjectureRefutationSanity.sanity_k4CounterTableauA_neg",
+      "SytHookConjectureRefutationSanity.sanity_listDropLast_pos",
+      "SytHookConjectureRefutationSanity.sanity_findInRow_pos",
+      "SytHookConjectureRefutationSanity.sanity_topPart_pos",
+      "SytHookConjectureRefutationSanity.sanity_hookTableauAux_neg",
+      "SytHookConjectureRefutationSanity.sanity_hookK8_F_values",
+      "SytHookConjectureRefutationSanity.sanity_IsBallotFrom_pos",
+      "SytHookConjectureRefutationSanity.sanity_hookTableau_neg",
+      "SytHookConjectureRefutationSanity.sanity_hookK8TableauB_neg",
+      "SytHookConjectureRefutationSanity.sanity_topStepsList_neg",
       "SytHookConjectureRefutationSanity.sanity_listGetOpt_pos",
-      "SytHookConjectureRefutationSanity.sanity_IsBallotFrom_pos"
+      "SytHookConjectureRefutationSanity.sanity_deleteEntry_neg",
+      "SytHookConjectureRefutationSanity.sanity_k4CounterTableauA_pos",
+      "SytHookConjectureRefutationSanity.lemma2_monotone_in_k_nonvacuous",
+      "SytHookConjectureRefutationSanity.sanity_prefixTableau_neg",
+      "SytHookConjectureRefutationSanity.sanity_IsTwoRowSYT_neg",
+      "SytHookConjectureRefutationSanity.sanity_addCellToDiagram_neg",
+      "SytHookConjectureRefutationSanity.sanity_subsetMinorCount_neg",
+      "SytHookConjectureRefutationSanity.theorem_k3_threshold_nonvacuous",
+      "SytHookConjectureRefutationSanity.sanity_topStepsList_pos",
+      "SytHookConjectureRefutationSanity.sanity_InTopQ_pos",
+      "SytHookConjectureRefutationSanity.sanity_rectSize_neg",
+      "SytHookConjectureRefutationSanity.sanity_natFact_pos",
+      "SytHookConjectureRefutationSanity.sanity_IsBallotFrom_neg",
+      "SytHookConjectureRefutationSanity.sanity_topReachCutList_neg",
+      "SytHookConjectureRefutationSanity.sanity_InjectiveTwoRowMinorSet_neg",
+      "SytHookConjectureRefutationSanity.sanity_memCell_neg",
+      "SytHookConjectureRefutationSanity.sanity_IsYoungDiagram_neg",
+      "SytHookConjectureRefutationSanity.sanity_topSlideLoop_neg",
+      "SytHookConjectureRefutationSanity.sanity_HookDir_ctorIdx_pos",
+      "SytHookConjectureRefutationSanity.sanity_beqTopState_pos",
+      "SytHookConjectureRefutationSanity.sanity_deleteEntry_tab4A_1",
+      "SytHookConjectureRefutationSanity.sanity_ballotTableauAux_pos",
+      "SytHookConjectureRefutationSanity.sanity_totalCells_neg",
+      "SytHookConjectureRefutationSanity.sanity_findEntry_pos",
+      "SytHookConjectureRefutationSanity.sanity_cutTopState_pos",
+      "SytHookConjectureRefutationSanity.sanity_IsYoungDiagram_pos",
+      "SytHookConjectureRefutationSanity.sanity_topReachCutList_pos",
+      "SytHookConjectureRefutationSanity.theorem_k2_threshold_nonvacuous",
+      "SytHookConjectureRefutationSanity.sanity_markedDeletionSteps_neg",
+      "SytHookConjectureRefutationSanity.sanity_indexOfCell_neg",
+      "SytHookConjectureRefutationSanity.sanity_blockWord_neg",
+      "SytHookConjectureRefutationSanity.sanity_IsSYT_pos",
+      "SytHookConjectureRefutationSanity.sanity_decIfGt_neg",
+      "SytHookConjectureRefutationSanity.sanity_subseqCount_neg",
+      "SytHookConjectureRefutationSanity.sanity_minorCount_tab4A_132",
+      "SytHookConjectureRefutationSanity.sanity_diagramCellsAux_pos",
+      "SytHookConjectureRefutationSanity.sanity_InjectiveMinorMultiset_pos",
+      "SytHookConjectureRefutationSanity.sanity_replaceCell_neg",
+      "SytHookConjectureRefutationSanity.sanity_memTopState_pos",
+      "SytHookConjectureRefutationSanity.sanity_flipFirstNeg_pos",
+      "SytHookConjectureRefutationSanity.sanity_InThm4Set_pos",
+      "SytHookConjectureRefutationSanity.sanity_InjectiveTwoRowMinorSet_pos",
+      "SytHookConjectureRefutationSanity.sanity_dedupTopStates_pos",
+      "SytHookConjectureRefutationSanity.sanity_addCellToRow_pos",
+      "SytHookConjectureRefutationSanity.sanity_isUnmarkedCell_pos",
+      "SytHookConjectureRefutationSanity.sanity_listDropLast_neg",
+      "SytHookConjectureRefutationSanity.sanity_hookK8TableauA_neg",
+      "SytHookConjectureRefutationSanity.sanity_shape_pos",
+      "SytHookConjectureRefutationSanity.sanity_k4CounterTableauB_neg",
+      "SytHookConjectureRefutationSanity.theorem_k4_threshold_nonvacuous",
+      "SytHookConjectureRefutationSanity.sanity_topSteps1_pos",
+      "SytHookConjectureRefutationSanity.sanity_EqualMinorSets_neg",
+      "SytHookConjectureRefutationSanity.sanity_memCell_pos",
+      "SytHookConjectureRefutationSanity.sanity_IsSYT_neg_order",
+      "SytHookConjectureRefutationSanity.sanity_indexOfCell_pos",
+      "SytHookConjectureRefutationSanity.sanity_flipFirstNeg_neg",
+      "SytHookConjectureRefutationSanity.sanity_collectMarkedCells_neg",
+      "SytHookConjectureRefutationSanity.sanity_decDiagramRow_neg",
+      "SytHookConjectureRefutationSanity.sanity_InDiagramsAfterK_pos"
     ],
     "nonvacuous_witnesses": 10,
-    "positive_tests": 79,
-    "negative_tests": 88,
+    "positive_tests": 82,
+    "negative_tests": 86,
     "errors": []
   },
   "declarations_verified": 864,
   "axioms_stdout_sha256": "23ff954addb60df8d1174f936439aa52a72aa05f1826dcc7497e6f451d88f467",
-  "axioms_out": "SytHookConjectureRefutation/axioms.out",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -3780,6 +3782,7 @@
       "SytHookConjectureRefutation.weightedFirstSum_append": "∀ (w s u : List SytHookConjectureRefutation.HookDir),   instLENat.le 1 u.length →     Eq (SytHookConjectureRefutation.weightedFirstSum (instHAppendOfAppend.hAppend w s) u)       (instHAdd.hAdd         (instHAdd.hAdd           (SytHookConjectureRefutation.sumRange 1 u.length fun i =>             instHMul.hMul (SytHookConjectureRefutation.weightedFirstSum w (List.take i u))               (SytHookConjectureRefutation.subseqCount s (List.drop i u)))           (instHMul.hMul w.length (SytHookConjectureRefutation.subseqCount s u)))         (SytHookConjectureRefutation.weightedFirstSum s u))",
       "SytHookConjectureRefutation.weightedFirstSum_eq_cnt_sum": "∀ (x u : List SytHookConjectureRefutation.HookDir),   instLENat.le 1 u.length →     Eq (SytHookConjectureRefutation.weightedFirstSum x u)       (instHAdd.hAdd         (instHAdd.hAdd (SytHookConjectureRefutation.subseqCount x u)           (SytHookConjectureRefutation.subseqCount x (List.cons SytHookConjectureRefutation.HookDir.R u)))         (SytHookConjectureRefutation.subseqCount x (List.cons SytHookConjectureRefutation.HookDir.C u)))"
     },
+    "verify_axiom_queries_count": 864,
     "trusted_definition_surface": [
       "SytHookConjectureRefutation.EqualMinorMultisets (SytHookConjectureRefutation.Defs)",
       "SytHookConjectureRefutation.EqualMinorSets (SytHookConjectureRefutation.Defs)",
@@ -4925,7 +4928,9 @@
       "SytHookConjectureRefutation.weightedFirstSumAux_shift.match_1 (SytHookConjectureRefutation.Hooks)"
     ],
     "custom_definition_count": 1142,
-    "spec_comparator_checked": 199,
+    "spec_comparator_checked": 197,
+    "spec_comparator_theorems_checked": 21,
+    "spec_comparator_definitions_checked": 176,
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -5000,6 +5005,29 @@
       "SytHookConjectureRefutation.MaxLean.theorem_k4_threshold": 2,
       "SytHookConjectureRefutation.MaxLean.theorem_multiset_k2_to_k4_and_all_lower_bounds": 0,
       "SytHookConjectureRefutation.MaxLean.theorem_tworow_thresholds_k2_to_k6": 0
+    },
+    "witness_coverage": {
+      "SytHookConjectureRefutation.lemma1_largest_entry": "inapplicable",
+      "SytHookConjectureRefutation.lemma2_monotone_in_k": "required",
+      "SytHookConjectureRefutation.lemma3_minor_shapes": "required",
+      "SytHookConjectureRefutation.lemma4_ambiguous_triples": "required",
+      "SytHookConjectureRefutation.lemma5_step_and_lifting": "inapplicable",
+      "SytHookConjectureRefutation.lemma6_top_part_invariance": "required",
+      "SytHookConjectureRefutation.lemma7_two_row_deletion": "required",
+      "SytHookConjectureRefutation.theorem4_general_lower_bound": "inapplicable",
+      "SytHookConjectureRefutation.theorem8ab_two_row_propagation": "inapplicable",
+      "SytHookConjectureRefutation.lemma8_hook_minor_multiset": "required",
+      "SytHookConjectureRefutation.lemma9_padding": "required",
+      "SytHookConjectureRefutation.lemma10_kdeck_hook_bridge": "inapplicable",
+      "SytHookConjectureRefutation.theorem5_refute_conjecture_7_2": "inapplicable",
+      "SytHookConjectureRefutation.theorem6_no_additive_multiset_bound": "inapplicable",
+      "SytHookConjectureRefutation.theorem1_k3_sharpness_and_n14_triple": "inapplicable",
+      "SytHookConjectureRefutation.theorem2_k4_lower_bound": "inapplicable",
+      "SytHookConjectureRefutation.MaxLean.theorem_k2_threshold": "required",
+      "SytHookConjectureRefutation.MaxLean.theorem_k3_threshold": "required",
+      "SytHookConjectureRefutation.MaxLean.theorem_k4_threshold": "required",
+      "SytHookConjectureRefutation.MaxLean.theorem_multiset_k2_to_k4_and_all_lower_bounds": "inapplicable",
+      "SytHookConjectureRefutation.MaxLean.theorem_tworow_thresholds_k2_to_k6": "inapplicable"
     },
     "nonvacuity": {
       "SytHookConjectureRefutation.lemma1_largest_entry": "True",
@@ -5153,6 +5181,99 @@
       "SytHookConjectureRefutation.subseqCount",
       "SytHookConjectureRefutation.instDecidableEqHookDir",
       "SytHookConjectureRefutation.HookDir.rec",
+      "SytHookConjectureRefutation.subsetMinorCount",
+      "SytHookConjectureRefutation.subsetMinorCountAux",
+      "SytHookConjectureRefutation.weightedFirstSum",
+      "SytHookConjectureRefutation.weightedFirstSumAux",
+      "SytHookConjectureRefutation.natFact",
+      "SytHookConjectureRefutation.hookTableau",
+      "SytHookConjectureRefutation.hookTableauAux",
+      "SytHookConjectureRefutation.EqualSubsetMultisets",
+      "SytHookConjectureRefutation.SameSDeck",
+      "SytHookConjectureRefutation.InjectiveMinorMultiset",
+      "SytHookConjectureRefutation.hookWordK8B",
+      "SytHookConjectureRefutation.hookWordK8A",
+      "SytHookConjectureRefutation.hookK8TableauB",
+      "SytHookConjectureRefutation.hookK8TableauA",
+      "SytHookConjectureRefutation.thueMorseB",
+      "SytHookConjectureRefutation.thueMorsePair",
+      "SytHookConjectureRefutation.thueMorseA",
+      "SytHookConjectureRefutation.prefixTableau",
+      "SytHookConjectureRefutation.k3CounterTableauB",
+      "SytHookConjectureRefutation.k3CounterTableauA",
+      "SytHookConjectureRefutation.k4CounterTableauB",
+      "SytHookConjectureRefutation.k4CounterTableauA"
+    ],
+    "domain_model_surface": [
+      "SytHookConjectureRefutation.EqualMinorSets",
+      "SytHookConjectureRefutation.IsKMinor",
+      "SytHookConjectureRefutation.deleteEntry",
+      "SytHookConjectureRefutation.decIfGt",
+      "SytHookConjectureRefutation.totalCells",
+      "SytHookConjectureRefutation.shape",
+      "SytHookConjectureRefutation.Tableau",
+      "SytHookConjectureRefutation.diagramSize",
+      "SytHookConjectureRefutation.slideLoop",
+      "SytHookConjectureRefutation.setCell",
+      "SytHookConjectureRefutation.listSet",
+      "SytHookConjectureRefutation.entryAt",
+      "SytHookConjectureRefutation.listGetOpt",
+      "SytHookConjectureRefutation.removeRowLast",
+      "SytHookConjectureRefutation.listDropLast",
+      "SytHookConjectureRefutation.findEntry",
+      "SytHookConjectureRefutation.findEntryAux",
+      "SytHookConjectureRefutation.findInRow",
+      "SytHookConjectureRefutation.removeMax",
+      "SytHookConjectureRefutation.IsSYT",
+      "SytHookConjectureRefutation.IsYoungDiagram",
+      "SytHookConjectureRefutation.EqualMinorMultisets",
+      "SytHookConjectureRefutation.minorCount",
+      "SytHookConjectureRefutation.sumRange",
+      "SytHookConjectureRefutation.InDiagramsAfterK",
+      "SytHookConjectureRefutation.Subdiagram",
+      "SytHookConjectureRefutation.shapeRowLen",
+      "SytHookConjectureRefutation.rectSize",
+      "SytHookConjectureRefutation.IsAmbiguousTriple",
+      "SytHookConjectureRefutation.addCellToDiagram",
+      "SytHookConjectureRefutation.IsAddableCell",
+      "SytHookConjectureRefutation.addCellToRow",
+      "SytHookConjectureRefutation.InjectiveMinorSet",
+      "SytHookConjectureRefutation.topPartFrom",
+      "SytHookConjectureRefutation.collectMarkedCells",
+      "SytHookConjectureRefutation.TopState",
+      "SytHookConjectureRefutation.InTopQ",
+      "SytHookConjectureRefutation.topReachCutList",
+      "SytHookConjectureRefutation.topStepsList",
+      "SytHookConjectureRefutation.topSteps1",
+      "SytHookConjectureRefutation.diagramCellsAux",
+      "SytHookConjectureRefutation.rowCells",
+      "SytHookConjectureRefutation.unmarkedOCSteps",
+      "SytHookConjectureRefutation.topSlideLoop",
+      "SytHookConjectureRefutation.replaceCell",
+      "SytHookConjectureRefutation.indexOfCell",
+      "SytHookConjectureRefutation.decDiagramRow",
+      "SytHookConjectureRefutation.isUnmarkedOC",
+      "SytHookConjectureRefutation.isUnmarkedCell",
+      "SytHookConjectureRefutation.memCell",
+      "SytHookConjectureRefutation.markedDeletionSteps",
+      "SytHookConjectureRefutation.eraseAt",
+      "SytHookConjectureRefutation.dedupTopStates",
+      "SytHookConjectureRefutation.memTopState",
+      "SytHookConjectureRefutation.beqTopState",
+      "SytHookConjectureRefutation.cutTopState",
+      "SytHookConjectureRefutation.ballotDelete",
+      "SytHookConjectureRefutation.flipFirstNeg",
+      "SytHookConjectureRefutation.RowDir",
+      "SytHookConjectureRefutation.ballotTableau",
+      "SytHookConjectureRefutation.ballotTableauAux",
+      "SytHookConjectureRefutation.IsTwoRowSYT",
+      "SytHookConjectureRefutation.IsBallot",
+      "SytHookConjectureRefutation.IsBallotFrom",
+      "SytHookConjectureRefutation.InjectiveTwoRowMinorSet",
+      "SytHookConjectureRefutation.InThm4Set",
+      "SytHookConjectureRefutation.blockWord",
+      "SytHookConjectureRefutation.HookDir",
+      "SytHookConjectureRefutation.subseqCount",
       "SytHookConjectureRefutation.subsetMinorCount",
       "SytHookConjectureRefutation.subsetMinorCountAux",
       "SytHookConjectureRefutation.weightedFirstSum",
@@ -5878,6 +5999,21 @@
       },
       {
         "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SytHookConjectureRefutation.IsBallot",
+          "SytHookConjectureRefutation.RowDir",
+          "SytHookConjectureRefutation.RowDir.T",
+          "SytHookConjectureRefutation.RowDir.B"
+        ],
+        "name": "SytHookConjectureRefutationSanity.sanity_IsBallot_pos",
+        "statement": "SytHookConjectureRefutation.IsBallot [SytHookConjectureRefutation.RowDir.T, SytHookConjectureRefutation.RowDir.B]"
+      },
+      {
+        "axioms": [
           "propext",
           "Classical.choice",
           "Quot.sound"
@@ -6090,17 +6226,6 @@
         "bad_axioms": [],
         "class": "affirmative",
         "constants": [
-          "SytHookConjectureRefutation.Tableau",
-          "SytHookConjectureRefutationSanity.tab4B"
-        ],
-        "name": "SytHookConjectureRefutationSanity.tab4B.eq_1",
-        "statement": "SytHookConjectureRefutationSanity.tab4B = [[1, 3], [2, 4]]"
-      },
-      {
-        "axioms": [],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
           "SytHookConjectureRefutation.replaceCell"
         ],
         "name": "SytHookConjectureRefutationSanity.sanity_replaceCell_pos",
@@ -6117,6 +6242,16 @@
         ],
         "name": "SytHookConjectureRefutationSanity.sanity_prefixTableau_pos",
         "statement": "SytHookConjectureRefutation.prefixTableau 3 SytHookConjectureRefutationSanity.tab4A = [[1, 2], [3]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SytHookConjectureRefutation.diagramSize"
+        ],
+        "name": "SytHookConjectureRefutationSanity.sanity_diagramSize_pos",
+        "statement": "SytHookConjectureRefutation.diagramSize [4, 3, 1] = 8"
       },
       {
         "axioms": [],
@@ -6270,6 +6405,19 @@
         ],
         "name": "SytHookConjectureRefutationSanity.sanity_InjectiveMinorSet_pos",
         "statement": "SytHookConjectureRefutation.InjectiveMinorSet 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SytHookConjectureRefutation.IsAddableCell"
+        ],
+        "name": "SytHookConjectureRefutationSanity.sanity_IsAddableCell_pos",
+        "statement": "SytHookConjectureRefutation.IsAddableCell [1] 0 1"
       },
       {
         "axioms": [
@@ -6498,17 +6646,6 @@
         ],
         "name": "SytHookConjectureRefutationSanity.sanity_unmarkedOCSteps_pos",
         "statement": "SytHookConjectureRefutation.unmarkedOCSteps { lam := [2], marked := [(0, 1)] } [(0, 0), (0, 1)] = [{ lam := [1], marked := [(0, 0)] }]"
-      },
-      {
-        "axioms": [],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "SytHookConjectureRefutation.Tableau",
-          "SytHookConjectureRefutationSanity.tabBadShape"
-        ],
-        "name": "SytHookConjectureRefutationSanity.tabBadShape.eq_1",
-        "statement": "SytHookConjectureRefutationSanity.tabBadShape = [[1], [2, 3]]"
       },
       {
         "axioms": [],
@@ -6847,17 +6984,6 @@
         ],
         "name": "SytHookConjectureRefutationSanity.sanity_IsYoungDiagram_neg",
         "statement": "¬SytHookConjectureRefutation.IsYoungDiagram [1, 2]"
-      },
-      {
-        "axioms": [],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "SytHookConjectureRefutation.Tableau",
-          "SytHookConjectureRefutationSanity.tab4A"
-        ],
-        "name": "SytHookConjectureRefutationSanity.tab4A.eq_1",
-        "statement": "SytHookConjectureRefutationSanity.tab4A = [[1, 2], [3, 4]]"
       },
       {
         "axioms": [
@@ -7352,6 +7478,180 @@
         "name": "SytHookConjectureRefutationSanity.sanity_InDiagramsAfterK_pos",
         "statement": "SytHookConjectureRefutation.InDiagramsAfterK 1 [2] [1]"
       }
-    ]
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "SytHookConjectureRefutationSanity.sanity_EqualMinorMultisets_pos",
+        "SytHookConjectureRefutationSanity.sanity_EqualSubsetMultisets_pos",
+        "SytHookConjectureRefutationSanity.sanity_InDiagramsAfterK_pos",
+        "SytHookConjectureRefutationSanity.sanity_InThm4Set_pos",
+        "SytHookConjectureRefutationSanity.sanity_InTopQ_pos",
+        "SytHookConjectureRefutationSanity.sanity_InjectiveMinorMultiset_pos",
+        "SytHookConjectureRefutationSanity.sanity_InjectiveMinorSet_pos",
+        "SytHookConjectureRefutationSanity.sanity_InjectiveTwoRowMinorSet_pos",
+        "SytHookConjectureRefutationSanity.sanity_IsAddableCell_pos",
+        "SytHookConjectureRefutationSanity.sanity_IsAmbiguousTriple_pos",
+        "SytHookConjectureRefutationSanity.sanity_IsBallotFrom_pos",
+        "SytHookConjectureRefutationSanity.sanity_IsBallot_pos",
+        "SytHookConjectureRefutationSanity.sanity_IsKMinor_pos",
+        "SytHookConjectureRefutationSanity.sanity_IsSYT_pos",
+        "SytHookConjectureRefutationSanity.sanity_IsTwoRowSYT_pos",
+        "SytHookConjectureRefutationSanity.sanity_IsYoungDiagram_pos",
+        "SytHookConjectureRefutationSanity.sanity_SameSDeck_pos",
+        "SytHookConjectureRefutationSanity.sanity_Subdiagram_pos",
+        "SytHookConjectureRefutationSanity.sanity_addCellToDiagram_pos",
+        "SytHookConjectureRefutationSanity.sanity_addCellToRow_pos",
+        "SytHookConjectureRefutationSanity.sanity_ballotTableauAux_pos",
+        "SytHookConjectureRefutationSanity.sanity_ballot_pos",
+        "SytHookConjectureRefutationSanity.sanity_beqTopState_pos",
+        "SytHookConjectureRefutationSanity.sanity_blockWord_pos",
+        "SytHookConjectureRefutationSanity.sanity_collectMarkedCells_pos",
+        "SytHookConjectureRefutationSanity.sanity_cutTopState_pos",
+        "SytHookConjectureRefutationSanity.sanity_decDiagramRow_pos",
+        "SytHookConjectureRefutationSanity.sanity_decIfGt_pos",
+        "SytHookConjectureRefutationSanity.sanity_dedupTopStates_pos",
+        "SytHookConjectureRefutationSanity.sanity_deleteEntry_tab4A_1",
+        "SytHookConjectureRefutationSanity.sanity_deleteEntry_tab4A_4",
+        "SytHookConjectureRefutationSanity.sanity_diagramCellsAux_pos",
+        "SytHookConjectureRefutationSanity.sanity_diagramSize_pos",
+        "SytHookConjectureRefutationSanity.sanity_entryAt_pos",
+        "SytHookConjectureRefutationSanity.sanity_eraseAt_pos",
+        "SytHookConjectureRefutationSanity.sanity_findEntryAux_pos",
+        "SytHookConjectureRefutationSanity.sanity_findEntry_pos",
+        "SytHookConjectureRefutationSanity.sanity_findInRow_pos",
+        "SytHookConjectureRefutationSanity.sanity_flipFirstNeg_pos",
+        "SytHookConjectureRefutationSanity.sanity_hookK8_F_values",
+        "SytHookConjectureRefutationSanity.sanity_hookK8_matches_word",
+        "SytHookConjectureRefutationSanity.sanity_hookTableauAux_pos",
+        "SytHookConjectureRefutationSanity.sanity_indexOfCell_pos",
+        "SytHookConjectureRefutationSanity.sanity_isUnmarkedCell_pos",
+        "SytHookConjectureRefutationSanity.sanity_isUnmarkedOC_pos",
+        "SytHookConjectureRefutationSanity.sanity_k3CounterTableauA_pos",
+        "SytHookConjectureRefutationSanity.sanity_k3CounterTableauB_pos",
+        "SytHookConjectureRefutationSanity.sanity_k4CounterTableauA_pos",
+        "SytHookConjectureRefutationSanity.sanity_k4CounterTableauB_pos",
+        "SytHookConjectureRefutationSanity.sanity_listDropLast_pos",
+        "SytHookConjectureRefutationSanity.sanity_listGetOpt_pos",
+        "SytHookConjectureRefutationSanity.sanity_listSet_pos",
+        "SytHookConjectureRefutationSanity.sanity_markedDeletionSteps_pos",
+        "SytHookConjectureRefutationSanity.sanity_memCell_pos",
+        "SytHookConjectureRefutationSanity.sanity_memTopState_pos",
+        "SytHookConjectureRefutationSanity.sanity_minorCount_tab4A_132",
+        "SytHookConjectureRefutationSanity.sanity_minorCount_tab4B_132",
+        "SytHookConjectureRefutationSanity.sanity_natFact_pos",
+        "SytHookConjectureRefutationSanity.sanity_prefixTableau_pos",
+        "SytHookConjectureRefutationSanity.sanity_rectSize_pos",
+        "SytHookConjectureRefutationSanity.sanity_removeRowLast_pos",
+        "SytHookConjectureRefutationSanity.sanity_replaceCell_pos",
+        "SytHookConjectureRefutationSanity.sanity_rowCells_pos",
+        "SytHookConjectureRefutationSanity.sanity_setCell_pos",
+        "SytHookConjectureRefutationSanity.sanity_shapeRowLen_pos",
+        "SytHookConjectureRefutationSanity.sanity_shape_pos",
+        "SytHookConjectureRefutationSanity.sanity_slideLoop_pos",
+        "SytHookConjectureRefutationSanity.sanity_subseqCount_pos",
+        "SytHookConjectureRefutationSanity.sanity_subsetMinorCountAux_pos",
+        "SytHookConjectureRefutationSanity.sanity_subsetMinorCount_pos",
+        "SytHookConjectureRefutationSanity.sanity_sumRange_pos",
+        "SytHookConjectureRefutationSanity.sanity_tab4A_tab4B_equal_M1",
+        "SytHookConjectureRefutationSanity.sanity_thueMorsePair_pos",
+        "SytHookConjectureRefutationSanity.sanity_thueMorse_len_diff",
+        "SytHookConjectureRefutationSanity.sanity_topPart_pos",
+        "SytHookConjectureRefutationSanity.sanity_topReachCutList_pos",
+        "SytHookConjectureRefutationSanity.sanity_topSlideLoop_pos",
+        "SytHookConjectureRefutationSanity.sanity_topSteps1_pos",
+        "SytHookConjectureRefutationSanity.sanity_topStepsList_pos",
+        "SytHookConjectureRefutationSanity.sanity_totalCells_pos",
+        "SytHookConjectureRefutationSanity.sanity_unmarkedOCSteps_pos",
+        "SytHookConjectureRefutationSanity.sanity_weightedFirstSumAux_pos"
+      ],
+      "negative": [
+        "SytHookConjectureRefutationSanity.sanity_EqualMinorMultisets_neg",
+        "SytHookConjectureRefutationSanity.sanity_EqualMinorSets_neg",
+        "SytHookConjectureRefutationSanity.sanity_EqualSubsetMultisets_neg",
+        "SytHookConjectureRefutationSanity.sanity_InDiagramsAfterK_neg",
+        "SytHookConjectureRefutationSanity.sanity_InThm4Set_neg",
+        "SytHookConjectureRefutationSanity.sanity_InTopQ_neg",
+        "SytHookConjectureRefutationSanity.sanity_InjectiveMinorMultiset_neg",
+        "SytHookConjectureRefutationSanity.sanity_InjectiveTwoRowMinorSet_neg",
+        "SytHookConjectureRefutationSanity.sanity_IsAddableCell_neg",
+        "SytHookConjectureRefutationSanity.sanity_IsAmbiguousTriple_neg",
+        "SytHookConjectureRefutationSanity.sanity_IsBallotFrom_neg",
+        "SytHookConjectureRefutationSanity.sanity_IsKMinor_neg",
+        "SytHookConjectureRefutationSanity.sanity_IsSYT_neg_order",
+        "SytHookConjectureRefutationSanity.sanity_IsSYT_neg_shape",
+        "SytHookConjectureRefutationSanity.sanity_IsTwoRowSYT_neg",
+        "SytHookConjectureRefutationSanity.sanity_IsYoungDiagram_neg",
+        "SytHookConjectureRefutationSanity.sanity_SameSDeck_neg",
+        "SytHookConjectureRefutationSanity.sanity_Subdiagram_neg",
+        "SytHookConjectureRefutationSanity.sanity_addCellToDiagram_neg",
+        "SytHookConjectureRefutationSanity.sanity_addCellToRow_neg",
+        "SytHookConjectureRefutationSanity.sanity_ballotDelete_neg",
+        "SytHookConjectureRefutationSanity.sanity_ballotTableauAux_neg",
+        "SytHookConjectureRefutationSanity.sanity_ballotTableau_neg",
+        "SytHookConjectureRefutationSanity.sanity_ballot_neg",
+        "SytHookConjectureRefutationSanity.sanity_beqTopState_neg",
+        "SytHookConjectureRefutationSanity.sanity_blockWord_neg",
+        "SytHookConjectureRefutationSanity.sanity_collectMarkedCells_neg",
+        "SytHookConjectureRefutationSanity.sanity_cutTopState_neg",
+        "SytHookConjectureRefutationSanity.sanity_decDiagramRow_neg",
+        "SytHookConjectureRefutationSanity.sanity_decIfGt_neg",
+        "SytHookConjectureRefutationSanity.sanity_dedupTopStates_neg",
+        "SytHookConjectureRefutationSanity.sanity_deleteEntry_neg",
+        "SytHookConjectureRefutationSanity.sanity_diagramCellsAux_neg",
+        "SytHookConjectureRefutationSanity.sanity_diagramSize_neg",
+        "SytHookConjectureRefutationSanity.sanity_entryAt_neg",
+        "SytHookConjectureRefutationSanity.sanity_eraseAt_neg",
+        "SytHookConjectureRefutationSanity.sanity_findEntryAux_neg",
+        "SytHookConjectureRefutationSanity.sanity_findEntry_neg",
+        "SytHookConjectureRefutationSanity.sanity_findInRow_neg",
+        "SytHookConjectureRefutationSanity.sanity_flipFirstNeg_neg",
+        "SytHookConjectureRefutationSanity.sanity_hookK8TableauA_neg",
+        "SytHookConjectureRefutationSanity.sanity_hookK8TableauB_neg",
+        "SytHookConjectureRefutationSanity.sanity_hookK8_F_diff_len4",
+        "SytHookConjectureRefutationSanity.sanity_hookTableauAux_neg",
+        "SytHookConjectureRefutationSanity.sanity_hookTableau_neg",
+        "SytHookConjectureRefutationSanity.sanity_indexOfCell_neg",
+        "SytHookConjectureRefutationSanity.sanity_isUnmarkedCell_neg",
+        "SytHookConjectureRefutationSanity.sanity_isUnmarkedOC_neg",
+        "SytHookConjectureRefutationSanity.sanity_k3CounterTableauA_neg",
+        "SytHookConjectureRefutationSanity.sanity_k3CounterTableauB_neg",
+        "SytHookConjectureRefutationSanity.sanity_k4CounterTableauA_neg",
+        "SytHookConjectureRefutationSanity.sanity_k4CounterTableauB_neg",
+        "SytHookConjectureRefutationSanity.sanity_listDropLast_neg",
+        "SytHookConjectureRefutationSanity.sanity_listGetOpt_neg",
+        "SytHookConjectureRefutationSanity.sanity_listSet_neg",
+        "SytHookConjectureRefutationSanity.sanity_markedDeletionSteps_neg",
+        "SytHookConjectureRefutationSanity.sanity_memCell_neg",
+        "SytHookConjectureRefutationSanity.sanity_memTopState_neg",
+        "SytHookConjectureRefutationSanity.sanity_minorCount_neg",
+        "SytHookConjectureRefutationSanity.sanity_natFact_neg",
+        "SytHookConjectureRefutationSanity.sanity_not_injective_M1_4",
+        "SytHookConjectureRefutationSanity.sanity_prefixTableau_neg",
+        "SytHookConjectureRefutationSanity.sanity_rectSize_neg",
+        "SytHookConjectureRefutationSanity.sanity_removeMax_neg",
+        "SytHookConjectureRefutationSanity.sanity_removeRowLast_neg",
+        "SytHookConjectureRefutationSanity.sanity_replaceCell_neg",
+        "SytHookConjectureRefutationSanity.sanity_rowCells_neg",
+        "SytHookConjectureRefutationSanity.sanity_setCell_neg",
+        "SytHookConjectureRefutationSanity.sanity_shapeRowLen_neg",
+        "SytHookConjectureRefutationSanity.sanity_shape_neg",
+        "SytHookConjectureRefutationSanity.sanity_slideLoop_neg",
+        "SytHookConjectureRefutationSanity.sanity_subseqCount_neg",
+        "SytHookConjectureRefutationSanity.sanity_subsetMinorCountAux_neg",
+        "SytHookConjectureRefutationSanity.sanity_subsetMinorCount_neg",
+        "SytHookConjectureRefutationSanity.sanity_sumRange_neg",
+        "SytHookConjectureRefutationSanity.sanity_thueMorseA_neg",
+        "SytHookConjectureRefutationSanity.sanity_thueMorseB_neg",
+        "SytHookConjectureRefutationSanity.sanity_thueMorsePair_neg",
+        "SytHookConjectureRefutationSanity.sanity_topPart_neg",
+        "SytHookConjectureRefutationSanity.sanity_topReachCutList_neg",
+        "SytHookConjectureRefutationSanity.sanity_topSlideLoop_neg",
+        "SytHookConjectureRefutationSanity.sanity_topSteps1_neg",
+        "SytHookConjectureRefutationSanity.sanity_topStepsList_neg",
+        "SytHookConjectureRefutationSanity.sanity_totalCells_neg",
+        "SytHookConjectureRefutationSanity.sanity_unmarkedOCSteps_neg",
+        "SytHookConjectureRefutationSanity.sanity_weightedFirstSumAux_neg"
+      ]
+    }
   }
 }

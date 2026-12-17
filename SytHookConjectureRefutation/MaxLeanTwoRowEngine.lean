@@ -10,6 +10,7 @@ public import SytHookConjectureRefutation.Basic
 public import SytHookConjectureRefutation.Hooks
 public import SytHookConjectureRefutation.TwoRow
 public import SytHookConjectureRefutation.TopPart
+import SytHookConjectureRefutation.MaxLeanSYTWord -- build-order serialization (prevents runner OOM)
 
 /-!
 # Pure-Kernel Two-Row `LTrie` Engine and Exact Thresholds `N_2(2)`, `N_2(3)`, `N_2(4)`

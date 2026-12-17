@@ -64,8 +64,9 @@ theorem theorem_tworow_thresholds_k2_to_k6 :
    twoRow_k5_threshold, twoRow_k6_threshold⟩
 
 /-- Combined unconditional pure-kernel exact multiset thresholds `mM_2, mM_3, mM_4`
-plus the sharp non-injectivity lower bound `¬ InjectiveMinorMultiset k n` for all
-`2 ≤ k ≤ 6` and `2 ≤ n ≤ k + 3`. -/
+plus the non-injectivity lower bound `¬ InjectiveMinorMultiset k n` for all
+`2 ≤ k ≤ 6` and `2 ≤ n ≤ k + 3` (sharpness is proved in Lean for `k = 2, 3, 4`;
+upper thresholds for `k = 5, 6` remain external computations). -/
 theorem theorem_multiset_k2_to_k4_and_all_lower_bounds :
     (∀ k n, 2 ≤ k → k ≤ 6 → 2 ≤ n → n ≤ k + 3 → ¬ InjectiveMinorMultiset k n) ∧
     (∀ n, 2 ≤ n → (InjectiveMinorMultiset 2 n ↔ 6 ≤ n)) ∧

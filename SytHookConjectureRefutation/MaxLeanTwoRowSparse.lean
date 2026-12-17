@@ -7,6 +7,7 @@ module
 
 public import SytHookConjectureRefutation.MaxLeanTwoRowEngine
 public import SytHookConjectureRefutation.MaxLeanTopEngine
+import SytHookConjectureRefutation.MaxLeanTwoRowK5 -- build-order serialization (prevents runner OOM)
 
 /-!
 # Pure-Kernel Sparse `LTrie` Lifting Engine for Two-Row Thresholds (`N_2(6) = 18`, `N_2(7) = 21`, ...)

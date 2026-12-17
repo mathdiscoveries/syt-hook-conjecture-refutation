@@ -6,6 +6,7 @@ Authors: Tyler B. Hughes
 module
 
 public import SytHookConjectureRefutation.MaxLeanSYTEngine
+import SytHookConjectureRefutation.MaxLeanK3Triples -- build-order serialization (prevents runner OOM)
 
 /-!
 # Pure-Kernel `SYTTrie` Bottom-Up Bitmask DP Engine for General `YT(n)`

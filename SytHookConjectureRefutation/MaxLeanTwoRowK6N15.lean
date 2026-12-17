@@ -7,6 +7,7 @@ module
 
 public import SytHookConjectureRefutation.MaxLeanTwoRowMasked
 public import SytHookConjectureRefutation.MaxLeanTwoRowK6Data
+import SytHookConjectureRefutation.MaxLeanTwoRowK6N14 -- build-order serialization to cap CI peak RSS
 
 @[expose] public section
 

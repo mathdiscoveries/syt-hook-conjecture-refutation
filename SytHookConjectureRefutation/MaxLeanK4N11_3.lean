@@ -6,6 +6,7 @@ Authors: Tyler B. Hughes
 module
 
 public import SytHookConjectureRefutation.MaxLeanK4Data
+import SytHookConjectureRefutation.MaxLeanK4N11_2 -- build-order serialization to cap CI peak RSS
 
 @[expose] public section
 

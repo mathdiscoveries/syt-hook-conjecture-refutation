@@ -6,6 +6,7 @@ Authors: Tyler B. Hughes
 module
 
 public import SytHookConjectureRefutation.MaxLeanTwoRowBalanced
+import SytHookConjectureRefutation.MaxLeanTwoRowK6Data -- build-order serialization (prevents runner OOM)
 
 /-!
 # Pure-Kernel Masked Sparse `LTrie` Engine (`BMask` + `buildNextMasked`)

@@ -6,6 +6,7 @@ Authors: Tyler B. Hughes
 module
 
 public import SytHookConjectureRefutation.MaxLeanTwoRowEngine
+import SytHookConjectureRefutation.MaxLeanMultiset -- build-order serialization (prevents runner OOM)
 
 /-!
 # Exact Two-Row Threshold `N_2(5) = 15` (Pure-Kernel `LTrie` DP)

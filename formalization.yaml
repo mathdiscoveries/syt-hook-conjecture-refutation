@@ -98,7 +98,7 @@ sources:
     type: other
     location: "https://oeis.org/A335892"
     relationship: background
-    note: "Provides minimal equal-s-deck binary word pairs for s = 4 (length 12), s = 5 (length 16), and s = 6 (length 30) verified directly inside the Lean 4 kernel in theorem5_refute_conjecture_7_2 and theorem6_no_additive_multiset_bound; read in full."
+    note: "Lists the smallest lengths 12, 16, and 30 at which two distinct binary words share the same s-deck for s = 4, 5, and 6; minimality of these lengths rests on OEIS A335892 (with S(6) = 30 proved computationally by Chrisnata et al.), not on Lean. The Lean 4 kernel verifies that the displayed witness pairs of those lengths share equal s-decks, and the resulting tableau collisions, in theorem5_refute_conjecture_7_2 and theorem6_no_additive_multiset_bound, without ruling out shorter word pairs; read in full."
   - title: "Young tableau reconstruction from minors: Refuting Conjecture 7.1 and establishing four sharp thresholds"
     authors:
       - "Yiheng Fang"

@@ -8,6 +8,7 @@ module
 public import SytHookConjectureRefutation.MaxLeanK4TriplesA
 public import SytHookConjectureRefutation.MaxLeanK4TriplesB
 public import SytHookConjectureRefutation.MaxLeanK4TriplesC
+import SytHookConjectureRefutation.MaxLeanK4N13 -- build-order serialization (prevents runner OOM)
 
 @[expose] public section
 

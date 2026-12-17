@@ -8,6 +8,7 @@ module
 public import SytHookConjectureRefutation.MaxLeanTwoRowK6TriplesA
 public import SytHookConjectureRefutation.MaxLeanTwoRowK6TriplesB
 public import SytHookConjectureRefutation.MaxLeanTwoRowK6TriplesC
+import SytHookConjectureRefutation.MaxLeanTwoRowK6N18 -- build-order serialization (prevents runner OOM)
 
 /-!
 # Direct Pure-Kernel Two-Row Ambiguous-Triple Separation for `k = 6` (`n = 15, 16, 17, 18`)

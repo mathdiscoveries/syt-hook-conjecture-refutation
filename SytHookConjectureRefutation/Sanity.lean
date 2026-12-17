@@ -244,6 +244,9 @@ theorem sanity_ballot_pos :
 theorem sanity_ballot_neg : ¬ IsBallot [RowDir.T, RowDir.B, RowDir.B] := by
   simp [IsBallot, IsBallotFrom]
 
+theorem sanity_IsBallot_pos : IsBallot [RowDir.T, RowDir.B] := by
+  simp [IsBallot, IsBallotFrom]
+
 -- 10. TopPart operator & rectSize
 theorem sanity_rectSize_pos : rectSize 2 3 = 12 := rfl
 theorem sanity_rectSize_neg : rectSize 2 3 ≠ 10 := by decide
@@ -264,6 +267,7 @@ theorem sanity_eraseAt_neg : eraseAt [1, 2, 3] 1 ≠ [1, 2] := by decide
 theorem sanity_shape_neg : shape tab4A ≠ [3, 1] := by decide
 theorem sanity_shapeRowLen_pos : shapeRowLen [4, 3, 1] 1 = 3 := rfl
 theorem sanity_shapeRowLen_neg : shapeRowLen [4, 3, 1] 1 ≠ 4 := by decide
+theorem sanity_diagramSize_pos : diagramSize [4, 3, 1] = 8 := rfl
 theorem sanity_diagramSize_neg : diagramSize [4, 3, 1] ≠ 7 := by decide
 theorem sanity_totalCells_pos : totalCells tab4A = 4 := rfl
 theorem sanity_totalCells_neg : totalCells tab4A ≠ 3 := by decide
@@ -414,6 +418,9 @@ theorem sanity_InDiagramsAfterK_pos : InDiagramsAfterK 1 [2] [1] :=
 
 theorem sanity_InDiagramsAfterK_neg : ¬ InDiagramsAfterK 1 [2] [2] := by
   intro h; have := h.2; simp [diagramSize] at this
+
+theorem sanity_IsAddableCell_pos : IsAddableCell [1] 0 1 :=
+  ⟨by simp [IsYoungDiagram], rfl, fun r' hr' => by omega⟩
 
 theorem sanity_IsAddableCell_neg : ¬ IsAddableCell [2, 1] 1 0 := by
   intro h; have := h.2.1; simp [shapeRowLen] at this
