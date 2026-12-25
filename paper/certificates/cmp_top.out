@@ -1,0 +1,108 @@
+k=2 n= 4 triples=3/3 closed=- equal=6/6 SAME
+k=2 n= 5 triples=2/2 closed=3:2 equal=4/4 SAME
+k=2 n= 6 triples=0/0 closed=- equal=0/0 SAME
+k=2 n= 7 triples=1/1 closed=3:6 equal=0/0 SAME
+k=2 n= 8 triples=0/0 closed=- equal=0/0 SAME
+k=3 n= 5 triples=7/7 closed=- equal=20/20 SAME
+k=3 n= 6 triples=7/7 closed=4:6 equal=30/30 SAME
+k=3 n= 7 triples=3/3 closed=4:6;5:14 equal=12/12 SAME
+k=3 n= 8 triples=4/4 closed=4:30;5:10;6:8 equal=4/4 SAME
+k=3 n= 9 triples=0/0 closed=- equal=0/0 SAME
+k=3 n=10 triples=2/2 closed=4:28;5:6;6:4 equal=0/0 SAME
+k=3 n=11 triples=0/0 closed=- equal=0/0 SAME
+k=3 n=12 triples=0/0 closed=- equal=0/0 SAME
+k=3 n=13 triples=0/0 closed=- equal=0/0 SAME
+k=3 n=14 triples=1/1 closed=4:22 equal=0/0 SAME
+k=3 n=15 triples=0/0 closed=- equal=0/0 SAME
+k=4 n= 6 triples=15/15 closed=- equal=72/72 SAME
+k=4 n= 7 triples=16/16 closed=5:10 equal=174/174 SAME
+k=4 n= 8 triples=11/11 closed=5:38;6:108 equal=128/128 SAME
+k=4 n= 9 triples=13/13 closed=5:208;6:66;7:44 equal=88/88 SAME
+k=4 n=10 triples=4/4 closed=5:54;6:52;7:22;8:14 equal=0/0 SAME
+k=4 n=11 triples=7/7 closed=5:298;6:50;7:52 equal=0/0 SAME
+k=4 n=12 triples=2/2 closed=5:86;6:14 equal=0/0 SAME
+k=4 n=13 triples=2/2 closed=5:72;6:22 equal=0/0 SAME
+k=4 n=14 triples=1/1 closed=5:56 equal=0/0 SAME
+k=4 n=15 triples=4/4 closed=5:334 equal=0/0 SAME
+k=4 n=16 triples=0/0 closed=- equal=0/0 SAME
+k=4 n=17 triples=0/0 closed=- equal=0/0 SAME
+k=4 n=18 triples=2/2 closed=5:128 equal=0/0 SAME
+k=4 n=19 triples=0/0 closed=- equal=0/0 SAME
+k=4 n=20 triples=0/0 closed=- equal=0/0 SAME
+k=4 n=21 triples=0/0 closed=- equal=0/0 SAME
+k=4 n=22 triples=0/0 closed=- equal=0/0 SAME
+k=4 n=23 triples=1/1 closed=5:72 equal=0/0 SAME
+k=4 n=24 triples=0/0 closed=- equal=0/0 SAME
+k=5 n= 7 triples=26/26 closed=- equal=250/250 SAME
+k=5 n= 8 triples=33/33 closed=6:14 equal=750/750 SAME
+k=5 n= 9 triples=26/26 closed=6:132;7:472 equal=982/982 SAME
+k=5 n=10 triples=31/31 closed=6:902;7:584;8:350 equal=830/830 SAME
+k=5 n=11 triples=11/11 closed=6:462;7:550;8:208;9:180 equal=158/158 SAME
+k=5 n=12 triples=19/19 closed=6:2024;7:496;8:500;9:118;10:58 equal=24/24 SAME
+k=5 n=13 triples=8/8 closed=6:868;7:258;8:96;9:42 equal=0/0 SAME
+k=5 n=14 triples=7/7 closed=6:794;7:410;8:134 equal=0/0 SAME
+k=5 n=15 triples=4/4 closed=6:826;7:138 equal=0/0 SAME
+k=5 n=16 triples=11/11 closed=6:3148;7:276;8:14 equal=0/0 SAME
+k=5 n=17 triples=0/0 closed=- equal=0/0 SAME
+k=5 n=18 triples=4/4 closed=6:606;7:138;8:16 equal=0/0 SAME
+k=5 n=19 triples=4/4 closed=6:1664 equal=0/0 SAME
+k=5 n=20 triples=0/0 closed=- equal=0/0 SAME
+k=5 n=21 triples=0/0 closed=- equal=0/0 SAME
+k=5 n=22 triples=2/2 closed=6:336;7:160 equal=0/0 SAME
+k=5 n=23 triples=1/1 closed=6:224 equal=0/0 SAME
+k=5 n=24 triples=2/2 closed=6:1070 equal=0/0 SAME
+k=5 n=25 triples=0/0 closed=- equal=0/0 SAME
+k=5 n=26 triples=0/0 closed=- equal=0/0 SAME
+k=5 n=27 triples=0/0 closed=- equal=0/0 SAME
+k=5 n=28 triples=2/2 closed=6:468 equal=0/0 SAME
+k=5 n=29 triples=0/0 closed=- equal=0/0 SAME
+k=5 n=30 triples=0/0 closed=- equal=0/0 SAME
+k=5 n=31 triples=0/0 closed=- equal=0/0 SAME
+k=5 n=32 triples=0/0 closed=- equal=0/0 SAME
+k=5 n=33 triples=0/0 closed=- equal=0/0 SAME
+k=5 n=34 triples=1/1 closed=6:244 equal=0/0 SAME
+k=5 n=35 triples=0/0 closed=- equal=0/0 SAME
+k=6 n= 8 triples=45/45 closed=- equal=900/900 SAME
+k=6 n= 9 triples=57/57 closed=7:18 equal=3038/3038 SAME
+k=6 n=10 triples=55/55 closed=7:354;8:1434 equal=6414/6414 SAME
+k=6 n=11 triples=61/61 closed=7:3380;8:3740;9:2668 equal=6530/6530 SAME
+k=6 n=12 triples=32/32 closed=7:3144;8:5594;9:1738;10:1448 equal=2240/2240 SAME
+k=6 n=13 triples=45/45 closed=7:12848;8:4130;9:3856;10:1408;11:822 equal=816/816 SAME
+k=6 n=14 triples=23/23 closed=7:7342;8:3228;9:1020;10:666;11:88;12:42 equal=10/10 SAME
+k=6 n=15 triples=21/21 closed=7:10250;8:3674;9:1456;10:162;11:42 equal=0/0 SAME
+k=6 n=16 triples=13/13 closed=7:7954;8:2222;9:274;10:42 equal=0/0 SAME
+k=6 n=17 triples=28/28 closed=7:28590;8:3264;9:168 equal=0/0 SAME
+k=6 n=18 triples=4/4 closed=7:1294;8:1300;9:56 equal=0/0 SAME
+k=6 n=19 triples=10/10 closed=7:8336;8:1788;9:210 equal=0/0 SAME
+k=6 n=20 triples=13/13 closed=7:20872;8:118 equal=0/0 SAME
+k=6 n=21 triples=4/4 closed=7:2298 equal=0/0 SAME
+k=6 n=22 triples=2/2 closed=7:990;8:482 equal=0/0 SAME
+k=6 n=23 triples=7/7 closed=7:6858;8:1864 equal=0/0 SAME
+k=6 n=24 triples=2/2 closed=7:3602 equal=0/0 SAME
+k=6 n=25 triples=7/7 closed=7:15652 equal=0/0 SAME
+k=6 n=26 triples=2/2 closed=7:1012;8:502 equal=0/0 SAME
+k=6 n=27 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=28 triples=2/2 closed=7:1526 equal=0/0 SAME
+k=6 n=29 triples=6/6 closed=7:9706 equal=0/0 SAME
+k=6 n=30 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=31 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=32 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=33 triples=2/2 closed=7:1550 equal=0/0 SAME
+k=6 n=34 triples=1/1 closed=7:822 equal=0/0 SAME
+k=6 n=35 triples=2/2 closed=7:4430 equal=0/0 SAME
+k=6 n=36 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=37 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=38 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=39 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=40 triples=2/2 closed=7:1668 equal=0/0 SAME
+k=6 n=41 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=42 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=43 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=44 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=45 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=46 triples=0/0 closed=- equal=0/0 SAME
+k=6 n=47 triples=1/1 closed=7:846 equal=0/0 SAME
+k=6 n=48 triples=0/0 closed=- equal=0/0 SAME
+sizes compared: same=105 different=0
+only in mine: [(2, 9), (3, 16), (4, 25), (5, 36)]
+only in theirs: []

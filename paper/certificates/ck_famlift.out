@@ -1,0 +1,35 @@
+start 2026-11-23T02:43:31Z
+k=2 n=6 two-row lifts of the family members: candidates=12 distinct sets=9 groups with equal sets=2 cpu=0.0
+   EQUAL: TBTBTB ~ TTBBTB ~ TTBTBB
+   EQUAL: TTBTBT ~ TTBTTB
+k=3 n=9 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.0
+k=4 n=12 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.0
+k=5 n=15 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.0
+k=6 n=18 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.0
+k=7 n=21 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.0
+k=8 n=24 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.0
+k=9 n=27 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.0
+k=10 n=30 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.1
+k=11 n=33 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.1
+k=12 n=36 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.1
+k=13 n=39 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.2
+k=14 n=42 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.2
+k=15 n=45 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.2
+k=16 n=48 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.3
+k=17 n=51 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.4
+k=18 n=54 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.5
+k=19 n=57 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.6
+k=20 n=60 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.7
+k=21 n=63 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=0.9
+k=22 n=66 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=1.1
+k=23 n=69 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=1.3
+k=24 n=72 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=1.5
+k=25 n=75 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=1.7
+k=26 n=78 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=1.9
+k=27 n=81 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=2.3
+k=28 n=84 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=2.6
+k=29 n=87 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=2.9
+k=30 n=90 two-row lifts of the family members: candidates=20 distinct sets=20 groups with equal sets=0 cpu=3.2
+groups of lifts with equal sets, summed over k: 2 (k=2: 2)
+exit=0
+end 2026-11-23T02:48:21Z

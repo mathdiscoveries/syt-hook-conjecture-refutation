@@ -1,0 +1,12 @@
+levels 1..13 listed and one-minor tables built:
+k=5 n=13 tableaux=568504 set: classes_ge2=128 tableaux_in_classes=276 largest=4 hash_runs=128 | mset: groups_ge2=0 tableaux_in_groups=0 exact_checked=0 exact_mismatch=0 |
+lift k=5 n=14 read=276 extra=0 candidates=852 classes_ge2=30 tableaux_in_classes=62 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=2363786
+lift k=5 n=15 read=62 extra=0 candidates=172 classes_ge2=0 tableaux_in_classes=0 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=502404
+levels 1..14 listed and one-minor tables built:
+k=5 n=14 tableaux=2390480 set: classes_ge2=30 tableaux_in_classes=62 largest=3 hash_runs=30 | mset: groups_ge2=0 tableaux_in_groups=0 exact_checked=0 exact_mismatch=0 |
+k=6 n=14 tableaux=2390480 set: classes_ge2=1572 tableaux_in_classes=4196 largest=161 hash_runs=1572 | mset: groups_ge2=0 tableaux_in_groups=0 exact_checked=0 exact_mismatch=0 |
+lift k=6 n=15 read=4196 extra=0 candidates=13858 classes_ge2=534 tableaux_in_classes=1222 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=94308132
+lift k=6 n=16 read=1222 extra=0 candidates=3894 classes_ge2=82 tableaux_in_classes=172 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=29610640
+lift k=6 n=17 read=172 extra=0 candidates=464 classes_ge2=12 tableaux_in_classes=24 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=4528910
+lift k=6 n=18 read=24 extra=0 candidates=72 classes_ge2=0 tableaux_in_classes=0 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=342604
+accept lift_k5_k6: lift k=5 n=14 classes match the exhaustive k=5 n=14 count (30 classes, 62 tableaux); classes_ge2=0 at (5, 15) and (6, 18); pairs_with_equal_multisets=0 at (6, 15..17)

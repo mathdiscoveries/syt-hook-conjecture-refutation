@@ -1,0 +1,34 @@
+start 2026-11-23T02:27:08Z
+== table 3.11 and the classes at N(k) - 1
+ck_table exit=0
+table 3.11: entries same=57 different=0 not computed by me=2
+== top-part self-test
+ck_top_selftest exit=0
+selftest: cases=200 mismatches=0
+== OEIS A335892 example words
+ck_oeis_deck exit=0
+s=3 length=7 same 3-deck=True same 4-deck=False | first letters removed: distinct=True F agrees on lengths 1..2=True (on length 3: False) -> two hooks of size 7 with equal multisets of 4-minors
+s=4 length=12 same 4-deck=True same 5-deck=False | first letters removed: distinct=True F agrees on lengths 1..3=True (on length 4: False) -> two hooks of size 12 with equal multisets of 8-minors
+s=5 length=16 same 5-deck=True same 6-deck=False | first letters removed: distinct=True F agrees on lengths 1..4=True (on length 5: False) -> two hooks of size 16 with equal multisets of 11-minors
+s=6 length=30 same 6-deck=True same 7-deck=False | first letters removed: distinct=True F agrees on lengths 1..5=True (on length 6: False) -> two hooks of size 30 with equal multisets of 24-minors
+== k = 5 lifts 13 -> 14 -> 15
+lift k=5 n=14 read=276 extra=0 candidates=852 classes_ge2=30 tableaux_in_classes=62 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=2363786 cpu=0.06
+lift/k5_n14.txt vs enum/cls_k5_n14.txt: classes=30/30 tableaux=62/62 SAME
+lift k=5 n=15 read=62 extra=0 candidates=172 classes_ge2=0 tableaux_in_classes=0 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=502404 cpu=0.01
+== k = 6 lift 13 -> 14 against the exhaustive classes
+lift k=6 n=14 read=20162 extra=20 candidates=74056 classes_ge2=1572 tableaux_in_classes=4196 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=433963110 cpu=10.51
+lift/k6_n14.txt vs enum/cls_k6_n14.txt: classes=1572/1572 tableaux=4196/4196 SAME
+== deck classes cut by first letters against hook classes
+ck_deck_hook exit=0
+s=3: words of length 7 with the same 3-deck: 2 classes; cut by their first letters they are the 2 classes of hooks of size 7: SAME
+      CCCRRC ~ RRCCCR
+      CCRRRC ~ RRRCCR
+s=4: words of length 12 with the same 4-deck: 4 classes; cut by their first letters they are the 4 classes of hooks of size 12: SAME
+      CCCRCRRCCCR ~ RRCCCRCCRRC
+      CCCRRCRCCCR ~ RRCCRCCCRRC
+      CCRRCRRRCCR ~ RRRCCRCRRRC
+      CCRRRCRRCCR ~ RRRCRCCRRRC
+s=5: words of length 16 with the same 5-deck: 2 classes; cut by their first letters they are the 2 classes of hooks of size 16: SAME
+      CCCCRRRCCCCCRRC ~ RRCCCCCRRRCCCCR
+      CCRRRRRCCCRRRRC ~ RRRRCCCRRRRRCCR
+end 2026-11-23T02:30:29Z

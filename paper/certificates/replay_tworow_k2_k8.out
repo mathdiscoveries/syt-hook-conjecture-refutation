@@ -1,0 +1,42 @@
+k=2 n=5 two-row tableaux=10 target size=3 (3 tableaux) parts=1: classes_ge2=1 tableaux_in_them=7
+k=2 n=6 two-row tableaux=20 target size=4 (6 tableaux) parts=1: classes_ge2=2 tableaux_in_them=6
+k=2 n=7 two-row tableaux=35 target size=5 (10 tableaux) parts=1: classes_ge2=1 tableaux_in_them=2
+k=2 n=8 two-row tableaux=70 target size=6 (20 tableaux) parts=1: classes_ge2=0 tableaux_in_them=0
+k=3 n=7 two-row tableaux=35 target size=4 (6 tableaux) parts=1: classes_ge2=4 tableaux_in_them=25
+k=3 n=8 two-row tableaux=70 target size=5 (10 tableaux) parts=1: classes_ge2=8 tableaux_in_them=31
+k=3 n=9 two-row tableaux=126 target size=6 (20 tableaux) parts=1: classes_ge2=3 tableaux_in_them=6
+k=3 n=10 two-row tableaux=252 target size=7 (35 tableaux) parts=1: classes_ge2=1 tableaux_in_them=2
+k=3 n=11 two-row tableaux=462 target size=8 (70 tableaux) parts=1: classes_ge2=0 tableaux_in_them=0
+k=4 n=9 two-row tableaux=126 target size=5 (10 tableaux) parts=1: classes_ge2=13 tableaux_in_them=97
+k=4 n=10 two-row tableaux=252 target size=6 (20 tableaux) parts=1: classes_ge2=22 tableaux_in_them=86
+k=4 n=11 two-row tableaux=462 target size=7 (35 tableaux) parts=1: classes_ge2=17 tableaux_in_them=37
+k=4 n=12 two-row tableaux=924 target size=8 (70 tableaux) parts=1: classes_ge2=3 tableaux_in_them=6
+k=4 n=13 two-row tableaux=1716 target size=9 (126 tableaux) parts=1: classes_ge2=0 tableaux_in_them=0
+k=5 n=12 two-row tableaux=924 target size=7 (35 tableaux) parts=1: classes_ge2=103 tableaux_in_them=359
+k=5 n=13 two-row tableaux=1716 target size=8 (70 tableaux) parts=1: classes_ge2=50 tableaux_in_them=108
+k=5 n=14 two-row tableaux=3432 target size=9 (126 tableaux) parts=1: classes_ge2=15 tableaux_in_them=31
+k=5 n=15 two-row tableaux=6435 target size=10 (252 tableaux) parts=1: classes_ge2=0 tableaux_in_them=0
+k=6 n=14 two-row tableaux=3432 target size=8 (70 tableaux) parts=1: classes_ge2=297 tableaux_in_them=1006
+k=6 n=15 two-row tableaux=6435 target size=9 (126 tableaux) parts=1: classes_ge2=183 tableaux_in_them=429
+k=6 n=16 two-row tableaux=12870 target size=10 (252 tableaux) parts=1: classes_ge2=41 tableaux_in_them=86
+k=6 n=17 two-row tableaux=24310 target size=11 (462 tableaux) parts=1: classes_ge2=6 tableaux_in_them=12
+k=6 n=18 two-row tableaux=48620 target size=12 (924 tableaux) parts=1: classes_ge2=0 tableaux_in_them=0
+k=7 n=17 two-row tableaux=24310 target size=10 (252 tableaux) parts=1: classes_ge2=481 tableaux_in_them=1135
+k=7 n=18 two-row tableaux=48620 target size=11 (462 tableaux) parts=1: classes_ge2=163 tableaux_in_them=357
+k=7 n=19 two-row tableaux=92378 target size=12 (924 tableaux) parts=1: classes_ge2=17 tableaux_in_them=34
+k=7 n=20 two-row tableaux=184756 target size=13 (1716 tableaux) parts=1: classes_ge2=5 tableaux_in_them=10
+k=7 n=21 two-row tableaux=352716 target size=14 (3432 tableaux) parts=1: classes_ge2=0 tableaux_in_them=0
+k=7 n=22 two-row tableaux=705432 target size=15 (6435 tableaux) parts=1: classes_ge2=0 tableaux_in_them=0
+k=8 n=20 two-row tableaux=184756 target size=12 (924 tableaux) parts=1: classes_ge2=408 tableaux_in_them=917
+k=8 n=21 two-row tableaux=352716 target size=13 (1716 tableaux) parts=1: classes_ge2=99 tableaux_in_them=206
+k=8 n=22 two-row tableaux=705432 target size=14 (3432 tableaux) parts=1: classes_ge2=15 tableaux_in_them=30
+k=8 n=23 two-row tableaux=1352078 target size=15 (6435 tableaux) parts=1: classes_ge2=5 tableaux_in_them=10
+k=8 n=24 part 0 of 4 done: words=2704156 slice=[0,3217)
+k=8 n=24 part 1 of 4 done: words=2704156 slice=[3217,6435)
+k=8 n=24 part 2 of 4 done: words=2704156 slice=[6435,9652)
+k=8 n=24 two-row tableaux=2704156 target size=16 (12870 tableaux) parts=4: groups_with_equal_combined_values=0 tableaux_in_them=0
+lift k=7 n=21 read=10 extra=0 candidates=30 classes_ge2=0 tableaux_in_classes=0 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=100220
+lift k=8 n=24 read=10 extra=0 candidates=30 classes_ge2=0 tableaux_in_classes=0 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=169006
+lift k=6 n=18 read=12 extra=0 candidates=36 classes_ge2=0 tableaux_in_classes=0 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=171302
+lift k=5 n=15 read=31 extra=0 candidates=86 classes_ge2=0 tableaux_in_classes=0 | mset: classes_with_equal_weights=0 pairs_with_equal_multisets=0 repeated_weights_over_all_candidates=0 | deletions=251202
+accept tworow_k2_k8: N_2(2)=8, N_2(3)=11, N_2(4)=13, N_2(5)=15, N_2(6)=18, N_2(7)=21, N_2(8)=24: classes_ge2>0 at every n from the start of each range to N_2(k) - 1 and classes_ge2=0 at N_2(k) for k = 2..7 (and k=7 n=22); groups_with_equal_combined_values=0 at (8, 24); lift classes_ge2=0 at (5, 15), (6, 18), (7, 21), (8, 24)

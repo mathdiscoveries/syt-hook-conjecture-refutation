@@ -1,0 +1,6 @@
+levels 1..14 listed and one-minor tables built: cpu=1.12
+k=8 n=14 tableaux=2390480 set: classes_ge2=251017 tableaux_in_classes=2087400 largest=18095 hash_runs=251017 | mset: groups_ge2=0 tableaux_in_groups=0 exact_checked=0 exact_mismatch=0 | cpu=1.63
+k=7 n=14 tableaux=2390480 set: classes_ge2=94707 tableaux_in_classes=253182 largest=1500 hash_runs=94707 | mset: groups_ge2=0 tableaux_in_groups=0 exact_checked=0 exact_mismatch=0 | cpu=0.97
+k=6 n=14 tableaux=2390480 set: classes_ge2=1572 tableaux_in_classes=4196 largest=161 hash_runs=1572 | mset: groups_ge2=0 tableaux_in_groups=0 exact_checked=0 exact_mismatch=0 | cpu=0.94
+k=5 n=14 tableaux=2390480 set: classes_ge2=30 tableaux_in_classes=62 largest=3 hash_runs=30 | mset: groups_ge2=0 tableaux_in_groups=0 exact_checked=0 exact_mismatch=0 | cpu=1.32
+k=4 n=14 tableaux=2390480 set: classes_ge2=0 tableaux_in_classes=0 largest=0 hash_runs=0 | mset: groups_ge2=0 tableaux_in_groups=0 exact_checked=0 exact_mismatch=0 | cpu=2.78
