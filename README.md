@@ -49,6 +49,7 @@ Palomar Comparator verification of `Challenge.lean` against `Solution.lean` via 
 - **M. Raykova**, *"Permutation reconstruction from minors"* (`doi:10.37236/1092`) — Electron. J. Combin. 13(1) (2006), #R66, read in full. Contextual background cited in the companion paper on permutation reconstruction from minors.
 - **Y. Ma, W. Zhong, and X. Zhang**, *"Improvements on permutation reconstruction from minors"* (`doi:10.3934/amc.2025044`, `https://arxiv.org/abs/2411.12718`) — Adv. Math. Commun. 21 (2026), 95-106 (read in full from `arXiv:2411.12718`; journal page not compared). Contextual background cited in the companion paper on permutation minor reconstruction.
 - **A. D. Scott**, *"Reconstructing sequences"* (`doi:10.1016/S0012-365X(96)00153-7`) — Discrete Math. 175(1-3) (1997), 231-238 (zbMATH Zbl 0890.05003 review only; full journal text unread). Contextual background cited in the companion paper on asymptotic binary `k`-deck reconstruction.
+- Krishna Angal, Ruben Ascoli, Simon X. He, Xiaoyu He, Logan Post, Arker Oke Soe, Olga Zhukova, "Deck Reconstruction for Restricted Word Classes" ([arXiv:2610.41110](https://arxiv.org/abs/2610.41110)).
 
 ## Provenance and Review Status
 
