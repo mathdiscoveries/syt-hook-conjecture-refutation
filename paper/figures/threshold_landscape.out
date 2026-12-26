@@ -1,3 +1,0 @@
-threshold_landscape.png generated: 7.10in x 2.74in @ 300 DPI
-Panel A: k=2..6 class counts parsed from logs; thresholds N(2..6)=8,11,13,15,18
-Panel B: s=2..6 Thue-Morse 2^s-s=[2, 5, 12, 27, 58]; hook-collision bound S(s)-s=[2, 4, 8, 11, 24]

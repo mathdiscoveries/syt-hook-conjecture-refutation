@@ -16,8 +16,6 @@ These are the programs of the paper, with the files they read and write. The Lea
 | `paper/certificates/replay_top_all.py` | Entry point for the top_all clean-room C certificate replay. | Section 6 | not run for this page |
 | `paper/certificates/replay_tworow_k2_k8.py` | Entry point for the tworow_k2_k8 clean-room C certificate replay. | Section 6 | not run for this page |
 | `paper/compute.py` | Hermetic exact-arithmetic verifier for syt-hook-conjecture-refutation. | Sections 1, 3, 4, 6 | 1 s |
-| `paper/figures/make_hero_graphic.py` | Generate Page-1 dedicated 1:1 print-scale wide hero graphic (figures/hero_graphic.png). | not named in the text | 2 s |
-| `paper/figures/make_threshold_landscape.py` | Generate Section 4 empirical & collision landscape figure (figures/threshold_landscape.png). | not named in the text | 4 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for hermetic `compute.py` scripts. | not named in the text | used by `compute.py` |
 
 ## What rests on a program
@@ -31,12 +29,10 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
+Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
 These records are from earlier runs that were not repeated for this page: `certificates/ck_famlift.out`, `certificates/cmp_classes.out`, `certificates/cmp_top.out`, `certificates/replay_enum_n12_14.out`, `certificates/replay_lift_k5_k6.out`, `certificates/replay_top_all.out`, `certificates/replay_tworow_k2_k8.out`.
-They need Python 3 and matplotlib.
+They need Python 3 and no other package.
 The programs in C need a C compiler.
-
-`figures/make_threshold_landscape.py` looks for the Lean files in a folder `lean`. Before you start it, run `ln -s .. lean` in `paper/`.
 
 ## What was run again, and what was not
 
