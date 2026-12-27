@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "paper_title": "Refutation of Erickson et al. (arXiv:2307.13161v1) SYT Reconstruction Conjecture 7.2 (k >= 8), Bound N(k) >= 3k, and Thresholds N(3)--N(6)",
+  "paper_title": "Refutation of Erickson et al.\\ (arXiv:2307.13161v1) SYT Reconstruction Conjecture~7.2 ($k \\ge 8$), Bound $N(k) \\ge 3k$, and Thresholds $N(3)$--$N(6)$",
   "human_referee_status": "unrefereed",
   "lean": {
     "enabled": true,
     "leandir": "lean",
     "target": "SytHookConjectureRefutation",
-    "root_module": "SytHookConjectureRefutation.VerifyDraft4",
-    "verify_file": "SytHookConjectureRefutation/VerifyDraft4.lean",
-    "axioms_out": "SytHookConjectureRefutation/axioms-draft4.out",
-    "receipt_json": "SytHookConjectureRefutation/receipt-draft4.json",
+    "root_module": "SytHookConjectureRefutation",
+    "verify_file": "SytHookConjectureRefutation/Verify.lean",
+    "axioms_out": "SytHookConjectureRefutation/axioms.out",
+    "receipt_json": "SytHookConjectureRefutation/receipt.json",
     "allow_native_decide": false,
     "allow_partial_in_helpers": false,
     "require_full_verify_coverage": false,
@@ -54,7 +54,7 @@
       "SytHookConjectureRefutation/MaxLeanSYTSparse.lean": "0503b941784e9ab0d78cc1d741e0f419c27255585e65b18dca93118f8f8e2364",
       "SytHookConjectureRefutation/MaxLeanSYTTrie.lean": "15eeefe06a8598c6db8ae0f191f823d533d686f16104f9ce453350ca3bc0ca33",
       "SytHookConjectureRefutation/MaxLeanSYTWord.lean": "e17c04d91a6b2e3fa549d2220895e9357bbfbf78be2d4adaa6438100b9c070d8",
-      "SytHookConjectureRefutation/MaxLeanThresholds.lean": "2ee32ec72bfd762ced7ac7a73a1df4055782164fb36d36d02592bbc8cac2cd53",
+      "SytHookConjectureRefutation/MaxLeanThresholds.lean": "60489e87b6184af31b743a7bf584d23912fd5abbf53ee9041175762adf0987f5",
       "SytHookConjectureRefutation/MaxLeanTopEngine.lean": "d81f747b4fbfcda4b0b9500bccba2119a475d2afdd295edc7e94e53d4f8e34ab",
       "SytHookConjectureRefutation/MaxLeanTwoRowBalanced.lean": "a18f2a16181f420a2a184d5926ffb12f84dd1b2774cdc93cf24b501f247b4a35",
       "SytHookConjectureRefutation/MaxLeanTwoRowEngine.lean": "50aff7c49e6fe59c2532224407ee3eb1dc334a665dd3c55531c67a8046c19841",
@@ -73,8 +73,7 @@
       "SytHookConjectureRefutation/MaxLeanTwoRowMasked.lean": "0154318dca0fd1b3a1c2668974c7ffaac7b79ae84bab9da7a47f0eff2c547e49",
       "SytHookConjectureRefutation/MaxLeanTwoRowSparse.lean": "4db2fcd21cdb23a8996a0f1c0289795acbbac65b4eec1c9fe3d79ae4c241e1a5",
       "SytHookConjectureRefutation/TopPart.lean": "09b3f95fb32ca011eac86ead51619f843259284f16f8386de20d0caa234154fd",
-      "SytHookConjectureRefutation/TwoRow.lean": "5b9e6317f3ad650ee5dcd13e4fbca741d9344b58d4a0c7287e887d056c3833b3",
-      "SytHookConjectureRefutation/VerifyDraft4.lean": "77b589897fb667741a7960a88df71022caa3be8ca183076c7f746708ce1dc8ef"
+      "SytHookConjectureRefutation/TwoRow.lean": "5b9e6317f3ad650ee5dcd13e4fbca741d9344b58d4a0c7287e887d056c3833b3"
     },
     "config_hashes": {
       "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
@@ -2581,14 +2580,6 @@
         "has_guard_msgs": false,
         "unclosed_comment": false,
         "unclosed_string": false
-      },
-      "SytHookConjectureRefutation/VerifyDraft4.lean": {
-        "code_sha256": "caa63da09041c372c00c0df0edc347fd2eb074a1d2353f0b93dfd8cd4a3d040d",
-        "code_lines": 867,
-        "doc_slots": [],
-        "has_guard_msgs": false,
-        "unclosed_comment": false,
-        "unclosed_string": false
       }
     }
   },
@@ -3354,26 +3345,26 @@
   "external_artifacts": [
     {
       "id": "cert_enum_n11",
-      "path": "replay_enum_n11.py, not in this folder",
+      "path": "certificates/replay_enum_n11.py",
       "sha256": "edc54941638210703bb3a6152e3bfbc956fca896deff4d4b2fca9ceb6f43ed79",
       "input_files": [
         {
-          "path": "replay_cert.py, not in this folder",
-          "sha256": "96d2a01825bb33f3d5468e85722f8916c5225e4e093199e3bfa8da6b6a413ee6"
+          "path": "certificates/replay_cert.py",
+          "sha256": "404ab8fd46f5a3f63eba7252a442cece644b70ca49fecfbeb2ef1729d1948872"
         },
         {
-          "path": "ck_enum.c, not in this folder",
+          "path": "certificates/ck_enum.c",
           "sha256": "afede235d4739eb0dffc6e03e39a1d317a3731c4ceb4f8c1221a80605236fbcb"
         },
         {
-          "path": "enum_n2_11.log, not in this folder",
+          "path": "certificates/enum_n2_11.log, not in this folder",
           "sha256": "45b1ddfc3e5cefd66f10abd8415a30216980aca8069f28c19404a81f6bfee923"
         }
       ],
-      "discharged_hypothesis": "Exact mM_5 and mM_6 multiset separation on YT(n) for n = 9..11 (and independent cross-check of k=3..6 for n <= 11)",
+      "discharged_hypothesis": "Exact multiset separation on YT(n) for mM_5 at n = 9..11 and for mM_6 at n = 10..11 (and independent cross-check of k=3..6 for n <= 11)",
       "acceptance_predicate": "classes_ge2=0 for k=3 n=11 and groups_ge2=0 for k+4 <= n <= 11",
-      "checker_cmd": "python3 papers/syt-hook-conjecture-refutation/draft4/certificates/replay_enum_n11.py",
-      "checker_stdout_path": "replay_enum_n11.out, not in this folder",
+      "checker_cmd": "python3 certificates/replay_enum_n11.py",
+      "checker_stdout_path": "certificates/replay_enum_n11.out",
       "checker_stdout_sha256": "085843ef3da1a5638c2c476be483b40189c2918f67e545794a310a4ee0ace6c0",
       "execution_mode": "pending_replay",
       "archive_status": "archived_replayable",
@@ -3382,30 +3373,30 @@
     },
     {
       "id": "cert_enum_n12_14",
-      "path": "replay_enum_n12_14.py, not in this folder",
+      "path": "certificates/replay_enum_n12_14.py",
       "sha256": "a3714789c6653fe0fb93af55142dafea4c989ecbb4ad4f0bbb5f88510d243c14",
       "input_files": [
         {
-          "path": "replay_cert.py, not in this folder",
-          "sha256": "96d2a01825bb33f3d5468e85722f8916c5225e4e093199e3bfa8da6b6a413ee6"
+          "path": "certificates/replay_cert.py",
+          "sha256": "404ab8fd46f5a3f63eba7252a442cece644b70ca49fecfbeb2ef1729d1948872"
         },
         {
-          "path": "ck_enum.c, not in this folder",
+          "path": "certificates/ck_enum.c",
           "sha256": "afede235d4739eb0dffc6e03e39a1d317a3731c4ceb4f8c1221a80605236fbcb"
         },
         {
-          "path": "enum_n12_13.log, not in this folder",
+          "path": "certificates/enum_n12_13.log, not in this folder",
           "sha256": "17462c2f076f97e21400692eecd25b021364a8d20122b912432fc3236f52d632"
         },
         {
-          "path": "enum_n14.log, not in this folder",
+          "path": "certificates/enum_n14.log, not in this folder",
           "sha256": "4062be25b645df8d21924794f5cbddc99b9d707bf642c1ff47d837d7742527fc"
         }
       ],
       "discharged_hypothesis": "Exhaustive M_k and mM_k classes on YT(12..14) for k = 5, 6 (plus independent cross-check of M_4 on YT(13..14))",
       "acceptance_predicate": "classes_ge2=0 for k=4 at n=13 and n=14; groups_ge2=0 for mM_k at 1 <= k <= 6, n = 12, 13 and at 4 <= k <= 6, n = 14; exact_mismatch=0 at all 21 sizes (asserted by the replay; final line starts accept enum_n12_14)",
-      "checker_cmd": "python3 papers/syt-hook-conjecture-refutation/draft4/certificates/replay_enum_n12_14.py",
-      "checker_stdout_path": "replay_enum_n12_14.out, not in this folder",
+      "checker_cmd": "python3 certificates/replay_enum_n12_14.py",
+      "checker_stdout_path": "certificates/replay_enum_n12_14.out",
       "checker_stdout_sha256": "aa10447c090612678f0deb67631f2234ee3c3f4e9741588e05d7ac4f59e51ab8",
       "execution_mode": "pending_replay",
       "archive_status": "archived_replayable",
@@ -3414,30 +3405,30 @@
     },
     {
       "id": "cert_top_all",
-      "path": "replay_top_all.py, not in this folder",
+      "path": "certificates/replay_top_all.py",
       "sha256": "5353bd3ae1c524b3e187442a3776a6ff2f4d25367915cdf74cb3f6f6bcd596a5",
       "input_files": [
         {
-          "path": "replay_cert.py, not in this folder",
-          "sha256": "96d2a01825bb33f3d5468e85722f8916c5225e4e093199e3bfa8da6b6a413ee6"
+          "path": "certificates/replay_cert.py",
+          "sha256": "404ab8fd46f5a3f63eba7252a442cece644b70ca49fecfbeb2ef1729d1948872"
         },
         {
-          "path": "ck_top.c, not in this folder",
+          "path": "certificates/ck_top.c",
           "sha256": "4591f973e31f94d99f848f5e69fe486ad96cce191840c59799bd31e68390f624"
         },
         {
-          "path": "top_k2345.txt, not in this folder",
+          "path": "certificates/top_k2345.txt",
           "sha256": "dd84b22a5b25ca8c62bd784cea2b32f06d318bf0d1d9c4dbdbd770685d695e21"
         },
         {
-          "path": "cmp_top.out, not in this folder",
+          "path": "certificates/cmp_top.out",
           "sha256": "bcd15f2c3541e4c80dfde8449d6005b778ad25ba208b56d7f685ab729522bd25"
         }
       ],
       "discharged_hypothesis": "Every ambiguous triple at n >= N(k) (k = 5, 6) and n = 15..17 (k = 6) separates via Lemma 18",
       "acceptance_predicate": "equal=0 on all 169 report lines across the 73 sizes k=3 n=11..15, k=4 n=13..24, k=5 n=14..35, k=6 n=15..48 (top_all_sizes=73, top_all_equal_ge_N=0)",
-      "checker_cmd": "python3 papers/syt-hook-conjecture-refutation/draft4/certificates/replay_top_all.py",
-      "checker_stdout_path": "replay_top_all.out, not in this folder",
+      "checker_cmd": "python3 certificates/replay_top_all.py",
+      "checker_stdout_path": "certificates/replay_top_all.out",
       "checker_stdout_sha256": "d81853ede2ef4f6692759dce1e5e55e1dfa62aa220a6fb2a62edb558f995ab28",
       "execution_mode": "pending_replay",
       "archive_status": "archived_replayable",
@@ -3446,34 +3437,34 @@
     },
     {
       "id": "cert_lift_k5_k6",
-      "path": "replay_lift_k5_k6.py, not in this folder",
+      "path": "certificates/replay_lift_k5_k6.py",
       "sha256": "047b1149d50777459dc772e498e88ad736aa4e034ec3b7d51a11a27a7fb5bcd1",
       "input_files": [
         {
-          "path": "replay_cert.py, not in this folder",
-          "sha256": "96d2a01825bb33f3d5468e85722f8916c5225e4e093199e3bfa8da6b6a413ee6"
+          "path": "certificates/replay_cert.py",
+          "sha256": "404ab8fd46f5a3f63eba7252a442cece644b70ca49fecfbeb2ef1729d1948872"
         },
         {
-          "path": "ck_lift.c, not in this folder",
+          "path": "certificates/ck_lift.c",
           "sha256": "24a71f9a2cff6e99ea4e68384d6ae3f3a11df97f31ad08e719d18ea524bf990b"
         },
         {
-          "path": "ck_enum.c, not in this folder",
+          "path": "certificates/ck_enum.c",
           "sha256": "afede235d4739eb0dffc6e03e39a1d317a3731c4ceb4f8c1221a80605236fbcb"
         },
         {
-          "path": "run_lift6.log, not in this folder",
+          "path": "certificates/run_lift6.log, not in this folder",
           "sha256": "268ff1cb5b3db0b6c7b4b0c37d19a1d85f9e1f67072422670bfa7ee4e0b7f1db"
         },
         {
-          "path": "run_final.log, not in this folder",
+          "path": "certificates/run_final.log, not in this folder",
           "sha256": "93e7752fa4b59cb13b16c4ff7c1f66de87d5b67aa51ebac8fb060542968f510c"
         }
       ],
       "discharged_hypothesis": "Lifting chains k=5 (13->14->15) and k=6 (14->15->16->17->18) and exact mM_6 separation at n=15..17",
       "acceptance_predicate": "lift k=5 n=14 classes equal the exhaustive k=5 n=14 count (30 classes, 62 tableaux); classes_ge2=0 at (5, 15) and (6, 18); pairs_with_equal_multisets=0 at (6, 15..17) (asserted by the replay; final line starts accept lift_k5_k6)",
-      "checker_cmd": "python3 papers/syt-hook-conjecture-refutation/draft4/certificates/replay_lift_k5_k6.py",
-      "checker_stdout_path": "replay_lift_k5_k6.out, not in this folder",
+      "checker_cmd": "python3 certificates/replay_lift_k5_k6.py",
+      "checker_stdout_path": "certificates/replay_lift_k5_k6.out",
       "checker_stdout_sha256": "9a0dd321eb801457f4a7dc811e4ddc8a35cc7a74fd785720da41b1afe198d03d",
       "execution_mode": "pending_replay",
       "archive_status": "archived_replayable",
@@ -3482,38 +3473,38 @@
     },
     {
       "id": "cert_tworow_k2_k8",
-      "path": "replay_tworow_k2_k8.py, not in this folder",
+      "path": "certificates/replay_tworow_k2_k8.py",
       "sha256": "f79dea157540866631617b77527ca8356f5fe1f29d96bad1f0bff836a14a17d4",
       "input_files": [
         {
-          "path": "replay_cert.py, not in this folder",
-          "sha256": "96d2a01825bb33f3d5468e85722f8916c5225e4e093199e3bfa8da6b6a413ee6"
+          "path": "certificates/replay_cert.py",
+          "sha256": "404ab8fd46f5a3f63eba7252a442cece644b70ca49fecfbeb2ef1729d1948872"
         },
         {
-          "path": "ck_tworow.c, not in this folder",
+          "path": "certificates/ck_tworow.c",
           "sha256": "843d6678e9b15a145dc095f9e9e3afc7c80608d307762d991b39b5322b42cec3"
         },
         {
-          "path": "ck_lift.c, not in this folder",
+          "path": "certificates/ck_lift.c",
           "sha256": "24a71f9a2cff6e99ea4e68384d6ae3f3a11df97f31ad08e719d18ea524bf990b"
         },
         {
-          "path": "run_tworow1.log, not in this folder",
+          "path": "certificates/run_tworow1.log, not in this folder",
           "sha256": "22e8b1bc09c9aecacd5958cb8d154c0b8b32d31eb4783b941b7856f294b84ce6"
         },
         {
-          "path": "run_tworow2.log, not in this folder",
+          "path": "certificates/run_tworow2.log, not in this folder",
           "sha256": "b20ff8e86f1b543c7b72b5bf2be9269d77f9387972cbbed83f8811049bef1913"
         },
         {
-          "path": "run_tworow3.log, not in this folder",
+          "path": "certificates/run_tworow3.log, not in this folder",
           "sha256": "5bec0b7a9c01f6338af7e7982619f6d3b28fc8aefb80f3a47a43024c5a4369cc"
         }
       ],
       "discharged_hypothesis": "Exact two-row bases at N_2(7) = 21 (352,716 ballot words) and N_2(8) = 24 (2,704,156 ballot words), plus independent cross-check of k = 2..6",
       "acceptance_predicate": "exact two-row classes: classes_ge2>0 for n from the start of each range (k=2 n=5, k=3 n=7, k=4 n=9, k=5 n=12, k=6 n=14, k=7 n=17, k=8 n=20) to N_2(k) - 1 and classes_ge2=0 at N_2(k) for k = 2..7; groups_with_equal_combined_values=0 at (8, 24); lift classes_ge2=0 at (5, 15), (6, 18), (7, 21), (8, 24) (asserted by the replay; final line starts accept tworow_k2_k8)",
-      "checker_cmd": "python3 papers/syt-hook-conjecture-refutation/draft4/certificates/replay_tworow_k2_k8.py",
-      "checker_stdout_path": "replay_tworow_k2_k8.out, not in this folder",
+      "checker_cmd": "python3 certificates/replay_tworow_k2_k8.py",
+      "checker_stdout_path": "certificates/replay_tworow_k2_k8.out",
       "checker_stdout_sha256": "2ad8b82b3dc00f5ecd4e7f0a9b1ccbfde621dfbf0e10ccf8a8cdfcfec17ec552",
       "execution_mode": "pending_replay",
       "archive_status": "archived_replayable",

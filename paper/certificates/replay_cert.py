@@ -5,10 +5,23 @@ Compiles the archived C checkers (ck_enum.c, ck_top.c, ck_lift.c, ck_tworow.c)
 and executes the finite verification checks, stripping only volatile wall/CPU
 timing suffixes so live replay stdout is byte-deterministic.
 
-Each mode replays every check that its `trust-boundary.json` entry names in
-`discharged_hypothesis` and `acceptance_predicate`, asserts that predicate on
-the live output (a failed assertion exits non-zero), and ends with one
-`accept ...` line naming what it asserted.
+Each mode replays the checks that its `trust-boundary.json` entry names in
+`discharged_hypothesis` and `acceptance_predicate`. What a mode asserts on
+the live output differs (a failed assertion exits non-zero):
+
+- `enum_n12_14`, `lift_k5_k6` and `tworow_k2_k8` assert their acceptance
+  predicate and end with one `accept ...` line naming what was asserted.
+  `lift_k5_k6` asserts that the lifted and the exhaustive counts at k = 5,
+  n = 14 are equal; the two counts (30 classes, 62 tableaux in the archived
+  output) are printed in that line and are not asserted as numbers.
+- `enum_n11` asserts nothing: it prints the enumeration, to be compared
+  with the archived output `replay_enum_n11.out`. It ends without an
+  `accept ...` line, and its exit status alone certifies no predicate.
+- `top_all` asserts that every reported `equal=` count is 0 and that every
+  size printed something. It prints the number of sizes run (73, fixed by
+  its ranges) and the number of reports (169 in the archived output) and
+  does not assert the number of reports. It ends without an `accept ...`
+  line.
 """
 from __future__ import annotations
 
